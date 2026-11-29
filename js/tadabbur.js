@@ -1286,6 +1286,13 @@ const TADABBUR = {
             en: "Who are certain that they will meet their Lord and that they will return to Him.",
             how: "This verse gives the instruction again; the first time, the surah had said who finds it light: those certain that they will meet their Lord.",
             howAr: "هذه الآيةُ تعيد الأمر، وفي المرّة الأولى قالت السورةُ من يخفّ عليه: ﴿ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُواْ رَبِّهِمۡ وَأَنَّهُمۡ إِلَيۡهِ رَٰجِعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:45)",
+            ar: "وَٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ",
+            en: "And seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive [to Allah]",
+            how: "This verse repeats the instruction with a promise; the first time, the surah admitted its difficulty: it is heavy, except for the humble.",
+            howAr: "هذه الآيةُ تعيد الأمرَ ومعه وعد، وفي المرّة الأولى اعترفت السورةُ بثقله: ﴿وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ﴾."
           }
         ]
       },
@@ -1352,6 +1359,13 @@ const TADABBUR = {
             en: "O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.",
             how: "Three verses earlier the surah gives the means: seek help through patience and prayer — Allah is with the patient.",
             howAr: "وقبلها بثلاث آيات تعطي السورةُ الوسيلة: ﴿ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:154)",
+            ar: "وَلَا تَقُولُواْ لِمَن يُقۡتَلُ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتُۢۚ بَلۡ أَحۡيَآءٞ وَلَٰكِن لَّا تَشۡعُرُونَ",
+            en: "And do not say about those who are killed in the way of Allah, \"They are dead.\" Rather, they are alive, but you perceive [it] not.",
+            how: "Two verses earlier the passage begins with the hardest loss — those killed in the way of Allah — and says they are not dead.",
+            howAr: "وقبلها بآيتين يبدأ المقطعُ بأشدّ الفقد — من قُتل في سبيل الله — ويقول إنهم ليسوا أمواتًا: ﴿بَلۡ أَحۡيَآءٞ وَلَٰكِن لَّا تَشۡعُرُونَ﴾."
           }
         ]
       },
@@ -2503,6 +2517,162 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:37), read with Al-A'raf (7:23) and Ta-Ha (20:121-122); the words Adam received: Tafsir Ibn Kathir on 2:37",
         refAr: "سورة البقرة، الآية ٣٧، مع سورة الأعراف ٢٣ وسورة طه ١٢١–١٢٢؛ والكلماتُ التي تلقّاها آدم: تفسير ابن كثير عند الآية",
         strength: "tafsir"
+      },
+      {
+        n: 10,
+        ar: "فِي قُلُوبِهِم مَّرَضٞ فَزَادَهُمُ ٱللَّهُ مَرَضٗاۖ وَلَهُمۡ عَذَابٌ أَلِيمُۢ بِمَا كَانُواْ يَكۡذِبُونَ",
+        why: "In their hearts is a disease, so Allah increased their disease; and theirs is a painful punishment for the lies they used to tell. The verse is about the hypocrites at the start of Al-Baqarah, and it names their condition as an illness — not of the body, but of the heart: doubt, double-dealing, envy.\n\nSo Allah increased their disease. At-Tawbah explains the increase: when a surah came down, it increased the believers in faith — and as for those in whose hearts is disease, it increased them in filth on top of their filth (9:124-125). The same revelation that heals one heart worsens another. The Quran does not change; the heart receiving it decides what it becomes.\n\nThe opposite of a diseased heart is named in only two places in the Quran, both about Ibrahim: a sound heart — qalbun salim (26:89, 37:84). Salim is the word for something undamaged, free of disease.",
+        whyAr: "﴿فِي قُلُوبِهِم مَّرَضٞ فَزَادَهُمُ ٱللَّهُ مَرَضٗاۖ وَلَهُمۡ عَذَابٌ أَلِيمُۢ بِمَا كَانُواْ يَكۡذِبُونَ﴾. والآيةُ في المنافقين في أوّل البقرة، وتسمّي حالَهم مرضًا، لا في البدن بل في القلب: شكٌّ ونفاقٌ وحسد.\n\nوزيادةُ المرض تشرحها التوبة: إذا نزلت سورةٌ زادت المؤمنين إيمانًا، ﴿وَأَمَّا ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ﴾. فالوحيُ نفسه الذي يشفي قلبًا يزيد آخرَ سوءًا. والقرآنُ لا يتغيّر، والقلبُ الذي يتلقّاه هو الذي يقرّر ما يصير إليه.\n\nوضدُّ القلب المريض لم يُسمَّ في القرآن إلا في موضعين، كلاهما في إبراهيم: ﴿بِقَلۡبٖ سَلِيمٍ﴾. والسليمُ من السلامة، أي ما لا عيبَ فيه ولا مرض.",
+        plain: "The hypocrites' condition is named as a disease of the heart, and the same revelation that adds faith to believers adds filth to such hearts (9:124-125). The Quran does not change; the heart receiving it decides. Its opposite, a sound heart, is named only twice — both times about Ibrahim.",
+        plainAr: "حالُ المنافقين تُسمّى مرضًا في القلب، والوحيُ نفسه الذي يزيد المؤمنين إيمانًا يزيد هذه القلوبَ رجسًا. فالقرآنُ لا يتغيّر، والقلبُ المتلقّي هو الذي يقرّر. وضدُّه، القلبُ السليم، لم يُذكر إلا مرّتين، وكلتاهما في إبراهيم.",
+        links: [
+          {
+            ref: "Surah As-Saffat (37:84)",
+            ar: "إِذۡ جَآءَ رَبَّهُۥ بِقَلۡبٖ سَلِيمٍ",
+            en: "When he came to his Lord with a sound heart",
+            how: "The opposite of a diseased heart, named for Ibrahim: when he came to his Lord with a sound heart.",
+            howAr: "ضدُّ القلب المريض، يُذكر في إبراهيم: ﴿إِذۡ جَآءَ رَبَّهُۥ بِقَلۡبٖ سَلِيمٍ﴾."
+          },
+          {
+            ref: "Surah Ash-Shu'ara (26:89)",
+            ar: "إِلَّا مَنۡ أَتَى ٱللَّهَ بِقَلۡبٖ سَلِيمٖ",
+            en: "But only one who comes to Allah with a sound heart.\"",
+            how: "Ibrahim's prayer names the only thing that will help on the Day: except one who comes to Allah with a sound heart.",
+            howAr: "دعاءُ إبراهيم يسمّي الشيءَ الوحيد الذي ينفع في ذلك اليوم: ﴿إِلَّا مَنۡ أَتَى ٱللَّهَ بِقَلۡبٖ سَلِيمٖ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:124-125)",
+            ar: "وَإِذَا مَآ أُنزِلَتۡ سُورَةٞ فَمِنۡهُم مَّن يَقُولُ أَيُّكُمۡ زَادَتۡهُ هَٰذِهِۦٓ إِيمَٰنٗاۚ فَأَمَّا ٱلَّذِينَ ءَامَنُواْ فَزَادَتۡهُمۡ إِيمَٰنٗا وَهُمۡ يَسۡتَبۡشِرُونَ ۝ وَأَمَّا ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ وَمَاتُواْ وَهُمۡ كَٰفِرُونَ",
+            en: "And whenever a surah is revealed, there are among the hypocrites those who say, \"Which of you has this increased faith?\" As for those who believed, it has increased them in faith, while they are rejoicing. But as for those in whose hearts is disease, it has [only] increased them in evil [in addition] to their evil. And they will have died while they are disbelievers.",
+            how: "At-Tawbah explains how the disease is increased: the same surah that adds faith to believers adds filth to filth in the diseased heart.",
+            howAr: "التوبةُ تشرح كيف يُزاد المرض: السورةُ نفسها تزيد المؤمنين إيمانًا، ﴿وَأَمَّا ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ فَزَادَتۡهُمۡ رِجۡسًا إِلَىٰ رِجۡسِهِمۡ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:10), read with At-Tawbah (9:124-125), Ash-Shu'ara (26:89) and As-Saffat (37:84)",
+        refAr: "سورة البقرة، الآية ١٠، مع سورة التوبة ١٢٤–١٢٥ وسورة الشعراء ٨٩ وسورة الصافّات ٨٤",
+        strength: "quran"
+      },
+      {
+        n: 45,
+        ar: "وَٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ",
+        why: "Seek help through patience and prayer — and indeed it is heavy, except for the humble. The instruction comes with an admission: this is hard. The Quran does not pretend that patience and prayer are easy. It says who finds them light.\n\nThe next verse defines the humble: those who are certain they will meet their Lord, and that to Him they will return (2:46). Prayer is heavy until the meeting is real to you; after that it is the lightest thing there is.\n\nThe same instruction comes again later in the surah, this time with a promise: seek help through patience and prayer — Allah is with the patient (2:153). And the pair is given in an order: patience first, then prayer. Patience holds you still; prayer is where you take what you are carrying.",
+        whyAr: "﴿وَٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ﴾. يأتي الأمرُ ومعه اعتراف: هذا ثقيل. فالقرآنُ لا يدّعي أنّ الصبر والصلاة سهلان، بل يقول على من يخفّان.\n\nوالآيةُ التي تليها تعرّف الخاشعين: ﴿ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُواْ رَبِّهِمۡ وَأَنَّهُمۡ إِلَيۡهِ رَٰجِعُونَ﴾. فالصلاةُ ثقيلةٌ حتى يصير اللقاءُ حقيقةً عندك، ثم تصير أخفَّ شيء.\n\nوالأمرُ نفسه يتكرّر لاحقًا في السورة ومعه وعد: ﴿ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ﴾. والزوجُ مرتّب: الصبرُ أوّلًا ثم الصلاة. فالصبرُ يُثبّتك، والصلاةُ هي الموضعُ الذي تضع فيه ما تحمله.",
+        plain: "The command admits its own difficulty: patience and prayer are heavy — except for the humble, whom the next verse defines as those certain they will meet their Lord. Prayer is heavy until that meeting is real to you.",
+        plainAr: "الأمرُ يعترف بثقله: الصبرُ والصلاةُ ثقيلان إلا على أهل الخشوع، وتعرّفهم الآيةُ التالية بأنهم الموقنون بأنهم سيلقون ربَّهم. فالصلاةُ ثقيلةٌ حتى يصير ذلك اللقاءُ حقيقةً عندك.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:46)",
+            ar: "ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُواْ رَبِّهِمۡ وَأَنَّهُمۡ إِلَيۡهِ رَٰجِعُونَ",
+            en: "Who are certain that they will meet their Lord and that they will return to Him.",
+            how: "The next verse says who the humble are: those who are certain that they will meet their Lord, and that to Him they will return.",
+            howAr: "والآيةُ التي تليها تقول من الخاشعون: ﴿ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُواْ رَبِّهِمۡ وَأَنَّهُمۡ إِلَيۡهِ رَٰجِعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:153)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+            en: "O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.",
+            how: "The same instruction comes again later in the surah, with a promise attached: Allah is with the patient.",
+            howAr: "والأمرُ نفسه يتكرّر لاحقًا في السورة ومعه وعد: ﴿ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:45), read with 2:46 and 2:153",
+        refAr: "سورة البقرة، الآية ٤٥، مع الآيتين ٤٦ و١٥٣",
+        strength: "quran"
+      },
+      {
+        n: 154,
+        ar: "وَلَا تَقُولُواْ لِمَن يُقۡتَلُ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتُۢۚ بَلۡ أَحۡيَآءٞ وَلَٰكِن لَّا تَشۡعُرُونَ",
+        why: "Do not say of those killed in the way of Allah: dead. Rather, they are alive — but you do not perceive it. La tash'urun: shu'ur is perception through the senses. The verse does not say their life is imaginary; it says it lies outside what your senses can register.\n\nIt is placed in a passage about loss. The next verses promise trial — with fear, hunger, and loss of wealth, lives and crops — and give glad tidings to the patient, who say: we belong to Allah, and to Him we return (2:155-156). The first loss named is the one in this verse: the person killed.\n\nAl 'Imran says it again, with more: do not even think of them as dead; they are alive with their Lord, receiving provision, rejoicing (3:169-170). The Prophet ﷺ said their souls are in green birds that roam Paradise (Muslim 1887).",
+        whyAr: "﴿وَلَا تَقُولُواْ لِمَن يُقۡتَلُ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتُۢۚ بَلۡ أَحۡيَآءٞ وَلَٰكِن لَّا تَشۡعُرُونَ﴾. والشعورُ الإدراكُ بالحواسّ؛ فالآيةُ لا تقول إنّ حياتهم وهم، بل تقول إنها خارجُ ما تدركه حواسُّك.\n\nوهي في مقطعٍ عن الفقد: فالآياتُ التي تليها تَعِد بالابتلاء ﴿بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ﴾، وتبشّر الصابرين الذين يقولون عند المصيبة كلمةَ الاسترجاع. وأوّلُ فقدٍ يُذكر هو الذي في هذه الآية: من قُتل.\n\nوآلُ عمران تقولها مرّةً أخرى بأكثر: ﴿وَلَا تَحۡسَبَنَّ ٱلَّذِينَ قُتِلُواْ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتَۢاۚ بَلۡ أَحۡيَآءٌ عِندَ رَبِّهِمۡ يُرۡزَقُونَ﴾. وقال النبيّ ﷺ إنّ أرواحهم في طيرٍ خضر تسرح في الجنّة (مسلم ١٨٨٧).",
+        plain: "Do not call them dead — they are alive, but you do not perceive it. The verse places their life outside what the senses register, and opens a passage about loss: fear, hunger, and the loss of wealth, lives and crops, met with 'we belong to Allah' (2:155-156).",
+        plainAr: "لا تقولوا عنهم أموات، فهم أحياءٌ لكنكم لا تشعرون. فالآيةُ تجعل حياتهم خارجَ ما تدركه الحواسّ، وتفتتح مقطعًا عن الفقد: الخوفِ والجوعِ وذهابِ المال والأهل والزرع، يُقابَل بكلمة الاسترجاع.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:169)",
+            ar: "وَلَا تَحۡسَبَنَّ ٱلَّذِينَ قُتِلُواْ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتَۢاۚ بَلۡ أَحۡيَآءٌ عِندَ رَبِّهِمۡ يُرۡزَقُونَ",
+            en: "And never think of those who have been killed in the cause of Allah as dead. Rather, they are alive with their Lord, receiving provision,",
+            how: "Al 'Imran says it again, with more: do not even think of them as dead — they are alive with their Lord, receiving provision.",
+            howAr: "آلُ عمران تقولها مرّةً أخرى بأكثر: ﴿وَلَا تَحۡسَبَنَّ ٱلَّذِينَ قُتِلُواْ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتَۢاۚ بَلۡ أَحۡيَآءٌ عِندَ رَبِّهِمۡ يُرۡزَقُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:156)",
+            ar: "ٱلَّذِينَ إِذَآ أَصَٰبَتۡهُم مُّصِيبَةٞ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ",
+            en: "Who, when disaster strikes them, say, \"Indeed we belong to Allah, and indeed to Him we will return.\"",
+            how: "Two verses later the passage gives the words for every loss, this one included: we belong to Allah, and to Him we return.",
+            howAr: "وبعد آيتين يذكر المقطعُ كلماتِ كلّ فقد، وهذا منه: ﴿إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:155)",
+            ar: "وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ",
+            en: "And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient,",
+            how: "The next verse opens the passage on loss: We will test you with something of fear and hunger, and loss of wealth, lives and crops.",
+            howAr: "والآيةُ التي تليها تفتح مقطعَ الفقد: ﴿وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:154), read with 2:155-156 and Al 'Imran (3:169-170); the souls in green birds: Sahih Muslim 1887",
+        refAr: "سورة البقرة، الآية ١٥٤، مع الآيتين ١٥٥–١٥٦ وسورة آل عمران ١٦٩–١٧٠؛ وأرواحُهم في طيرٍ خضر: صحيح مسلم ١٨٨٧",
+        strength: "quran"
+      },
+      {
+        n: 157,
+        ar: "أُوْلَٰٓئِكَ عَلَيۡهِمۡ صَلَوَٰتٞ مِّن رَّبِّهِمۡ وَرَحۡمَةٞۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُهۡتَدُونَ",
+        why: "Those — upon them are blessings from their Lord, and mercy; and those are the guided. This is what is given to the people of the verse before, who said, when calamity struck: we belong to Allah, and to Him we return (2:156).\n\nThree gifts, and each is larger than the loss. Salawat, in the plural — blessings again and again, the same word used for Allah's blessing upon the believers in Al-Ahzab (33:43). Rahmah — mercy. And al-muhtadun — they are the guided: the calamity, met this way, turns out to have been a road.\n\nUmm Salamah said the Prophet ﷺ taught that whoever is struck by a calamity and says what Allah commanded — we belong to Allah and to Him we return; O Allah, reward me in my calamity and give me something better than it in exchange — Allah gives him something better. When her husband Abu Salamah died she said it, wondering who could be better than Abu Salamah — and Allah gave her the Messenger of Allah ﷺ (Muslim 918).",
+        whyAr: "﴿أُوْلَٰٓئِكَ عَلَيۡهِمۡ صَلَوَٰتٞ مِّن رَّبِّهِمۡ وَرَحۡمَةٞۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُهۡتَدُونَ﴾. وهذا ما يُعطاه أهلُ الآية التي قبلها، الذين قالوا عند المصيبة: ﴿إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ﴾.\n\nثلاثةُ عطايا، كلٌّ منها أكبرُ من المصيبة: صلواتٌ بالجمع — صلاةٌ بعد صلاة — وهو اللفظُ الذي تصف به الأحزابُ صلاتَه على أهل الإيمان. ورحمة. ثم ﴿وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُهۡتَدُونَ﴾، فالمصيبةُ إذا قوبلت هكذا كانت طريقًا.\n\nوروت أمُّ سلمة أنّ النبيّ ﷺ قال: ما من مسلمٍ تصيبه مصيبةٌ فيقول ما أمره الله — الاسترجاعَ ثم «اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا» — إلا أخلف الله له خيرًا منها. فلمّا مات أبو سلمة قالتها، وهي تقول في نفسها: أيُّ المسلمين خيرٌ من أبي سلمة؟ فأخلف الله لها رسولَ الله ﷺ (مسلم ٩١٨).",
+        plain: "Those who meet a calamity with 'we belong to Allah' are given blessings, mercy, and guidance — each larger than the loss. Umm Salamah said the prayer for something better when her husband died, and Allah gave her the Messenger of Allah ﷺ (Muslim 918).",
+        plainAr: "من قابل المصيبةَ بالاسترجاع أُعطي صلواتٍ ورحمةً وهداية، وكلٌّ منها أكبرُ من الفقد. وقالت أمُّ سلمة الدعاءَ بالخلف الخير حين مات زوجها، فأخلف الله لها رسولَ الله ﷺ (مسلم ٩١٨).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:156)",
+            ar: "ٱلَّذِينَ إِذَآ أَصَٰبَتۡهُم مُّصِيبَةٞ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ",
+            en: "Who, when disaster strikes them, say, \"Indeed we belong to Allah, and indeed to Him we will return.\"",
+            how: "The verse before gives the words that earn this: when a calamity strikes them they say, we belong to Allah, and to Him we return.",
+            howAr: "والآيةُ التي قبلها تذكر الكلماتِ التي يُنال بها هذا: ﴿ٱلَّذِينَ إِذَآ أَصَٰبَتۡهُم مُّصِيبَةٞ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Ahzab (33:43)",
+            ar: "هُوَ ٱلَّذِي يُصَلِّي عَلَيۡكُمۡ وَمَلَٰٓئِكَتُهُۥ لِيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ وَكَانَ بِٱلۡمُؤۡمِنِينَ رَحِيمٗا",
+            en: "It is He who confers blessing upon you, and His angels [ask Him to do so] that He may bring you out from darknesses into the light. And ever is He, to the believers, Merciful.",
+            how: "Al-Ahzab uses the same word for the same gift to all believers: He it is who sends blessings upon you, and His angels.",
+            howAr: "الأحزابُ تستعمل اللفظَ نفسه للعطاء نفسه لكلّ المؤمنين: ﴿هُوَ ٱلَّذِي يُصَلِّي عَلَيۡكُمۡ وَمَلَٰٓئِكَتُهُۥ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:157), read with 2:156 and Al-Ahzab (33:43); Umm Salamah's prayer: Sahih Muslim 918",
+        refAr: "سورة البقرة، الآية ١٥٧، مع الآية ١٥٦ وسورة الأحزاب ٤٣؛ ودعاءُ أمّ سلمة: صحيح مسلم ٩١٨",
+        strength: "hadith"
+      },
+      {
+        n: 171,
+        ar: "وَمَثَلُ ٱلَّذِينَ كَفَرُواْ كَمَثَلِ ٱلَّذِي يَنۡعِقُ بِمَا لَا يَسۡمَعُ إِلَّا دُعَآءٗ وَنِدَآءٗۚ صُمُّۢ بُكۡمٌ عُمۡيٞ فَهُمۡ لَا يَعۡقِلُونَ",
+        why: "The likeness of those who disbelieve is that of one who shouts at what hears nothing but a call and a cry — deaf, dumb, blind; they do not reason. Na'aqa is the shepherd's shout at his flock: the sheep hear the voice and turn at the sound, but understand nothing of the words.\n\nThe verse answers a particular attitude. The verse before quotes it: when told to follow what Allah has sent down, they say, we will follow what we found our fathers upon (2:170). The call reaches their ears as noise; the meaning never arrives.\n\nAl-A'raf describes the same people from inside: they have hearts with which they do not understand, eyes with which they do not see, ears with which they do not hear — like cattle, or even more astray (7:179). And Al-Anfal puts it most sharply: the worst of creatures in the sight of Allah are the deaf and dumb who do not reason (8:22).",
+        whyAr: "﴿وَمَثَلُ ٱلَّذِينَ كَفَرُواْ كَمَثَلِ ٱلَّذِي يَنۡعِقُ بِمَا لَا يَسۡمَعُ إِلَّا دُعَآءٗ وَنِدَآءٗۚ صُمُّۢ بُكۡمٌ عُمۡيٞ فَهُمۡ لَا يَعۡقِلُونَ﴾. والنعيقُ صوتُ الراعي على غنمه: تسمع الصوتَ وتلتفت إليه، ولا تفهم من الكلام شيئًا.\n\nوالآيةُ تجيب عن موقفٍ بعينه، تذكره الآيةُ التي قبلها: ﴿وَإِذَا قِيلَ لَهُمُ ٱتَّبِعُواْ مَآ أَنزَلَ ٱللَّهُ قَالُواْ بَلۡ نَتَّبِعُ مَآ أَلۡفَيۡنَا عَلَيۡهِ ءَابَآءَنَآۚ﴾. فالدعوةُ تصل آذانَهم صوتًا، ولا يصل المعنى أبدًا.\n\nوالأعرافُ تصف القومَ أنفسهم من الداخل: ﴿لَهُمۡ قُلُوبٞ لَّا يَفۡقَهُونَ بِهَا وَلَهُمۡ أَعۡيُنٞ لَّا يُبۡصِرُونَ بِهَا وَلَهُمۡ ءَاذَانٞ لَّا يَسۡمَعُونَ بِهَآۚ أُوْلَٰٓئِكَ كَٱلۡأَنۡعَٰمِ بَلۡ هُمۡ أَضَلُّۚ﴾. والأنفالُ تقولها أشدَّ ما تكون: ﴿۞ إِنَّ شَرَّ ٱلدَّوَآبِّ عِندَ ٱللَّهِ ٱلصُّمُّ ٱلۡبُكۡمُ ٱلَّذِينَ لَا يَعۡقِلُونَ﴾.",
+        plain: "Like sheep hearing a shepherd's shout: the sound arrives, the meaning never does. The verse answers those who said 'we will follow what we found our fathers upon' (2:170) — the call reaches their ears only as noise.",
+        plainAr: "كغنمٍ تسمع صوتَ الراعي: يصل الصوتُ ولا يصل المعنى. والآيةُ تجيب من قالوا إنهم يتّبعون ما وجدوا عليه آباءهم، فالدعوةُ لا تصل آذانَهم إلا صوتًا.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:179)",
+            ar: "وَلَقَدۡ ذَرَأۡنَا لِجَهَنَّمَ كَثِيرٗا مِّنَ ٱلۡجِنِّ وَٱلۡإِنسِۖ لَهُمۡ قُلُوبٞ لَّا يَفۡقَهُونَ بِهَا وَلَهُمۡ أَعۡيُنٞ لَّا يُبۡصِرُونَ بِهَا وَلَهُمۡ ءَاذَانٞ لَّا يَسۡمَعُونَ بِهَآۚ أُوْلَٰٓئِكَ كَٱلۡأَنۡعَٰمِ بَلۡ هُمۡ أَضَلُّۚ أُوْلَٰٓئِكَ هُمُ ٱلۡغَٰفِلُونَ",
+            en: "And We have certainly created for Hell many of the jinn and mankind. They have hearts with which they do not understand, they have eyes with which they do not see, and they have ears with which they do not hear. Those are like livestock; rather, they are more astray. It is they who are the heedless.",
+            how: "Al-A'raf describes the same people from inside: hearts that do not understand, eyes that do not see, ears that do not hear.",
+            howAr: "الأعرافُ تصف القومَ أنفسهم من الداخل: ﴿لَهُمۡ قُلُوبٞ لَّا يَفۡقَهُونَ بِهَا وَلَهُمۡ أَعۡيُنٞ لَّا يُبۡصِرُونَ بِهَا وَلَهُمۡ ءَاذَانٞ لَّا يَسۡمَعُونَ بِهَآۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:170)",
+            ar: "وَإِذَا قِيلَ لَهُمُ ٱتَّبِعُواْ مَآ أَنزَلَ ٱللَّهُ قَالُواْ بَلۡ نَتَّبِعُ مَآ أَلۡفَيۡنَا عَلَيۡهِ ءَابَآءَنَآۚ أَوَلَوۡ كَانَ ءَابَآؤُهُمۡ لَا يَعۡقِلُونَ شَيۡـٔٗا وَلَا يَهۡتَدُونَ",
+            en: "And when it is said to them, \"Follow what Allah has revealed,\" they say, \"Rather, we will follow that which we found our fathers doing.\" Even though their fathers understood nothing, nor were they guided?",
+            how: "The verse before gives the attitude this answers: when told to follow what Allah sent down, they say, we will follow what we found our fathers upon.",
+            howAr: "والآيةُ التي قبلها تذكر الموقفَ الذي تجيبه: ﴿وَإِذَا قِيلَ لَهُمُ ٱتَّبِعُواْ مَآ أَنزَلَ ٱللَّهُ قَالُواْ بَلۡ نَتَّبِعُ مَآ أَلۡفَيۡنَا عَلَيۡهِ ءَابَآءَنَآۚ﴾."
+          },
+          {
+            ref: "Surah Al-Anfal (8:22)",
+            ar: "۞ إِنَّ شَرَّ ٱلدَّوَآبِّ عِندَ ٱللَّهِ ٱلصُّمُّ ٱلۡبُكۡمُ ٱلَّذِينَ لَا يَعۡقِلُونَ",
+            en: "Indeed, the worst of living creatures in the sight of Allah are the deaf and dumb who do not use reason.",
+            how: "Al-Anfal puts it most sharply: the worst of creatures in the sight of Allah are the deaf and dumb who do not reason.",
+            howAr: "الأنفالُ تقولها أشدَّ ما تكون: ﴿۞ إِنَّ شَرَّ ٱلدَّوَآبِّ عِندَ ٱللَّهِ ٱلصُّمُّ ٱلۡبُكۡمُ ٱلَّذِينَ لَا يَعۡقِلُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:171), read with 2:170, Al-A'raf (7:179) and Al-Anfal (8:22)",
+        refAr: "سورة البقرة، الآية ١٧١، مع الآية ١٧٠ وسورة الأعراف ١٧٩ وسورة الأنفال ٢٢",
+        strength: "lugha"
       }
     ]
   },
@@ -3703,6 +3873,13 @@ const TADABBUR = {
             en: "When he came to his Lord with a sound heart",
             how: "Ibrahim asks to come on the Last Day with a sound heart; As-Saffat says that is how he came to his Lord. The phrase 'a sound heart' is in the Quran only twice, and both times it is about Ibrahim: the prayer, and the answer.",
             howAr: "إبراهيمُ يرجو أن يأتي يومَ القيامة بقلبٍ سليم، والصافّاتُ تقول إنه هكذا جاء ربَّه: ﴿إِذۡ جَآءَ رَبَّهُۥ بِقَلۡبٖ سَلِيمٍ﴾. ولم تُذكر عبارةُ القلب السليم في القرآن إلا في هذين الموضعين، وكلاهما في إبراهيم: الدعاءُ، والجواب."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:10)",
+            ar: "فِي قُلُوبِهِم مَّرَضٞ فَزَادَهُمُ ٱللَّهُ مَرَضٗاۖ وَلَهُمۡ عَذَابٌ أَلِيمُۢ بِمَا كَانُواْ يَكۡذِبُونَ",
+            en: "In their hearts is disease, so Allah has increased their disease; and for them is a painful punishment because they [habitually] used to lie.",
+            how: "Ash-Shu'ara asks for a sound heart; Al-Baqarah names its opposite at the very start of the Quran: in their hearts is a disease.",
+            howAr: "الشعراءُ تسأل القلبَ السليم، والبقرةُ تسمّي ضدَّه في أوّل القرآن: ﴿فِي قُلُوبِهِم مَّرَضٞ فَزَادَهُمُ ٱللَّهُ مَرَضٗاۖ﴾."
           }
         ],
         ref: "Surah Ash-Shu'ara (26:88-89) · Al-Mufradat, Ar-Raghib al-Isfahani, entry s-l-m",
@@ -4877,6 +5054,60 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:133), read with 3:134 and Al-Hadid (57:21)",
         refAr: "سورة آل عمران، الآية ١٣٣، مع الآية ١٣٤ وسورة الحديد ٢١",
         strength: "quran"
+      },
+      {
+        n: 2,
+        ar: "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ",
+        why: "Allah — there is no god but He, the Ever-Living, the Sustainer of all. Al 'Imran opens with the exact words that open Ayat al-Kursi (2:255). Two surahs side by side, and the second begins where the greatest verse of the first begins.\n\nAl-Hayy al-Qayyum — the two names together appear in only three places in the Quran: here, in Ayat al-Kursi, and in Ta-Ha: faces will be humbled before the Ever-Living, the Sustainer (20:111). Al-Hayy is a life that has no beginning and no end; al-Qayyum is the One who stands by Himself and keeps everything else standing.\n\nThe commentators connected the opening of Al 'Imran with the delegation of Christians from Najran who came to debate with the Prophet ﷺ. The answer starts before the debate does: the One who is worshipped is the One who is ever-living and holds all things up — a description that fits nothing created.",
+        whyAr: "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ﴾. تُفتتح آلُ عمران بالكلمات نفسها التي تُفتتح بها آيةُ الكرسيّ. سورتان متجاورتان، والثانيةُ تبدأ من حيث تبدأ أعظمُ آيةٍ في الأولى.\n\nوالاسمان معًا لم يجتمعا في القرآن إلا في ثلاثة مواضع: هنا، وفي آية الكرسيّ، وفي سورة طه: ﴿وَعَنَتِ ٱلۡوُجُوهُ لِلۡحَيِّ ٱلۡقَيُّومِۖ﴾. فالحيُّ حياتُه بلا بدايةٍ ولا نهاية، والقيّومُ القائمُ بنفسه المقيمُ لغيره.\n\nوربط المفسّرون مطلعَ آل عمران بوفد نصارى نجران الذين جاؤوا يجادلون النبيّ ﷺ. فالجوابُ يبدأ قبل أن يبدأ الجدال: المعبودُ حيٌّ قيّومٌ، وهذا وصفٌ لا يصدق على شيءٍ مخلوق.",
+        plain: "Al 'Imran opens with the same words that open Ayat al-Kursi — and al-Hayy al-Qayyum, the Ever-Living, the Sustainer, appear together in only three places (2:255, 3:2, 20:111). The One worshipped is the One who lives and holds everything up.",
+        plainAr: "تُفتتح آلُ عمران بالكلمات التي تُفتتح بها آيةُ الكرسيّ، والاسمان الحيُّ القيّوم لم يجتمعا إلا في ثلاثة مواضع. فالمعبودُ هو الحيُّ الذي يُقيم كلَّ شيء.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:255)",
+            ar: "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ",
+            en: "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+            how: "Ayat al-Kursi opens with the same words — the surah before, the greatest verse: Allah, there is no god but He, the Ever-Living, the Sustainer.",
+            howAr: "آيةُ الكرسيّ تُفتتح بالكلمات نفسها، في السورة السابقة، وهي أعظمُ آية: ﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ﴾."
+          },
+          {
+            ref: "Surah Ta-Ha (20:111)",
+            ar: "۞ وَعَنَتِ ٱلۡوُجُوهُ لِلۡحَيِّ ٱلۡقَيُّومِۖ وَقَدۡ خَابَ مَنۡ حَمَلَ ظُلۡمٗا",
+            en: "And [all] faces will be humbled before the Ever-Living, the Sustainer of existence. And he will have failed who carries injustice.",
+            how: "The third and last place the two names come together: faces will be humbled before the Ever-Living, the Sustainer.",
+            howAr: "والموضعُ الثالثُ والأخير الذي يجتمع فيه الاسمان: ﴿وَعَنَتِ ٱلۡوُجُوهُ لِلۡحَيِّ ٱلۡقَيُّومِۖ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:2), read with Al-Baqarah (2:255) and Ta-Ha (20:111); the delegation of Najran: Tafsir Ibn Kathir on 3:1-2",
+        refAr: "سورة آل عمران، الآية ٢، مع سورة البقرة ٢٥٥ وسورة طه ١١١؛ ووفدُ نجران: تفسير ابن كثير عند الآيات الأولى",
+        strength: "quran"
+      },
+      {
+        n: 174,
+        ar: "فَٱنقَلَبُواْ بِنِعۡمَةٖ مِّنَ ٱللَّهِ وَفَضۡلٖ لَّمۡ يَمۡسَسۡهُمۡ سُوٓءٞ وَٱتَّبَعُواْ رِضۡوَٰنَ ٱللَّهِۗ وَٱللَّهُ ذُو فَضۡلٍ عَظِيمٍ",
+        why: "So they returned with favour from Allah and bounty; no harm touched them; and they followed the pleasure of Allah — and Allah is the possessor of great bounty. This is the outcome of the verse before: the wounded who went out again after Uhud, were told an army had gathered against them, and said: Allah is enough for us, and the best disposer of affairs (3:173).\n\nFour things in one sentence. Ni'mah — favour; fadl — bounty, more than was owed; lam yamsashum su' — not even a touch of harm; and ittaba'u ridwan Allah — they followed what pleases Him. They had gone out expecting a fight, and came back with gifts and without a scratch.\n\nThe next verse names who had frightened them: that was only Satan, frightening you with his allies — so do not fear them, and fear Me, if you are believers (3:175). The threat was real enough to be heard, and empty enough to fall apart when it was met with reliance on Allah.",
+        whyAr: "﴿فَٱنقَلَبُواْ بِنِعۡمَةٖ مِّنَ ٱللَّهِ وَفَضۡلٖ لَّمۡ يَمۡسَسۡهُمۡ سُوٓءٞ وَٱتَّبَعُواْ رِضۡوَٰنَ ٱللَّهِۗ وَٱللَّهُ ذُو فَضۡلٍ عَظِيمٍ﴾. وهذه عاقبةُ الآية التي قبلها: الجرحى الذين خرجوا بعد أُحد مرّةً أخرى، فقيل لهم إنّ جيشًا قد جُمع لهم، فقالوا: ﴿حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾.\n\nأربعةُ أمورٍ في جملةٍ واحدة: نعمة، وفضلٌ — أكثرُ ممّا يُستحقّ — و﴿لَّمۡ يَمۡسَسۡهُمۡ سُوٓءٞ﴾، و﴿وَٱتَّبَعُواْ رِضۡوَٰنَ ٱللَّهِۗ﴾. خرجوا يتوقّعون قتالًا، فرجعوا بالعطايا دون أن يُخدشوا.\n\nوالآيةُ التي تليها تسمّي من أخافهم: ﴿إِنَّمَا ذَٰلِكُمُ ٱلشَّيۡطَٰنُ يُخَوِّفُ أَوۡلِيَآءَهُۥ فَلَا تَخَافُوهُمۡ وَخَافُونِ إِن كُنتُم مُّؤۡمِنِينَ﴾. فالتهديدُ كان حقيقيًّا بما يكفي ليُسمع، وفارغًا بما يكفي لينهار حين قوبل بالتوكّل.",
+        plain: "Those who answered a threat with 'Allah is enough for us' came back with favour, bounty, not a touch of harm — and the pleasure of Allah. The next verse names who had frightened them: only Satan, frightening with his allies (3:175).",
+        plainAr: "من أجابوا التهديدَ بقولهم حسبنا الله رجعوا بنعمةٍ وفضل، لم يمسّهم سوء، وفازوا برضا ربّهم. والآيةُ التالية تسمّي من أخافهم: الشيطانُ وأتباعُه.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:173)",
+            ar: "ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ",
+            en: "Those to whom hypocrites said, \"Indeed, the people have gathered against you, so fear them.\" But it [merely] increased them in faith, and they said, \"Sufficient for us is Allah, and [He is] the best Disposer of affairs.\"",
+            how: "The verse before is what earned it: told that an army had gathered against them, they said, Allah is enough for us, and the best disposer of affairs.",
+            howAr: "والآيةُ التي قبلها هي ما نالوا به ذلك: ﴿فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:175)",
+            ar: "إِنَّمَا ذَٰلِكُمُ ٱلشَّيۡطَٰنُ يُخَوِّفُ أَوۡلِيَآءَهُۥ فَلَا تَخَافُوهُمۡ وَخَافُونِ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "That is only Satan who frightens [you] of his supporters. So fear them not, but fear Me, if you are [indeed] believers.",
+            how: "The next verse names who had frightened them: that was only Satan, frightening you with his allies — so fear Me instead.",
+            howAr: "والآيةُ التي تليها تسمّي من أخافهم: ﴿إِنَّمَا ذَٰلِكُمُ ٱلشَّيۡطَٰنُ يُخَوِّفُ أَوۡلِيَآءَهُۥ فَلَا تَخَافُوهُمۡ وَخَافُونِ إِن كُنتُم مُّؤۡمِنِينَ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:174), read with 3:173 and 3:175",
+        refAr: "سورة آل عمران، الآية ١٧٤، مع الآيتين ١٧٣ و١٧٥",
+        strength: "quran"
       }
     ]
   },
@@ -5664,6 +5895,33 @@ const TADABBUR = {
         ref: "Surah Al-Ma'idah (5:27), read with 5:28, 5:32 and Al-Hajj (22:37); the first son of Adam's share: Sahih al-Bukhari 3335, from Ibn Mas'ud",
         refAr: "سورة المائدة، الآية ٢٧، مع الآيتين ٢٨ و٣٢ وسورة الحجّ ٣٧؛ ونصيبُ ابن آدم الأوّل: صحيح البخاري ٣٣٣٥، عن ابن مسعود رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 28,
+        ar: "لَئِنۢ بَسَطتَ إِلَيَّ يَدَكَ لِتَقۡتُلَنِي مَآ أَنَا۠ بِبَاسِطٖ يَدِيَ إِلَيۡكَ لِأَقۡتُلَكَۖ إِنِّيٓ أَخَافُ ٱللَّهَ رَبَّ ٱلۡعَٰلَمِينَ",
+        why: "If you stretch out your hand to kill me, I will not stretch out my hand to kill you — I fear Allah, Lord of the worlds. The son of Adam whose offering was accepted answers his brother's threat (5:27). He does not threaten back.\n\nRead the purpose in his sentence: li-aqtulak — to kill you. The commentators discussed whether he refused to defend himself at all, or refused to become a killer — to make his brother's death his aim. Either way, the reason he gives is the same: I fear Allah, Lord of the worlds.\n\nAnd the next verse says what he wanted his brother to understand: I want you to carry my sin and your own, and become one of the people of the Fire — and that is the recompense of the wrongdoers (5:29). The commentators read it as: if one of us must be the killer, let it not be me. The murder that followed was the first on earth, and a share of every unjust killing since is charged to the one who began it (al-Bukhari 3335).",
+        whyAr: "﴿لَئِنۢ بَسَطتَ إِلَيَّ يَدَكَ لِتَقۡتُلَنِي مَآ أَنَا۠ بِبَاسِطٖ يَدِيَ إِلَيۡكَ لِأَقۡتُلَكَۖ إِنِّيٓ أَخَافُ ٱللَّهَ رَبَّ ٱلۡعَٰلَمِينَ﴾. ابنُ آدم الذي تُقبّل منه يجيب تهديدَ أخيه، ولا يردّ التهديدَ بمثله.\n\nوانظر إلى الغاية في جملته: لأقتلك. فقد بحث المفسّرون: هل رفض أن يدفع عن نفسه أصلًا، أم رفض أن يصير قاتلًا يقصد موتَ أخيه؟ وعلى القولين فالسببُ الذي يذكره واحد: ﴿إِنِّيٓ أَخَافُ ٱللَّهَ رَبَّ ٱلۡعَٰلَمِينَ﴾.\n\nوالآيةُ التي تليها تقول ما أراد أن يفهمه أخوه: ﴿إِنِّيٓ أُرِيدُ أَن تَبُوٓأَ بِإِثۡمِي وَإِثۡمِكَ فَتَكُونَ مِنۡ أَصۡحَٰبِ ٱلنَّارِۚ وَذَٰلِكَ جَزَٰٓؤُاْ ٱلظَّٰلِمِينَ﴾. وقرأها المفسّرون: إن كان لا بدّ أن يكون أحدُنا القاتلَ فلا أكونه. والقتلُ الذي وقع بعد ذلك أوّلُ قتلٍ على الأرض، وعلى من بدأه كِفلٌ من كلّ نفسٍ تُقتل ظلمًا بعده (البخاري ٣٣٣٥).",
+        plain: "Threatened with murder, the son of Adam refused to answer in kind: I will not stretch out my hand to kill you — I fear Allah. The commentators read his next words as: if one of us must be the killer, let it not be me (5:29).",
+        plainAr: "هُدّد ابنُ آدم بالقتل فرفض أن يردّ بمثله: لن أبسط يدي لأقتلك، فأنا أخشى ربّي. وقرأ المفسّرون كلامَه التالي: إن كان لا بدّ أن يكون أحدُنا القاتلَ فلا أكونه.",
+        links: [
+          {
+            ref: "Surah Al-Ma'idah (5:27)",
+            ar: "۞ وَٱتۡلُ عَلَيۡهِمۡ نَبَأَ ٱبۡنَيۡ ءَادَمَ بِٱلۡحَقِّ إِذۡ قَرَّبَا قُرۡبَانٗا فَتُقُبِّلَ مِنۡ أَحَدِهِمَا وَلَمۡ يُتَقَبَّلۡ مِنَ ٱلۡأٓخَرِ قَالَ لَأَقۡتُلَنَّكَۖ قَالَ إِنَّمَا يَتَقَبَّلُ ٱللَّهُ مِنَ ٱلۡمُتَّقِينَ",
+            en: "And recite to them the story of Adam's two sons, in truth, when they both offered a sacrifice [to Allah], and it was accepted from one of them but was not accepted from the other. Said [the latter], \"I will surely kill you.\" Said [the former], \"Indeed, Allah only accepts from the righteous [who fear Him].",
+            how: "The verse before is the threat he answers, and the sentence that came first: Allah only accepts from those who fear Him.",
+            howAr: "والآيةُ التي قبلها فيها التهديدُ الذي يجيبه، والجملةُ التي سبقته: ﴿قَالَ لَأَقۡتُلَنَّكَۖ قَالَ إِنَّمَا يَتَقَبَّلُ ٱللَّهُ مِنَ ٱلۡمُتَّقِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Ma'idah (5:29)",
+            ar: "إِنِّيٓ أُرِيدُ أَن تَبُوٓأَ بِإِثۡمِي وَإِثۡمِكَ فَتَكُونَ مِنۡ أَصۡحَٰبِ ٱلنَّارِۚ وَذَٰلِكَ جَزَٰٓؤُاْ ٱلظَّٰلِمِينَ",
+            en: "Indeed I want you to obtain [thereby] my sin and your sin so you will be among the companions of the Fire. And that is the recompense of wrongdoers.\"",
+            how: "The next verse is what he wanted his brother to understand: I want you to carry my sin and your own, and become one of the people of the Fire.",
+            howAr: "والآيةُ التي تليها ما أراد أن يفهمه أخوه: ﴿إِنِّيٓ أُرِيدُ أَن تَبُوٓأَ بِإِثۡمِي وَإِثۡمِكَ فَتَكُونَ مِنۡ أَصۡحَٰبِ ٱلنَّارِۚ وَذَٰلِكَ جَزَٰٓؤُاْ ٱلظَّٰلِمِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Ma'idah (5:28), read with 5:27 and 5:29; the first son of Adam's share: Sahih al-Bukhari 3335, from Ibn Mas'ud",
+        refAr: "سورة المائدة، الآية ٢٨، مع الآيتين ٢٧ و٢٩؛ ونصيبُ ابن آدم الأوّل: صحيح البخاري ٣٣٣٥، عن ابن مسعود رضي الله عنه",
+        strength: "tafsir"
       }
     ]
   },
@@ -10560,6 +10818,13 @@ const TADABBUR = {
             en: "O you who have believed, remember Allah with much remembrance And exalt Him morning and afternoon.",
             how: "The two verses before give the remembrance this answers: remember Allah with much remembrance, and glorify Him morning and evening.",
             howAr: "والآيتان قبلها تذكران الذكرَ الذي يجيبه هذا: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرٗا كَثِيرٗا﴾ ﴿وَسَبِّحُوهُ بُكۡرَةٗ وَأَصِيلًا﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:157)",
+            ar: "أُوْلَٰٓئِكَ عَلَيۡهِمۡ صَلَوَٰتٞ مِّن رَّبِّهِمۡ وَرَحۡمَةٞۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُهۡتَدُونَ",
+            en: "Those are the ones upon whom are blessings from their Lord and mercy. And it is those who are the [rightly] guided.",
+            how: "Al-Ahzab says He sends blessings upon the believers; Al-Baqarah names the moment they are promised by name: to those who say 'we belong to Allah' when calamity strikes.",
+            howAr: "الأحزابُ تقول إنه يصلّي على المؤمنين، والبقرةُ تذكر لحظةً يُوعَدون فيها بذلك صراحة: عند المصيبة، لمن استرجع: ﴿أُوْلَٰٓئِكَ عَلَيۡهِمۡ صَلَوَٰتٞ مِّن رَّبِّهِمۡ وَرَحۡمَةٞۖ﴾."
           }
         ],
         ref: "Surah Al-Ahzab (33:43), read with 33:41-42, 33:56 and Al-Baqarah (2:257); blessings upon the teacher of good: Jami' at-Tirmidhi 2685, from Abu Umamah — authenticated by al-Albani",

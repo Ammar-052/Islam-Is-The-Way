@@ -1366,6 +1366,13 @@ const TADABBUR = {
             en: "And do not say about those who are killed in the way of Allah, \"They are dead.\" Rather, they are alive, but you perceive [it] not.",
             how: "Two verses earlier the passage begins with the hardest loss — those killed in the way of Allah — and says they are not dead.",
             howAr: "وقبلها بآيتين يبدأ المقطعُ بأشدّ الفقد — من قُتل في سبيل الله — ويقول إنهم ليسوا أمواتًا: ﴿بَلۡ أَحۡيَآءٞ وَلَٰكِن لَّا تَشۡعُرُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:155)",
+            ar: "وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ",
+            en: "And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient,",
+            how: "The verse before names the tests that make the patient: something of fear and hunger, and loss of wealth, lives and fruits — and gives them the good news.",
+            howAr: "والآيةُ التي قبلها تذكر الابتلاءَ الذي يُعرف به الصابرون، وتبشّرهم: ﴿وَبَشِّرِ ٱلصَّٰبِرِينَ﴾."
           }
         ]
       },
@@ -1423,7 +1430,14 @@ const TADABBUR = {
           en: "“Only those believe in Our verses who, when they are reminded by them, fall down in prostration and exalt [Allah] with praise of their Lord, and they are not arrogant.”",
           how: "The believer defined as the exact opposite of what happened here: one who, when reminded of the verses, falls down prostrate and is NOT arrogant. The same root for arrogance in both places — so the line between the two is not knowledge or evidence, both of which Iblees had, but whether a person will bow.",
           howAr: "حُدّ المؤمنُ هناك بضدّ ما وقع هنا: من إذا ذُكّر بالآيات خرّ ساجدًا و**لم يستكبر**. ومادّةُ الاستكبار واحدةٌ في الموضعين — فالفاصلُ بين الحالين ليس علمًا ولا بيّنةً، وقد كانا لإبليس، وإنما هو أن يسجد المرءُ أو يأبى."
-        }
+        },
+          {
+            ref: "Surah Al-A'raf (7:12)",
+            ar: "قَالَ مَا مَنَعَكَ أَلَّا تَسۡجُدَ إِذۡ أَمَرۡتُكَۖ قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ",
+            en: "[Allah] said, \"What prevented you from prostrating when I commanded you?\" [Satan] said, \"I am better than him. You created me from fire and created him from clay.\"",
+            how: "Al-A'raf gives the reason Iblis gave for refusing: I am better than him — You created me from fire and him from clay.",
+            howAr: "والأعرافُ تذكر السببَ الذي قاله إبليس: ﴿أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ﴾."
+          }
         ],
         ref: "Surah Al-Baqarah (2:34)",
         strength: "quran"
@@ -2680,6 +2694,40 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:171), read with 2:170, Al-A'raf (7:179) and Al-Anfal (8:22)",
         refAr: "سورة البقرة، الآية ١٧١، مع الآية ١٧٠ وسورة الأعراف ١٧٩ وسورة الأنفال ٢٢",
         strength: "lugha"
+      },
+      {
+        n: 155,
+        ar: "وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ",
+        why: "We will surely test you with something of fear and hunger, and loss of wealth, lives and fruits — and give good news to those who are patient. The test is announced before it comes, with the strongest emphasis Arabic has: la-nabluwannakum, We will certainly test you. A blow you were warned of lands softer.\n\nAnd the small word bi-shay'in — 'with something of' — makes it smaller still. Az-Zamakhshari said Allah made it little to show that every trial, however great, has something greater above it; to lighten it for them; and to show them that His mercy stays with them in every state.\n\nThe good news goes to the patient, and the next verse says who they are: those who, when a calamity strikes, say: we belong to Allah, and to Him we return (2:156). The Prophet ﷺ said: how wonderful is the believer's affair — all of it is good, and that is for no one but the believer: if good times reach him he gives thanks, and that is good for him; and if hardship reaches him he is patient, and that is good for him (Muslim 2999).",
+        whyAr: "﴿وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ﴾. والابتلاءُ مُعلَنٌ قبل أن يقع، بأقوى ما في العربيّة من توكيد: ﴿وَلَنَبۡلُوَنَّكُم﴾، فاللامُ والنونُ فيها للتوكيد. والضربةُ التي أُنذرتَ بها تقع أخفّ.\n\nوكلمةُ ﴿بِشَيۡءٖ﴾ تجعله أصغر: قال الزمخشريّ إنّ الله قلّله ليُعلم أنّ كلَّ بلاءٍ وإن عظُم ففوقه ما هو أعظم منه، وليخفّف عليهم، ويريهم أنّ رحمته معهم في كلّ حال.\n\nوالبشارةُ للصابرين، والآيةُ التالية تعرّفهم: ﴿ٱلَّذِينَ إِذَآ أَصَٰبَتۡهُم مُّصِيبَةٞ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ﴾. وقال النبيّ ﷺ: «عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ» (مسلم ٢٩٩٩).",
+        plain: "Every test is announced before it comes, and made small: 'something of' fear, hunger and loss — never all of it. The good news goes to the patient, and the Prophet ﷺ said the believer's affair is all good: thankful in ease, patient in hardship (Muslim 2999).",
+        plainAr: "كلُّ ابتلاءٍ مُعلَنٌ قبل وقوعه، ومُقلَّل: قليلٌ من الخوف، ومن الجوع، ومن النقص، لا كلُّه. والبشارةُ للصابرين، وقال النبيّ ﷺ إنّ أمر المؤمن كلَّه خير: يشكر في السرّاء، ويصبر في الضرّاء (مسلم ٢٩٩٩).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:154)",
+            ar: "وَلَا تَقُولُواْ لِمَن يُقۡتَلُ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتُۢۚ بَلۡ أَحۡيَآءٞ وَلَٰكِن لَّا تَشۡعُرُونَ",
+            en: "And do not say about those who are killed in the way of Allah, \"They are dead.\" Rather, they are alive, but you perceive [it] not.",
+            how: "The verse before begins with the hardest loss — those killed in Allah's way — and says: do not call them dead; they are alive.",
+            howAr: "والآيةُ التي قبلها تبدأ بأشدّ الفقد، وتقول: ﴿وَلَا تَقُولُواْ لِمَن يُقۡتَلُ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتُۢۚ بَلۡ أَحۡيَآءٞ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:156)",
+            ar: "ٱلَّذِينَ إِذَآ أَصَٰبَتۡهُم مُّصِيبَةٞ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ",
+            en: "Who, when disaster strikes them, say, \"Indeed we belong to Allah, and indeed to Him we will return.\"",
+            how: "The next verse says who the patient are: those who, when a calamity strikes, say: we belong to Allah, and to Him we return.",
+            howAr: "والآيةُ التالية تعرّف الصابرين: ﴿ٱلَّذِينَ إِذَآ أَصَٰبَتۡهُم مُّصِيبَةٞ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Ankabut (29:2)",
+            ar: "أَحَسِبَ ٱلنَّاسُ أَن يُتۡرَكُوٓاْ أَن يَقُولُوٓاْ ءَامَنَّا وَهُمۡ لَا يُفۡتَنُونَ",
+            en: "Do the people think that they will be left to say, \"We believe\" and they will not be tried?",
+            how: "Al-'Ankabut asks the same thing as a question: do people think they will be left to say 'we believe' and not be tested?",
+            howAr: "والعنكبوتُ تقول الشيءَ نفسه سؤالًا: ﴿أَحَسِبَ ٱلنَّاسُ أَن يُتۡرَكُوٓاْ أَن يَقُولُوٓاْ ءَامَنَّا وَهُمۡ لَا يُفۡتَنُونَ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:155), read with 2:154, 2:156 and Al-'Ankabut (29:2); the small 'something': az-Zamakhshari, al-Kashshaf; 'how wonderful is the believer's affair': Sahih Muslim 2999, from Suhayb",
+        refAr: "سورة البقرة، الآية ١٥٥، مع الآيتين ١٥٤ و١٥٦ وسورة العنكبوت ٢؛ وتقليلُ البلاء: الزمخشريّ في الكشّاف؛ وعجبًا لأمر المؤمن: صحيح مسلم ٢٩٩٩، عن صهيب رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -4186,6 +4234,13 @@ const TADABBUR = {
             en: "And those who strive for Us - We will surely guide them to Our ways. And indeed, Allah is with the doers of good.",
             how: "The surah's question at its start is answered at its end: whoever strives for Allah through the test is guided to His ways — and Allah is with the doers of good.",
             howAr: "سؤالُ السورة في أوّلها يُجاب عنه في آخرها: من جاهد لله في الامتحان هُدي إلى سبله: ﴿وَٱلَّذِينَ جَٰهَدُواْ فِينَا لَنَهۡدِيَنَّهُمۡ سُبُلَنَاۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلۡمُحۡسِنِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:155)",
+            ar: "وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ",
+            en: "And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient,",
+            how: "Al-Baqarah names the tests: something of fear and hunger, and loss of wealth, lives and fruits — and good news for the patient.",
+            howAr: "البقرةُ تسمّي الابتلاءَ: ﴿وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ﴾."
           }
         ],
         ref: "Surah Al-'Ankabut (29:2) · Al-Mufradat, Ar-Raghib al-Isfahani, entry f-t-n",
@@ -4349,6 +4404,13 @@ const TADABBUR = {
             en: "And [mention] when your Lord took from the children of Adam - from their loins - their descendants and made them testify of themselves, [saying to them], \"Am I not your Lord?\" They said, \"Yes, we have testified.\" [This] - lest you should say on the day of Resurrection, \"Indeed, we were of this unaware.\"",
             how: "Al-A'raf tells as a scene what Ar-Rum names as a nature: humanity drawn out and asked 'am I not your Lord?' Nobody remembers the scene; the fitrah is what it left behind.",
             howAr: "الأعرافُ تحكي مشهدًا ما تسمّيه الرومُ طبيعة: أُخرجت البشريّةُ وسُئلت: ﴿أَلَسۡتُ بِرَبِّكُمۡۖ﴾؟ ولا أحدَ يذكر المشهد؛ والفطرةُ هي ما تركه فينا."
+          },
+          {
+            ref: "Surah Al-An'am (6:79)",
+            ar: "إِنِّي وَجَّهۡتُ وَجۡهِيَ لِلَّذِي فَطَرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ حَنِيفٗاۖ وَمَآ أَنَا۠ مِنَ ٱلۡمُشۡرِكِينَ",
+            en: "Indeed, I have turned my face toward He who created the heavens and the earth, inclining toward truth, and I am not of those who associate others with Allah.\"",
+            how: "Ibrahim said the same two words of himself: I have turned my face to the One who brought the heavens and the earth into being, inclining to the truth.",
+            howAr: "وقال إبراهيمُ الكلمتين نفسيهما عن نفسه: ﴿إِنِّي وَجَّهۡتُ وَجۡهِيَ لِلَّذِي فَطَرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ حَنِيفٗاۖ﴾."
           }
         ],
         ref: "Surah Ar-Rum (30:30); the hadith: Sahih al-Bukhari 1358 and Sahih Muslim 2658, from Abu Hurayrah",
@@ -4869,6 +4931,13 @@ const TADABBUR = {
             en: "So they returned with favor from Allah and bounty, no harm having touched them. And they pursued the pleasure of Allah, and Allah is the possessor of great bounty.",
             how: "The next verse gives the outcome: they returned with favour from Allah and bounty, and no harm touched them.",
             howAr: "والآيةُ التي تليها تذكر العاقبة: ﴿فَٱنقَلَبُواْ بِنِعۡمَةٖ مِّنَ ٱللَّهِ وَفَضۡلٖ لَّمۡ يَمۡسَسۡهُمۡ سُوٓءٞ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:175)",
+            ar: "إِنَّمَا ذَٰلِكُمُ ٱلشَّيۡطَٰنُ يُخَوِّفُ أَوۡلِيَآءَهُۥ فَلَا تَخَافُوهُمۡ وَخَافُونِ إِن كُنتُم مُّؤۡمِنِينَ",
+            en: "That is only Satan who frightens [you] of his supporters. So fear them not, but fear Me, if you are [indeed] believers.",
+            how: "Two verses later the source of the fear is named: that is only Shaytan, frightening you of his allies — so fear Me.",
+            howAr: "وبعد آيتين يُسمّى مصدرُ الخوف: ﴿إِنَّمَا ذَٰلِكُمُ ٱلشَّيۡطَٰنُ يُخَوِّفُ أَوۡلِيَآءَهُۥ﴾."
           }
         ],
         ref: "Surah Al 'Imran (3:173), read with 3:172 and 3:174; those who went out after Uhud: Sahih al-Bukhari 4077, from 'A'ishah; Ibrahim and Muhammad ﷺ: Sahih al-Bukhari 4563, from Ibn Abbas",
@@ -5175,6 +5244,40 @@ const TADABBUR = {
         ],
         ref: "Surah Al 'Imran (3:85), read with 3:67, 3:84 and Al-Baqarah (2:62)",
         refAr: "سورة آل عمران، الآية ٨٥، مع الآيتين ٦٧ و٨٤ وسورة البقرة ٦٢",
+        strength: "tafsir"
+      },
+      {
+        n: 175,
+        ar: "إِنَّمَا ذَٰلِكُمُ ٱلشَّيۡطَٰنُ يُخَوِّفُ أَوۡلِيَآءَهُۥ فَلَا تَخَافُوهُمۡ وَخَافُونِ إِن كُنتُم مُّؤۡمِنِينَ",
+        why: "That is only Shaytan, frightening you of his allies — so do not fear them; fear Me, if you are believers. The verse comes after the believers answered 'Allah is enough for us, and He is the best to rely on' when they were told the people had gathered against them (3:173), and came home unharmed, with more of His favour (3:174).\n\nThe commentators read yukhawwifu awliya'ahu two ways: he frightens you with his allies — makes them look huge in your eyes — or he frightens his own allies, the hypocrites, while the believers stand firm. Either way, fear is his weapon.\n\nThe cure the verse gives is not 'be fearless' but 'fear Me': the fear of Allah drives out the fear of people. And An-Nisa says how strong the frightener really is: the plotting of Shaytan is weak (4:76).",
+        whyAr: "﴿إِنَّمَا ذَٰلِكُمُ ٱلشَّيۡطَٰنُ يُخَوِّفُ أَوۡلِيَآءَهُۥ فَلَا تَخَافُوهُمۡ وَخَافُونِ إِن كُنتُم مُّؤۡمِنِينَ﴾. وجاءت الآيةُ بعد أن قال المؤمنون: ﴿حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾ حين أُنذروا بأنّ العدوّ احتشد لقتالهم، فرجعوا سالمين، وقد أكرمهم الله بخيرٍ كثير.\n\nوللمفسّرين في ﴿يُخَوِّفُ أَوۡلِيَآءَهُۥ﴾ قولان: يخوّفكم بأوليائه، فيُضخّمهم في أعينكم، أو يخوّف أولياءه هو من المنافقين، والمؤمنون ثابتون. وعلى القولين فالخوفُ سلاحُه.\n\nوالعلاجُ في الآية ليس أن تكون بلا خوف، بل: ﴿وَخَافُونِ إِن كُنتُم مُّؤۡمِنِينَ﴾. فخوفُ الله يطرد الخوفَ من الناس. والنساءُ تقول كم هو قويٌّ هذا المخوِّف حقًّا: ﴿إِنَّ كَيۡدَ ٱلشَّيۡطَٰنِ كَانَ ضَعِيفًا﴾.",
+        plain: "Shaytan's weapon is fear: he makes his allies look huge. The cure is not to be fearless but to fear Allah — that fear drives out every other. And his plotting, An-Nisa says, is weak (4:76).",
+        plainAr: "سلاحُ الشيطان الخوف: يُضخّم أولياءه في عينك. والعلاجُ ليس أن تكون بلا خوف، بل أن تخاف الله، فهذا الخوفُ يطرد كلَّ خوفٍ سواه. وكيدُه، كما تقول سورة النساء، ضعيف.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:174)",
+            ar: "فَٱنقَلَبُواْ بِنِعۡمَةٖ مِّنَ ٱللَّهِ وَفَضۡلٖ لَّمۡ يَمۡسَسۡهُمۡ سُوٓءٞ وَٱتَّبَعُواْ رِضۡوَٰنَ ٱللَّهِۗ وَٱللَّهُ ذُو فَضۡلٍ عَظِيمٍ",
+            en: "So they returned with favor from Allah and bounty, no harm having touched them. And they pursued the pleasure of Allah, and Allah is the possessor of great bounty.",
+            how: "The verse before shows the fear defeated: they came back with blessing and favour from Allah, untouched by harm.",
+            howAr: "والآيةُ التي قبلها تُريك الخوفَ مهزومًا: ﴿فَٱنقَلَبُواْ بِنِعۡمَةٖ مِّنَ ٱللَّهِ وَفَضۡلٖ لَّمۡ يَمۡسَسۡهُمۡ سُوٓءٞ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:173)",
+            ar: "ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ",
+            en: "Those to whom hypocrites said, \"Indeed, the people have gathered against you, so fear them.\" But it [merely] increased them in faith, and they said, \"Sufficient for us is Allah, and [He is] the best Disposer of affairs.\"",
+            how: "Two verses earlier is the answer that beat the fear: Allah is enough for us, and He is the best to rely on.",
+            howAr: "وقبلها بآيتين الجوابُ الذي هزم الخوف: ﴿حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:76)",
+            ar: "ٱلَّذِينَ ءَامَنُواْ يُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِۖ وَٱلَّذِينَ كَفَرُواْ يُقَٰتِلُونَ فِي سَبِيلِ ٱلطَّٰغُوتِ فَقَٰتِلُوٓاْ أَوۡلِيَآءَ ٱلشَّيۡطَٰنِۖ إِنَّ كَيۡدَ ٱلشَّيۡطَٰنِ كَانَ ضَعِيفًا",
+            en: "Those who believe fight in the cause of Allah, and those who disbelieve fight in the cause of Taghut. So fight against the allies of Satan. Indeed, the plot of Satan has ever been weak.",
+            how: "An-Nisa says how strong the frightener really is: the plotting of Shaytan is weak.",
+            howAr: "والنساءُ تقول كم هو قويٌّ هذا المخوِّف: ﴿إِنَّ كَيۡدَ ٱلشَّيۡطَٰنِ كَانَ ضَعِيفًا﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:175), read with 3:173-174 and An-Nisa (4:76); the two readings of 'frightens of his allies': Tafsir al-Qurtubi on 3:175",
+        refAr: "سورة آل عمران، الآية ١٧٥، مع الآيتين ١٧٣–١٧٤ وسورة النساء ٧٦؛ والقولان في تخويف الأولياء: تفسير القرطبيّ عند الآية",
         strength: "tafsir"
       }
     ]
@@ -6278,6 +6381,13 @@ const TADABBUR = {
             en: "Their meat will not reach Allah, nor will their blood, but what reaches Him is piety from you. Thus have We subjected them to you that you may glorify Allah for that [to] which He has guided you; and give good tidings to the doers of good.",
             how: "Al-An'am says my sacrifice is for Allah; Al-Hajj says which part of a sacrifice actually reaches Him: the taqwa in it.",
             howAr: "الأنعامُ تقول إنّ النسكَ لله، وسورةُ الحجّ تقول أيُّ شيءٍ منه يبلغه حقًّا: ﴿وَلَٰكِن يَنَالُهُ ٱلتَّقۡوَىٰ مِنكُمۡۚ﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:79)",
+            ar: "إِنِّي وَجَّهۡتُ وَجۡهِيَ لِلَّذِي فَطَرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ حَنِيفٗاۖ وَمَآ أَنَا۠ مِنَ ٱلۡمُشۡرِكِينَ",
+            en: "Indeed, I have turned my face toward He who created the heavens and the earth, inclining toward truth, and I am not of those who associate others with Allah.\"",
+            how: "Ibrahim's turning in the middle of the surah: I have turned my face to the One who brought the heavens and the earth into being, inclining to the truth.",
+            howAr: "وتوجُّهُ إبراهيم في وسط السورة: ﴿إِنِّي وَجَّهۡتُ وَجۡهِيَ لِلَّذِي فَطَرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ حَنِيفٗاۖ﴾."
           }
         ],
         ref: "Surah Al-An'am (6:162-163)",
@@ -6681,6 +6791,89 @@ const TADABBUR = {
         ref: "Surah Al-An'am (6:1), read with Al-Fatihah (1:2) and Al-Baqarah (2:257)",
         refAr: "سورة الأنعام، الآية ١، مع سورة الفاتحة ٢ وسورة البقرة ٢٥٧",
         strength: "lugha"
+      },
+      {
+        n: 79,
+        ar: "إِنِّي وَجَّهۡتُ وَجۡهِيَ لِلَّذِي فَطَرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ حَنِيفٗاۖ وَمَآ أَنَا۠ مِنَ ٱلۡمُشۡرِكِينَ",
+        why: "Ibrahim's last word in his argument with his people over the star, the moon and the sun: I have turned my face to the One who brought the heavens and the earth into being, inclining to the truth — hanif — and I am not one of those who associate partners with Him. Everything he had pointed at sets; the One who made them does not.\n\nThe Prophet ﷺ opened his prayer with these very words. 'Ali ibn Abi Talib said that when he stood for the prayer he would say: I have turned my face to the One who brought the heavens and the earth into being, inclining to the truth, and I am not one of those who associate partners (Muslim 771).\n\nAnd Al-An'am closes with the same Ibrahim: say, my Lord has guided me to a straight path, the way of Ibrahim, inclining to the truth (6:161) — and then: my prayer, my sacrifice, my living and my dying are for Allah, Lord of the worlds (6:162).",
+        whyAr: "قال إبراهيمُ في آخر حجاجه مع قومه في الكوكب والقمر والشمس: ﴿إِنِّي وَجَّهۡتُ وَجۡهِيَ لِلَّذِي فَطَرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ حَنِيفٗاۖ وَمَآ أَنَا۠ مِنَ ٱلۡمُشۡرِكِينَ﴾. فكلُّ ما أشار إليه يغيب، والذي فطره لا يغيب.\n\nوكان النبيّ ﷺ يفتتح صلاته بهذه الكلمات نفسها: قال عليُّ بن أبي طالب إنه كان إذا قام إلى الصلاة قال: «وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَوَاتِ وَالأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ» (مسلم ٧٧١).\n\nوتُختم سورةُ الأنعام بإبراهيم نفسه: ﴿قُلۡ إِنَّنِي هَدَىٰنِي رَبِّيٓ إِلَىٰ صِرَٰطٖ مُّسۡتَقِيمٖ دِينٗا قِيَمٗا مِّلَّةَ إِبۡرَٰهِيمَ حَنِيفٗاۚ﴾، ثم: ﴿قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ﴾.",
+        plain: "Ibrahim's last word to his people: everything they worshipped sets — the star, the moon, the sun — so he turned his whole self to the One who made them. The Prophet ﷺ opened his prayer with the same words (Muslim 771).",
+        plainAr: "آخرُ كلام إبراهيم لقومه: كلُّ ما عبدوه يغيب، النجمُ والقمرُ والشمس، فتوجّه بكلّه إلى الذي خلقها. وكان النبيّ ﷺ يفتتح صلاته بالكلمات نفسها (مسلم ٧٧١).",
+        words: [
+          {
+            w: "فَطَرَ",
+            t: "fatara",
+            meaning: "Brought into being for the first time. Ibn Abbas said he did not know what this word meant until two Bedouins disputed over a well, and one of them said: I fatartuha — I was the one who first dug it.",
+            meaningAr: "أوجد الشيءَ ابتداءً. وقال ابنُ عبّاس إنه لم يكن يعرف معنى هذه الكلمة حتى اختصم إليه أعرابيّان في بئر، فقال أحدُهما: أنا فطرتُها، أي أنا الذي ابتدأتُ حفرها.",
+            source: "Tafsir Ibn Kathir, reporting Ibn Abbas",
+            sourceAr: "تفسير ابن كثير، عن ابن عبّاس رضي الله عنهما",
+            strength: "lugha"
+          }
+        ],
+        links: [
+          {
+            ref: "Surah Al-An'am (6:76)",
+            ar: "فَلَمَّا جَنَّ عَلَيۡهِ ٱلَّيۡلُ رَءَا كَوۡكَبٗاۖ قَالَ هَٰذَا رَبِّيۖ فَلَمَّآ أَفَلَ قَالَ لَآ أُحِبُّ ٱلۡأٓفِلِينَ",
+            en: "So when the night covered him [with darkness], he saw a star. He said, \"This is my lord.\" But when it set, he said, \"I like not those that disappear.\"",
+            how: "The argument begins here: he saw a star and said 'this is my Lord' — and when it set, he said: I do not love the things that set.",
+            howAr: "وهنا يبدأ الحجاج: رأى كوكبًا، فحين غاب قال: ﴿لَآ أُحِبُّ ٱلۡأٓفِلِينَ﴾."
+          },
+          {
+            ref: "Surah Al-An'am (6:162)",
+            ar: "قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+            en: "Say, \"Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds.",
+            how: "The surah ends with the same turning made complete: my prayer, my sacrifice, my living and my dying are for Allah, Lord of the worlds.",
+            howAr: "وتُختم السورةُ بالتوجّه نفسه كاملًا: ﴿قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ﴾."
+          },
+          {
+            ref: "Surah Ar-Rum (30:30)",
+            ar: "فَأَقِمۡ وَجۡهَكَ لِلدِّينِ حَنِيفٗاۚ فِطۡرَتَ ٱللَّهِ ٱلَّتِي فَطَرَ ٱلنَّاسَ عَلَيۡهَاۚ لَا تَبۡدِيلَ لِخَلۡقِ ٱللَّهِۚ ذَٰلِكَ ٱلدِّينُ ٱلۡقَيِّمُ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَعۡلَمُونَ",
+            en: "So direct your face toward the religion, inclining to truth. [Adhere to] the fitrah of Allah upon which He has created [all] people. No change should there be in the creation of Allah. That is the correct religion, but most of the people do not know.",
+            how: "Ar-Rum gives the same two words as a command to everyone: set your face to the religion, inclining to the truth.",
+            howAr: "والرومُ تجعل الكلمتين نفسيهما أمرًا للناس جميعًا: ﴿فَأَقِمۡ وَجۡهَكَ لِلدِّينِ حَنِيفٗاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-An'am (6:79), read with 6:76, 6:161-162 and Ar-Rum (30:30); the opening of the prayer: Sahih Muslim 771, from 'Ali ibn Abi Talib",
+        refAr: "سورة الأنعام، الآية ٧٩، مع الآية ٧٦ والآيتين ١٦١–١٦٢ وسورة الروم ٣٠؛ ودعاءُ الاستفتاح: صحيح مسلم ٧٧١، عن عليّ بن أبي طالب رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 103,
+        ar: "لَّا تُدۡرِكُهُ ٱلۡأَبۡصَٰرُ وَهُوَ يُدۡرِكُ ٱلۡأَبۡصَٰرَۖ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ",
+        why: "Eyes do not reach Him, and He reaches all eyes; He is the Subtle, the All-Aware. Tudrikuhu means to reach the whole of a thing and take it in — more than to see it. The scholars of the Sunnah read the verse together with the promise of the Hereafter: faces that Day radiant, looking at their Lord (75:22-23), and with the Prophet's ﷺ words: you will see your Lord as you see this moon, with no crowding to see it (al-Bukhari 554). He will be seen; He will never be encompassed.\n\nWhether the Prophet ﷺ saw his Lord on the night of the Ascension, the Companions differed. 'A'ishah said: whoever tells you Muhammad saw his Lord has lied — and she recited this verse (al-Bukhari 4855). Ibn Abbas said: he saw Him with his heart, twice (Muslim 176). And Musa, when he asked to see Him in this world, was told: you will not see Me (7:143).\n\nThe verse ends with al-Latif — the One whose knowledge reaches what is finest and most hidden: the same reaching the verse began with.",
+        whyAr: "﴿لَّا تُدۡرِكُهُ ٱلۡأَبۡصَٰرُ وَهُوَ يُدۡرِكُ ٱلۡأَبۡصَٰرَۖ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ﴾. والإدراكُ الإحاطةُ والبلوغُ إلى غاية الشيء، وهو أكثرُ من الرؤية. وقرأ علماءُ السنّة الآيةَ مع الوعد في الآخرة: ﴿إِلَىٰ رَبِّهَا نَاظِرَةٞ﴾، ومع قول النبيّ ﷺ: «إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا الْقَمَرَ لاَ تُضَامُّونَ فِي رُؤْيَتِهِ» (البخاري ٥٥٤). فهو سبحانه يُرى، ولا يُحاط به.\n\nواختلف الصحابةُ في رؤية النبيّ ﷺ ربَّه ليلةَ المعراج: فقالت عائشة: «مَنْ حَدَّثَكَ أَنَّ مُحَمَّدًا صلى الله عليه وسلم رَأَى رَبَّهُ فَقَدْ كَذَبَ»، ثم قرأت هذه الآية (البخاري ٤٨٥٥). وقال ابنُ عبّاس: «رَآهُ بِفُؤَادِهِ مَرَّتَيْنِ» (مسلم ١٧٦). وحين سأل موسى ربَّه أن يراه في الدنيا قيل له: ﴿لَن تَرَىٰنِي﴾.\n\nوتُختم الآيةُ باسمه اللطيف: الذي يبلغ علمُه أدقَّ الأشياء وأخفاها، وهو البلوغُ نفسه الذي بدأت به الآية.",
+        plain: "No eye can take Him in, and He takes in every eye. The believers will see Him in the Hereafter, 'as you see this moon' (al-Bukhari 554), but never encompass Him. Whether the Prophet ﷺ saw Him on the Ascension, 'A'ishah and Ibn Abbas differed.",
+        plainAr: "لا يحيط به بصر، وهو يحيط بكلّ بصر. ويراه المؤمنون في الآخرة كما يرون القمر (البخاري ٥٥٤)، ولكنّ أبصارهم لا تحيط به. واختلفت عائشةُ وابنُ عبّاس في رؤية النبيّ ﷺ ربَّه ليلةَ المعراج.",
+        words: [
+          {
+            w: "تُدۡرِكُهُ",
+            t: "tudrikuhu",
+            meaning: "Reaches Him and takes Him in fully. To 'reach' (idrak) a thing is to arrive at its furthest end — so the eyes may see Him, but never encompass Him.",
+            meaningAr: "تبلغه وتحيط به. والإدراكُ البلوغُ إلى أقصى الشيء، فقد تراه الأبصارُ ولا تحيط به.",
+            source: "Ar-Raghib al-Isfahani, Al-Mufradat, entry د ر ك",
+            sourceAr: "الراغب الأصفهاني، المفردات، مادّة د ر ك",
+            strength: "lugha"
+          }
+        ],
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:143)",
+            ar: "وَلَمَّا جَآءَ مُوسَىٰ لِمِيقَٰتِنَا وَكَلَّمَهُۥ رَبُّهُۥ قَالَ رَبِّ أَرِنِيٓ أَنظُرۡ إِلَيۡكَۚ قَالَ لَن تَرَىٰنِي وَلَٰكِنِ ٱنظُرۡ إِلَى ٱلۡجَبَلِ فَإِنِ ٱسۡتَقَرَّ مَكَانَهُۥ فَسَوۡفَ تَرَىٰنِيۚ فَلَمَّا تَجَلَّىٰ رَبُّهُۥ لِلۡجَبَلِ جَعَلَهُۥ دَكّٗا وَخَرَّ مُوسَىٰ صَعِقٗاۚ فَلَمَّآ أَفَاقَ قَالَ سُبۡحَٰنَكَ تُبۡتُ إِلَيۡكَ وَأَنَا۠ أَوَّلُ ٱلۡمُؤۡمِنِينَ",
+            en: "And when Moses arrived at Our appointed time and his Lord spoke to him, he said, \"My Lord, show me [Yourself] that I may look at You.\" [Allah] said, \"You will not see Me, but look at the mountain; if it should remain in place, then you will see Me.\" But when his Lord appeared to the mountain, He rendered it level, and Moses fell unconscious. And when he awoke, he said, \"Exalted are You! I have repented to You, and I am the first of the believers.\"",
+            how: "Musa asked to see Him in this world and was told: you will not see Me — and the mountain crumbled when his Lord appeared to it.",
+            howAr: "سأل موسى ربَّه أن يراه في الدنيا، فقيل له: ﴿لَن تَرَىٰنِي﴾، ثم اندكّ الجبلُ حين تجلّى له ربُّه."
+          },
+          {
+            ref: "Surah Al-Qiyamah (75:22-23)",
+            ar: "وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ ۝ إِلَىٰ رَبِّهَا نَاظِرَةٞ",
+            en: "[Some] faces, that Day, will be radiant, Looking at their Lord.",
+            how: "Al-Qiyamah gives the promise for the Hereafter: faces that Day radiant, looking at their Lord.",
+            howAr: "القيامةُ تذكر الوعدَ في الآخرة: ﴿إِلَىٰ رَبِّهَا نَاظِرَةٞ﴾."
+          }
+        ],
+        ref: "Surah Al-An'am (6:103), read with Al-Qiyamah (75:22-23) and Al-A'raf (7:143); 'as you see this moon': Sahih al-Bukhari 554, from Jarir ibn 'Abdullah; 'A'ishah: Sahih al-Bukhari 4855; Ibn Abbas: Sahih Muslim 176",
+        refAr: "سورة الأنعام، الآية ١٠٣، مع سورة القيامة ٢٢–٢٣ وسورة الأعراف ١٤٣. وكما ترون هذا القمر: صحيح البخاري ٥٥٤، عن جرير بن عبد الله رضي الله عنه. وقولُ عائشة: صحيح البخاري ٤٨٥٥؛ وقولُ ابن عبّاس: صحيح مسلم ١٧٦",
+        strength: "ikhtilaf"
       }
     ]
   },
@@ -7218,6 +7411,101 @@ const TADABBUR = {
         ref: "Surah Al-A'raf (7:201), read with 7:200, 7:202 and An-Nas (114:4)",
         refAr: "سورة الأعراف، الآية ٢٠١، مع الآيتين ٢٠٠ و٢٠٢ وسورة الناس ٤",
         strength: "quran"
+      },
+      {
+        n: 12,
+        ar: "قَالَ مَا مَنَعَكَ أَلَّا تَسۡجُدَ إِذۡ أَمَرۡتُكَۖ قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ",
+        why: "What prevented you from prostrating when I commanded you? He said: I am better than him — You created me from fire and created him from clay. Iblis was asked about an act and answered with a comparison. He did not say 'I refused'; he gave a reason, and the reason was himself.\n\nAl-Hasan al-Basri and Ibn Sirin said: the first to make an analogy was Iblis — an analogy set against a clear command. Ibn Kathir added that it was false even on its own terms: clay is the ground of steadiness, growth and building, and fire of burning and haste.\n\nUnder the analogy lay the real fault. The Prophet ﷺ defined it: arrogance is rejecting the truth and looking down on people (Muslim 91) — and Iblis did both in one sentence.",
+        whyAr: "سُئل إبليس: ﴿مَا مَنَعَكَ أَلَّا تَسۡجُدَ إِذۡ أَمَرۡتُكَۖ﴾، فأجاب: ﴿أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ﴾. سُئل عن فعل، فأجاب بمقارنة. لم يقل: أبيتُ، بل ذكر سببًا، وكان السببُ نفسَه.\n\nوقال الحسنُ البصريّ وابنُ سيرين إنّ أوّلَ من قاس إبليس، أي قياسًا في مقابل أمرٍ صريح. وذكر ابنُ كثير أنّ القياس فاسدٌ في نفسه أيضًا: فالطينُ من شأنه الرزانةُ والإنباتُ والنموّ، والنارُ من شأنها الإحراقُ والخفّة.\n\nوتحت القياس العيبُ الحقيقيّ، وقد عرّفه النبيّ ﷺ: «الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ» (مسلم ٩١)، وجمعهما إبليسُ في جملةٍ واحدة.",
+        plain: "Asked why he refused, Iblis answered with a comparison: I am better than him. It was the first analogy set against a clear command — and under it was the arrogance the Prophet ﷺ defined: rejecting the truth and looking down on people (Muslim 91).",
+        plainAr: "سُئل إبليسُ لماذا أبى، فأجاب بمقارنة: أنا أفضل منه. فكان أوّلَ قياسٍ في مقابل أمرٍ صريح، وتحته الكبرُ الذي عرّفه النبيّ ﷺ: ردُّ الحقّ واحتقارُ الناس (مسلم ٩١).",
+        links: [
+          {
+            ref: "Surah Al-Hijr (15:26)",
+            ar: "وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ مِن صَلۡصَٰلٖ مِّنۡ حَمَإٖ مَّسۡنُونٖ",
+            en: "And We did certainly create man out of clay from an altered black mud.",
+            how: "Al-Hijr names the clay Iblis looked down on: We created man from dry ringing clay, from altered black mud.",
+            howAr: "الحِجرُ تذكر الطينَ الذي احتقره إبليس: ﴿وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ مِن صَلۡصَٰلٖ مِّنۡ حَمَإٖ مَّسۡنُونٖ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:34)",
+            ar: "وَإِذۡ قُلۡنَا لِلۡمَلَٰٓئِكَةِ ٱسۡجُدُواْ لِأٓدَمَ فَسَجَدُوٓاْ إِلَّآ إِبۡلِيسَ أَبَىٰ وَٱسۡتَكۡبَرَ وَكَانَ مِنَ ٱلۡكَٰفِرِينَ",
+            en: "And [mention] when We said to the angels, \"Prostrate before Adam\"; so they prostrated, except for Iblees. He refused and was arrogant and became of the disbelievers.",
+            how: "Al-Baqarah gives the same refusal in three words: he refused, he was arrogant, and he became one of the disbelievers.",
+            howAr: "البقرةُ تذكر الإباءَ نفسه في ثلاث كلمات: ﴿أَبَىٰ وَٱسۡتَكۡبَرَ وَكَانَ مِنَ ٱلۡكَٰفِرِينَ﴾."
+          },
+          {
+            ref: "Surah Sad (38:76)",
+            ar: "قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ",
+            en: "He said, \"I am better than him. You created me from fire and created him from clay.\"",
+            how: "Sad repeats his answer word for word — the same sentence of pride, given twice in the Quran.",
+            howAr: "وسورةُ ص تعيد جوابه بألفاظه: ﴿قَالَ أَنَا۠ خَيۡرٞ مِّنۡهُ خَلَقۡتَنِي مِن نَّارٖ وَخَلَقۡتَهُۥ مِن طِينٖ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:12), read with Al-Hijr (15:26), Al-Baqarah (2:34) and Sad (38:76); 'the first to make an analogy was Iblis': al-Hasan al-Basri and Ibn Sirin, in Tafsir Ibn Kathir on 7:12; arrogance defined: Sahih Muslim 91, from 'Abdullah ibn Mas'ud",
+        refAr: "سورة الأعراف، الآية ١٢، مع سورة الحجر ٢٦ وسورة البقرة ٣٤ وسورة ص ٧٦. وأوّلُ من قاس إبليس: الحسن البصريّ وابن سيرين، في تفسير ابن كثير عند الآية. وتعريفُ الكبر: صحيح مسلم ٩١، عن عبد الله بن مسعود رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 32,
+        ar: "قُلۡ مَنۡ حَرَّمَ زِينَةَ ٱللَّهِ ٱلَّتِيٓ أَخۡرَجَ لِعِبَادِهِۦ وَٱلطَّيِّبَٰتِ مِنَ ٱلرِّزۡقِۚ قُلۡ هِيَ لِلَّذِينَ ءَامَنُواْ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا خَالِصَةٗ يَوۡمَ ٱلۡقِيَٰمَةِۗ كَذَٰلِكَ نُفَصِّلُ ٱلۡأٓيَٰتِ لِقَوۡمٖ يَعۡلَمُونَ",
+        why: "Say: who has forbidden the adornment Allah brought out for His servants, and the good things of provision? Say: they are for those who believe in the life of this world — and theirs alone on the Day of Resurrection. The verse answers people who had turned worship into deprivation: some Arabs circled the House naked, saying they would not worship Allah in clothes they had sinned in. The verse before commands: take your adornment at every place of prayer (7:31).\n\nSo beauty is not the enemy of piety. In this world the believers share the good things with everyone; on the Day of Resurrection they are theirs alone.\n\nThe Prophet ﷺ said that no one with an atom's weight of arrogance in his heart will enter Paradise. A man said: a man loves his clothes to be fine and his sandals fine. He said: Allah is beautiful and loves beauty; arrogance is rejecting the truth and looking down on people (Muslim 91).",
+        whyAr: "﴿قُلۡ مَنۡ حَرَّمَ زِينَةَ ٱللَّهِ ٱلَّتِيٓ أَخۡرَجَ لِعِبَادِهِۦ وَٱلطَّيِّبَٰتِ مِنَ ٱلرِّزۡقِۚ﴾؟ ﴿قُلۡ هِيَ لِلَّذِينَ ءَامَنُواْ فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا خَالِصَةٗ يَوۡمَ ٱلۡقِيَٰمَةِۗ﴾. والآيةُ تجيب قومًا جعلوا العبادةَ حرمانًا: كان من العرب من يطوف بالبيت عُريانًا، يقول: لا نعبد الله في ثيابٍ عصيناه فيها. والآيةُ التي قبلها تأمر: ﴿خُذُواْ زِينَتَكُمۡ عِندَ كُلِّ مَسۡجِدٖ﴾.\n\nفالجمالُ ليس عدوَّ التقوى. وفي الدنيا يشارك المؤمنون الناسَ في الطيّبات، ويوم القيامة تكون لهم وحدهم.\n\nوقال النبيّ ﷺ: «لاَ يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ ‏\"‏ ‏.‏ قَالَ رَجُلٌ إِنَّ الرَّجُلَ يُحِبُّ أَنْ يَكُونَ ثَوْبُهُ حَسَنًا وَنَعْلُهُ حَسَنَةً ‏.‏ قَالَ ‏\"‏ إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ» (مسلم ٩١).",
+        plain: "Beauty and good food are not the enemy of piety: Allah brought them out for His servants. A man asked whether loving fine clothes and sandals was arrogance; the Prophet ﷺ said: Allah is beautiful and loves beauty — arrogance is rejecting the truth and looking down on people (Muslim 91).",
+        plainAr: "الجمالُ والطيّباتُ ليست عدوَّ التقوى، فالله أخرجها لعباده. وسأل رجلٌ: أيكون حبُّ الثوب الحسن والنعل الحسنة كبرًا؟ فقال النبيّ ﷺ: إنّ الله جميلٌ يحبّ الجمال، والكبرُ ردُّ الحقّ واحتقارُ الناس (مسلم ٩١).",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:31)",
+            ar: "۞ يَٰبَنِيٓ ءَادَمَ خُذُواْ زِينَتَكُمۡ عِندَ كُلِّ مَسۡجِدٖ وَكُلُواْ وَٱشۡرَبُواْ وَلَا تُسۡرِفُوٓاْۚ إِنَّهُۥ لَا يُحِبُّ ٱلۡمُسۡرِفِينَ",
+            en: "O children of Adam, take your adornment at every masjid, and eat and drink, but be not excessive. Indeed, He likes not those who commit excess.",
+            how: "The verse before gives the command this verse defends: take your adornment at every place of prayer, and eat and drink without excess.",
+            howAr: "والآيةُ التي قبلها تذكر الأمرَ الذي تدافع عنه هذه الآية: ﴿خُذُواْ زِينَتَكُمۡ عِندَ كُلِّ مَسۡجِدٖ وَكُلُواْ وَٱشۡرَبُواْ وَلَا تُسۡرِفُوٓاْۚ﴾."
+          },
+          {
+            ref: "Surah Al-Ma'idah (5:87)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُحَرِّمُواْ طَيِّبَٰتِ مَآ أَحَلَّ ٱللَّهُ لَكُمۡ وَلَا تَعۡتَدُوٓاْۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُعۡتَدِينَ",
+            en: "O you who have believed, do not prohibit the good things which Allah has made lawful to you and do not transgress. Indeed, Allah does not like transgressors.",
+            how: "Al-Ma'idah gives the same warning as a command: do not forbid the good things Allah has made lawful for you, and do not transgress.",
+            howAr: "والمائدةُ تقول الشيءَ نفسه أمرًا: ﴿لَا تُحَرِّمُواْ طَيِّبَٰتِ مَآ أَحَلَّ ٱللَّهُ لَكُمۡ وَلَا تَعۡتَدُوٓاْۚ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:32), read with 7:31 and Al-Ma'idah (5:87); 'Allah is beautiful and loves beauty': Sahih Muslim 91, from 'Abdullah ibn Mas'ud",
+        refAr: "سورة الأعراف، الآية ٣٢، مع الآية ٣١ وسورة المائدة ٨٧؛ وإنّ الله جميلٌ يحبّ الجمال: صحيح مسلم ٩١، عن عبد الله بن مسعود رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 56,
+        ar: "وَلَا تُفۡسِدُواْ فِي ٱلۡأَرۡضِ بَعۡدَ إِصۡلَٰحِهَا وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ إِنَّ رَحۡمَتَ ٱللَّهِ قَرِيبٞ مِّنَ ٱلۡمُحۡسِنِينَ",
+        why: "Do not spread corruption in the land after it has been set right, and call on Him in fear and in hope; Allah's mercy is near to those who do good. The land was set right by Allah — by its order, and by the messengers He sent — and the corruption is what people add. Ar-Rum shows the result: corruption has appeared on land and sea because of what people's hands have earned (30:41).\n\nFear and hope stand side by side in one prayer, as As-Sajdah describes the believers calling their Lord in fear and in hope (32:16). Fear alone becomes despair, and hope alone becomes carelessness.\n\nThe commentators noticed a small thing: 'near' (qarib) is masculine, though 'mercy' (rahmah) is feminine. They gave several explanations — among them that qarib here describes nearness of place, which Arabic says the same way for both, or that mercy here means His reward. Either way, the nearness is promised to the muhsinin, those who do good.",
+        whyAr: "﴿وَلَا تُفۡسِدُواْ فِي ٱلۡأَرۡضِ بَعۡدَ إِصۡلَٰحِهَا وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ إِنَّ رَحۡمَتَ ٱللَّهِ قَرِيبٞ مِّنَ ٱلۡمُحۡسِنِينَ﴾. والأرضُ أصلحها الله، بنظامها وبالرسل الذين أرسلهم، والإفسادُ ما يضيفه الناس. والرومُ تُريك النتيجة: ﴿ظَهَرَ ٱلۡفَسَادُ فِي ٱلۡبَرِّ وَٱلۡبَحۡرِ بِمَا كَسَبَتۡ أَيۡدِي ٱلنَّاسِ﴾.\n\nوالخوفُ والطمع في الآية جنبًا إلى جنب في دعاءٍ واحد، كما تصف السجدةُ المؤمنين: ﴿يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا﴾. فالخوفُ وحده يصير يأسًا، والرجاءُ وحده يصير غفلة.\n\nولاحظ المفسّرون أمرًا دقيقًا: جاء ﴿قَرِيبٞ﴾ مذكّرًا، والرحمةُ مؤنّثة. وذكروا لذلك وجوهًا، منها أنّ القرب هنا قربُ مكان، والعربُ تقوله للمذكّر والمؤنّث بلفظٍ واحد، ومنها أنّ الرحمة هنا بمعنى الثواب. وعلى الوجهين فالقربُ موعودٌ للمحسنين.",
+        plain: "The land was set right; corruption is what people add to it (30:41). Call on Allah with fear and hope together — fear alone becomes despair, hope alone becomes carelessness — and His mercy is near to those who do good.",
+        plainAr: "الأرضُ أُصلحت، والفسادُ ما يضيفه الناس إليها. فادعُ الله بالخوف والرجاء معًا، فالخوفُ وحده يصير يأسًا، والرجاءُ وحده يصير غفلة، ورحمتُه قريبةٌ من المحسنين.",
+        links: [
+          {
+            ref: "Surah Ar-Rum (30:41)",
+            ar: "ظَهَرَ ٱلۡفَسَادُ فِي ٱلۡبَرِّ وَٱلۡبَحۡرِ بِمَا كَسَبَتۡ أَيۡدِي ٱلنَّاسِ لِيُذِيقَهُم بَعۡضَ ٱلَّذِي عَمِلُواْ لَعَلَّهُمۡ يَرۡجِعُونَ",
+            en: "Corruption has appeared throughout the land and sea by [reason of] what the hands of people have earned so He may let them taste part of [the consequence of] what they have done that perhaps they will return [to righteousness].",
+            how: "Ar-Rum shows what the forbidden corruption looks like: corruption has appeared on land and sea because of what people's hands have earned.",
+            howAr: "الرومُ تُريك الفسادَ المنهيَّ عنه: ﴿ظَهَرَ ٱلۡفَسَادُ فِي ٱلۡبَرِّ وَٱلۡبَحۡرِ بِمَا كَسَبَتۡ أَيۡدِي ٱلنَّاسِ﴾."
+          },
+          {
+            ref: "Surah As-Sajdah (32:16)",
+            ar: "تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ",
+            en: "They arise from [their] beds; they supplicate their Lord in fear and aspiration, and from what We have provided them, they spend.",
+            how: "As-Sajdah describes the believers praying the same way: they call their Lord in fear and in hope.",
+            howAr: "السجدةُ تصف المؤمنين يدعون بالطريقة نفسها: ﴿يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:55)",
+            ar: "ٱدۡعُواْ رَبَّكُمۡ تَضَرُّعٗا وَخُفۡيَةًۚ إِنَّهُۥ لَا يُحِبُّ ٱلۡمُعۡتَدِينَ",
+            en: "Call upon your Lord in humility and privately; indeed, He does not like transgressors.",
+            how: "The verse before gives the other half of how to call Him: humbly and privately — He does not love those who transgress.",
+            howAr: "والآيةُ التي قبلها تذكر النصفَ الآخر من الدعاء: ﴿ٱدۡعُواْ رَبَّكُمۡ تَضَرُّعٗا وَخُفۡيَةًۚ﴾."
+          }
+        ],
+        ref: "Surah Al-A'raf (7:56), read with 7:55, Ar-Rum (30:41) and As-Sajdah (32:16); 'near' in the masculine: Tafsir al-Qurtubi on 7:56",
+        refAr: "سورة الأعراف، الآية ٥٦، مع الآية ٥٥ وسورة الروم ٤١ وسورة السجدة ١٦؛ وتذكيرُ «قريب»: تفسير القرطبيّ عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -7917,6 +8205,33 @@ const TADABBUR = {
         ],
         ref: "Surah At-Tawbah (9:119), read with 9:117-118; Ka'b ibn Malik's account: Sahih al-Bukhari 4418",
         refAr: "سورة التوبة، الآية ١١٩، مع الآيتين ١١٧–١١٨؛ وروايةُ كعب بن مالك: صحيح البخاري ٤٤١٨",
+        strength: "hadith"
+      },
+      {
+        n: 118,
+        ar: "وَعَلَى ٱلثَّلَٰثَةِ ٱلَّذِينَ خُلِّفُواْ حَتَّىٰٓ إِذَا ضَاقَتۡ عَلَيۡهِمُ ٱلۡأَرۡضُ بِمَا رَحُبَتۡ وَضَاقَتۡ عَلَيۡهِمۡ أَنفُسُهُمۡ وَظَنُّوٓاْ أَن لَّا مَلۡجَأَ مِنَ ٱللَّهِ إِلَّآ إِلَيۡهِ ثُمَّ تَابَ عَلَيۡهِمۡ لِيَتُوبُوٓاْۚ إِنَّ ٱللَّهَ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+        why: "And to the three who were left behind — until the earth, for all its breadth, closed in on them, and their own souls closed in on them, and they knew there was no refuge from Allah except in Him. Then He turned to them, so that they would turn. Allah is the One who keeps accepting repentance, the Merciful.\n\nKa'b ibn Malik, one of the three, said that on the fiftieth morning he was sitting 'in the state Allah described': his own soul narrowed on him, and the earth narrowed on him for all its breadth — when a voice called from the mountain of Sal': Ka'b ibn Malik, rejoice! And the Prophet ﷺ, his face shining with joy, said to him: rejoice at the best day that has passed over you since your mother bore you (al-Bukhari 4418).\n\nNotice the order: He turned to them, so that they would turn. Repentance begins with Allah's turning to the servant, and the servant's turning follows. And there is no refuge from Allah except in Him: the One you flee from is the One you flee to — as the Prophet ﷺ taught in the prayer before sleep: no refuge and no escape from You except to You (al-Bukhari 247).",
+        whyAr: "﴿وَعَلَى ٱلثَّلَٰثَةِ ٱلَّذِينَ خُلِّفُواْ حَتَّىٰٓ إِذَا ضَاقَتۡ عَلَيۡهِمُ ٱلۡأَرۡضُ بِمَا رَحُبَتۡ وَضَاقَتۡ عَلَيۡهِمۡ أَنفُسُهُمۡ وَظَنُّوٓاْ أَن لَّا مَلۡجَأَ مِنَ ٱللَّهِ إِلَّآ إِلَيۡهِ ثُمَّ تَابَ عَلَيۡهِمۡ لِيَتُوبُوٓاْۚ إِنَّ ٱللَّهَ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ﴾.\n\nقال كعبُ بن مالك، وهو أحدُ الثلاثة، إنه في صباح الليلة الخمسين كان جالسًا «عَلَى الْحَالِ الَّتِي ذَكَرَ اللَّهُ، قَدْ ضَاقَتْ عَلَىَّ نَفْسِي، وَضَاقَتْ عَلَىَّ الأَرْضُ بِمَا رَحُبَتْ»، حتى سمع صوتَ صارخٍ على جبل سلع: «يَا كَعْبُ بْنَ مَالِكٍ، أَبْشِرْ». وقال له النبيّ ﷺ ووجهُه يبرق من السرور: «أَبْشِرْ بِخَيْرِ يَوْمٍ مَرَّ عَلَيْكَ مُنْذُ وَلَدَتْكَ أُمُّكَ» (البخاري ٤٤١٨).\n\nوانظر إلى الترتيب: ﴿ثُمَّ تَابَ عَلَيۡهِمۡ لِيَتُوبُوٓاْۚ﴾، فقد بدأهم الله بالتوبة ليرجعوا. فالتوبةُ تبدأ بتوبة الله على العبد، ثم تتبعها توبةُ العبد. و﴿وَظَنُّوٓاْ أَن لَّا مَلۡجَأَ مِنَ ٱللَّهِ إِلَّآ إِلَيۡهِ﴾: فالذي تفرّ منه هو الذي تفرّ إليه، وكذلك علّم النبيّ ﷺ في دعاء النوم: «لاَ مَلْجَأَ وَلاَ مَنْجَا مِنْكَ إِلاَّ إِلَيْكَ» (البخاري ٢٤٧).",
+        plain: "The earth, for all its breadth, closed in on the three — until they knew there was no refuge from Allah except in Him. Then He turned to them so that they would turn: His turning comes first. Ka'b ibn Malik heard: rejoice at the best day since your mother bore you (al-Bukhari 4418).",
+        plainAr: "ضاقت الأرضُ على الثلاثة على سعتها، حتى أيقنوا أنّه لا مهرب منه سبحانه إلا إليه. ثم بدأهم الله بالتوبة ليرجعوا إليه، فتوبتُه تسبق توبتهم. وسمع كعبُ بن مالك: أبشر بخير يومٍ مرّ عليك منذ ولدتك أمّك (البخاري ٤٤١٨).",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:119)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَكُونُواْ مَعَ ٱلصَّٰدِقِينَ",
+            en: "O you who have believed, fear Allah and be with those who are true.",
+            how: "The next verse gives the lesson the three paid for: fear Allah, and be with the truthful — Ka'b was saved by refusing to lie.",
+            howAr: "والآيةُ التالية تذكر الدرسَ الذي دفع الثلاثةُ ثمنه: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَكُونُواْ مَعَ ٱلصَّٰدِقِينَ﴾."
+          },
+          {
+            ref: "Surah At-Tawbah (9:117)",
+            ar: "لَّقَد تَّابَ ٱللَّهُ عَلَى ٱلنَّبِيِّ وَٱلۡمُهَٰجِرِينَ وَٱلۡأَنصَارِ ٱلَّذِينَ ٱتَّبَعُوهُ فِي سَاعَةِ ٱلۡعُسۡرَةِ مِنۢ بَعۡدِ مَا كَادَ يَزِيغُ قُلُوبُ فَرِيقٖ مِّنۡهُمۡ ثُمَّ تَابَ عَلَيۡهِمۡۚ إِنَّهُۥ بِهِمۡ رَءُوفٞ رَّحِيمٞ",
+            en: "Allah has already forgiven the Prophet and the Muhajireen and the Ansar who followed him in the hour of difficulty after the hearts of a party of them had almost inclined [to doubt], and then He forgave them. Indeed, He was to them Kind and Merciful.",
+            how: "The verse before begins with the Prophet ﷺ and the Muhajirun and Ansar who followed him in the hour of hardship — Allah turned to them too.",
+            howAr: "والآيةُ التي قبلها تذكر أنّ التوبة شملت النبيَّ ﷺ ومن خرج معه في وقت الشدّة: ﴿لَّقَد تَّابَ ٱللَّهُ عَلَى ٱلنَّبِيِّ وَٱلۡمُهَٰجِرِينَ وَٱلۡأَنصَارِ﴾."
+          }
+        ],
+        ref: "Surah At-Tawbah (9:118), read with 9:117 and 9:119; Ka'b ibn Malik's fiftieth morning: Sahih al-Bukhari 4418; 'no refuge from You except in You': Sahih al-Bukhari 247, from al-Bara' ibn 'Azib",
+        refAr: "سورة التوبة، الآية ١١٨، مع الآيتين ١١٧ و١١٩. وصباحُ كعب بن مالك الخمسون: صحيح البخاري ٤٤١٨؛ ولا ملجأ منك إلا إليك: صحيح البخاري ٢٤٧، عن البراء بن عازب رضي الله عنه",
         strength: "hadith"
       }
     ]
@@ -10788,6 +11103,13 @@ const TADABBUR = {
             en: "Is one who is devoutly obedient during periods of the night, prostrating and standing [in prayer], fearing the Hereafter and hoping for the mercy of his Lord, [like one who does not]? Say, \"Are those who know equal to those who do not know?\" Only they will remember [who are] people of understanding.",
             how: "As-Sajdah gives the night prayer with fear and hope; Az-Zumar gives the same man — devout through the night, wary of the Hereafter, hoping for his Lord's mercy — and calls him one who knows.",
             howAr: "السجدةُ تذكر قيامَ الليل بالخوف والرجاء، والزمرُ تذكر الرجلَ نفسه، وتسمّيه عالمًا: ﴿أَمَّنۡ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيۡلِ سَاجِدٗا وَقَآئِمٗا يَحۡذَرُ ٱلۡأٓخِرَةَ وَيَرۡجُواْ رَحۡمَةَ رَبِّهِۦۗ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:56)",
+            ar: "وَلَا تُفۡسِدُواْ فِي ٱلۡأَرۡضِ بَعۡدَ إِصۡلَٰحِهَا وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ إِنَّ رَحۡمَتَ ٱللَّهِ قَرِيبٞ مِّنَ ٱلۡمُحۡسِنِينَ",
+            en: "And cause not corruption upon the earth after its reformation. And invoke Him in fear and aspiration. Indeed, the mercy of Allah is near to the doers of good.",
+            how: "Al-A'raf gives the same pair as a command, with a promise: call on Him in fear and in hope — Allah's mercy is near to those who do good.",
+            howAr: "والأعرافُ تجعل الاثنين أمرًا، مع وعد: ﴿وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ إِنَّ رَحۡمَتَ ٱللَّهِ قَرِيبٞ مِّنَ ٱلۡمُحۡسِنِينَ﴾."
           }
         ]
       },
@@ -14184,6 +14506,13 @@ const TADABBUR = {
             en: "the stain has covered their hearts of that which they were earning",
             how: "The two outcomes, and the second explains the first by contrast: these faces LOOK at their Lord, and those in Al-Mutaffifin are veiled from Him by a rust they earned.",
             howAr: "المآلان، والثاني يفسّر الأوّل بالمقابلة: هذه وجوهٌ **تنظر** إلى ربّها، وأولئك في المطفّفين محجوبون عنه برانٍ كسبوه."
+          },
+          {
+            ref: "Surah Al-An'am (6:103)",
+            ar: "لَّا تُدۡرِكُهُ ٱلۡأَبۡصَٰرُ وَهُوَ يُدۡرِكُ ٱلۡأَبۡصَٰرَۖ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ",
+            en: "Vision perceives Him not, but He perceives [all] vision; and He is the Subtle, the Acquainted.",
+            how: "Al-An'am adds the limit: eyes do not reach Him — He will be seen, but never encompassed.",
+            howAr: "والأنعامُ تذكر الحدّ: ﴿لَّا تُدۡرِكُهُ ٱلۡأَبۡصَٰرُ وَهُوَ يُدۡرِكُ ٱلۡأَبۡصَٰرَۖ﴾."
           }
         ],
         ref: "Surah Al-Qiyamah (75:22-23) · “You will see your Lord”: Sahih al-Bukhari 554 and Sahih Muslim — Jarir ibn Abdullah",

@@ -8204,6 +8204,12 @@ the home count 578 → 666, runs counted in full):**
     hadith quoted in «» through hexact: al-Bukhari 4380, 7280; Muslim 233,
     and "la yafrak" from the Book of Suckling — the edition's number is
     1468.02, so it is cited by book, not number)
+13. 2:155, 3:175, 6:79, 6:103, 7:12, 7:32, 7:56, 9:118 (all already pointed at;
+    Muslim 2999, 771, 91, 176; al-Bukhari 554, 4855, 4418, 247. 6:103 is
+    marked ikhtilaf: 'A'ishah and Ibn Abbas differed on the Ascension)
+    Finding the next candidates: cover.py's read() gives every link; the
+    targets not in `covers` are the unexplained verses already pointed at
+    (178 before set 13).
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
@@ -8282,3 +8288,11 @@ learn, company on the road, coming home; Muslim 1342, 686; al-Bukhari 1081,
 The builder's own typed-Quran test (four words in the Mushaf's order) caught
 33 Arabic retellings on the first run — the "what it says" field invites
 retelling the verse; write it in different words from the start.
+
+**More cards in existing sections.** Women and men went from 9 to 18 cards:
+28:7, 19:23-26, 11:71-73, 27:44, 66:10, 60:10 (al-Bukhari 2711), 24:4
+(al-Bukhari 2766), 2:222 (Muslim 302), 47:19 — home 898 verses. Every verse
+was checked unused anywhere in js/life first (scratchpad `lifeused.py s:a`
+reads every section's v ranges); `life_add.py` appends cards in the
+hand-written layout. The builder also refuses Quran words inside «» (two
+words were enough: «أهل البيت», «مع سليمان») — «» is for hadith only.

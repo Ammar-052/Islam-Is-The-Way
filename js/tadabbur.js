@@ -2223,6 +2223,13 @@ const TADABBUR = {
             en: "The only statement of the [true] believers when they are called to Allah and His Messenger to judge between them is that they say, \"We hear and we obey.\" And those are the successful.",
             how: "An-Nur makes the same words the mark of every believer when called to the judgement of Allah and His Messenger: we hear and we obey — and those are the successful.",
             howAr: "النورُ تجعل الكلماتِ نفسها علامةَ المؤمنين حين يُدعون إلى حكم الله ورسوله: ﴿أَن يَقُولُواْ سَمِعۡنَا وَأَطَعۡنَاۚ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:136)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَٱلۡكِتَٰبِ ٱلَّذِي نَزَّلَ عَلَىٰ رَسُولِهِۦ وَٱلۡكِتَٰبِ ٱلَّذِيٓ أَنزَلَ مِن قَبۡلُۚ وَمَن يَكۡفُرۡ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ فَقَدۡ ضَلَّ ضَلَٰلَۢا بَعِيدًا",
+            en: "O you who have believed, believe in Allah and His Messenger and the Book that He sent down upon His Messenger and the Scripture which He sent down before. And whoever disbelieves in Allah, His angels, His books, His messengers, and the Last Day has certainly gone far astray.",
+            how: "Al-Baqarah gives the believers' declaration of faith; An-Nisa turns it into a command to those who already believe: O you who believe — believe.",
+            howAr: "البقرةُ تذكر إعلانَ المؤمنين لإيمانهم، والنساءُ تجعله أمرًا لمن آمنوا: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:285), read with 2:93 and 2:284; the occasion: Sahih Muslim 125, from Abu Hurayrah; the last two verses at night: Sahih al-Bukhari 5009, from Abu Mas'ud",
@@ -4318,6 +4325,13 @@ const TADABBUR = {
             en: "And those who say, \"Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous.\"",
             how: "Ar-Rum names what marriage is for — rest, love and mercy; Al-Furqan gives the prayer of the people who want it: grant us from our spouses and our children the comfort of our eyes.",
             howAr: "الرومُ تسمّي غايةَ الزواج: السكنَ والمودّة والرحمة، والفرقانُ تعطي دعاءَ من يريد ذلك: ﴿رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعۡيُنٖ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:19)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا يَحِلُّ لَكُمۡ أَن تَرِثُواْ ٱلنِّسَآءَ كَرۡهٗاۖ وَلَا تَعۡضُلُوهُنَّ لِتَذۡهَبُواْ بِبَعۡضِ مَآ ءَاتَيۡتُمُوهُنَّ إِلَّآ أَن يَأۡتِينَ بِفَٰحِشَةٖ مُّبَيِّنَةٖۚ وَعَاشِرُوهُنَّ بِٱلۡمَعۡرُوفِۚ فَإِن كَرِهۡتُمُوهُنَّ فَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَيَجۡعَلَ ٱللَّهُ فِيهِ خَيۡرٗا كَثِيرٗا",
+            en: "O you who have believed, it is not lawful for you to inherit women by compulsion. And do not make difficulties for them in order to take [back] part of what you gave them unless they commit a clear immorality. And live with them in kindness. For if you dislike them - perhaps you dislike a thing and Allah makes therein much good.",
+            how: "Ar-Rum names the love and mercy placed between spouses; An-Nisa gives the command that keeps them: live with them in kindness — and if you dislike something, perhaps Allah has put much good in it.",
+            howAr: "الرومُ تسمّي المودّةَ والرحمة بين الزوجين، والنساءُ تذكر الأمرَ الذي يحفظهما: ﴿وَعَاشِرُوهُنَّ بِٱلۡمَعۡرُوفِۚ﴾."
           }
         ]
       },
@@ -5108,6 +5122,60 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:174), read with 3:173 and 3:175",
         refAr: "سورة آل عمران، الآية ١٧٤، مع الآيتين ١٧٣ و١٧٥",
         strength: "quran"
+      },
+      {
+        n: 59,
+        ar: "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَۖ خَلَقَهُۥ مِن تُرَابٖ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ",
+        why: "The likeness of 'Isa with Allah is like that of Adam: He created him from dust, then said to him 'Be' — and he was. The verse answers the argument that a birth without a father makes 'Isa divine. Adam had neither father nor mother, and no one calls him a god.\n\nAnd the verse does not lower 'Isa. It puts both men in one sentence, with one word of creation — kun, Be. Ya-Sin says that word is how everything comes to be: His command, when He wills a thing, is only to say to it 'Be', and it is (36:82).\n\nThe commentators connected the passage with the delegation of Christians from Najran. Two verses later the Prophet ﷺ was told to invite them to a mutual prayer calling Allah's curse on whichever side was lying (3:61). Hudhayfah said their two leaders came intending to do it, and then one said to the other: do not — if he is a prophet, neither we nor our children after us will ever prosper (al-Bukhari 4380).",
+        whyAr: "﴿إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَۖ خَلَقَهُۥ مِن تُرَابٖ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ﴾. والآيةُ تجيب عن الحجّة التي تقول إنّ ولادةً بلا أب تجعل عيسى إلهًا؛ فآدمُ خُلق بلا أبٍ ولا أمّ، ولا يقول أحدٌ إنه إله.\n\nولا تُنزل الآيةُ من قدر عيسى، بل تجمع الرجلين في جملةٍ واحدة، بكلمة خلقٍ واحدة. وسورةُ يس تقول إنّ بهذه الكلمة يكون كلُّ شيء: ﴿إِنَّمَآ أَمۡرُهُۥٓ إِذَآ أَرَادَ شَيۡـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ﴾.\n\nوربط المفسّرون هذا المقطعَ بوفد نصارى نجران. وبعد آيتين أُمر النبيّ ﷺ أن يدعوهم إلى المباهلة: ﴿ثُمَّ نَبۡتَهِلۡ فَنَجۡعَل لَّعۡنَتَ ٱللَّهِ عَلَى ٱلۡكَٰذِبِينَ﴾. وقال حذيفةُ إنّ سيّدَيهم جاءا يريدان الملاعنة، ثم قال أحدُهما للآخر: «لاَ تَفْعَلْ، فَوَاللَّهِ لَئِنْ كَانَ نَبِيًّا فَلاَعَنَّا، لاَ نُفْلِحُ نَحْنُ وَلاَ عَقِبُنَا مِنْ بَعْدِنَا» (البخاري ٤٣٨٠).",
+        plain: "'Isa's birth without a father is answered with Adam, who had neither father nor mother — and no one calls him a god. Both came into being by one word: Be. When the leaders of Najran were invited to call down Allah's curse on whichever side was lying, they backed away (al-Bukhari 4380).",
+        plainAr: "ولادةُ عيسى بلا أب تُجاب بآدم الذي خُلق بلا أبٍ ولا أمّ، ولا يقول أحدٌ إنه إله. وكلاهما كان بكلمةٍ واحدة. وحين دُعي سيّدا نجران إلى المباهلة رجعا عنها (البخاري ٤٣٨٠).",
+        links: [
+          {
+            ref: "Surah Ya-Sin (36:82)",
+            ar: "إِنَّمَآ أَمۡرُهُۥٓ إِذَآ أَرَادَ شَيۡـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ",
+            en: "His command is only when He intends a thing that He says to it, \"Be,\" and it is.",
+            how: "Ya-Sin says the word that made Adam and 'Isa is how everything comes to be: His command, when He wills a thing, is only to say to it 'Be', and it is.",
+            howAr: "سورةُ يس تقول إنّ الكلمة التي كان بها آدمُ وعيسى هي التي يكون بها كلُّ شيء: ﴿إِنَّمَآ أَمۡرُهُۥٓ إِذَآ أَرَادَ شَيۡـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:61)",
+            ar: "فَمَنۡ حَآجَّكَ فِيهِ مِنۢ بَعۡدِ مَا جَآءَكَ مِنَ ٱلۡعِلۡمِ فَقُلۡ تَعَالَوۡاْ نَدۡعُ أَبۡنَآءَنَا وَأَبۡنَآءَكُمۡ وَنِسَآءَنَا وَنِسَآءَكُمۡ وَأَنفُسَنَا وَأَنفُسَكُمۡ ثُمَّ نَبۡتَهِلۡ فَنَجۡعَل لَّعۡنَتَ ٱللَّهِ عَلَى ٱلۡكَٰذِبِينَ",
+            en: "Then whoever argues with you about it after [this] knowledge has come to you - say, \"Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then supplicate earnestly [together] and invoke the curse of Allah upon the liars [among us].\"",
+            how: "Two verses later comes the challenge to those who still argued: let us call our sons and yours, our women and yours, and pray that Allah's curse fall on the liars.",
+            howAr: "وبعد آيتين يأتي التحدّي لمن بقي يجادل: ﴿فَقُلۡ تَعَالَوۡاْ نَدۡعُ أَبۡنَآءَنَا وَأَبۡنَآءَكُمۡ وَنِسَآءَنَا وَنِسَآءَكُمۡ وَأَنفُسَنَا وَأَنفُسَكُمۡ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:59), read with 3:61 and Ya-Sin (36:82); the leaders of Najran: Sahih al-Bukhari 4380, from Hudhayfah",
+        refAr: "سورة آل عمران، الآية ٥٩، مع الآية ٦١ وسورة يس ٨٢؛ وسيّدا نجران: صحيح البخاري ٤٣٨٠، عن حذيفة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 85,
+        ar: "وَمَن يَبۡتَغِ غَيۡرَ ٱلۡإِسۡلَٰمِ دِينٗا فَلَن يُقۡبَلَ مِنۡهُ وَهُوَ فِي ٱلۡأٓخِرَةِ مِنَ ٱلۡخَٰسِرِينَ",
+        why: "Whoever seeks a religion other than Islam, it will not be accepted from him, and in the Hereafter he will be among the losers. The word islam here is the submission every prophet called to: a few verses earlier the surah says Ibrahim was neither a Jew nor a Christian, but upright and submitting — a muslim (3:67), and the verse just before this one lists the prophets the believers accept without making any distinction between them (3:84).\n\nSo the verse does not cancel the earlier messages; it says what they all were. What it refuses is a religion chosen against submission to Allah.\n\nThe scholars read Al-Baqarah's verse about the believers, the Jews, the Christians and the Sabians together with this one: its condition — faith in Allah and the Last Day, and righteous deeds (2:62) — after the coming of the last Messenger includes faith in him.",
+        whyAr: "﴿وَمَن يَبۡتَغِ غَيۡرَ ٱلۡإِسۡلَٰمِ دِينٗا فَلَن يُقۡبَلَ مِنۡهُ وَهُوَ فِي ٱلۡأٓخِرَةِ مِنَ ٱلۡخَٰسِرِينَ﴾. والإسلامُ هنا هو الاستسلامُ لله الذي دعا إليه كلُّ نبيّ. فقبل آياتٍ قليلة تنفي السورةُ عن إبراهيم اليهوديّةَ والنصرانيّة، وتقول: ﴿وَلَٰكِن كَانَ حَنِيفٗا مُّسۡلِمٗا﴾. والآيةُ التي قبلها تذكر الأنبياءَ الذين يؤمن بهم المؤمنون بلا تفريقٍ بينهم.\n\nفالآيةُ لا تُلغي الرسالاتِ السابقة، بل تقول ما كانت عليه كلُّها. والذي تردّه هو دينٌ يُختار في مقابل الاستسلام لله.\n\nوقرأ العلماءُ آيةَ البقرة في المؤمنين واليهود والنصارى والصابئين مع هذه الآية: فشرطُها — الإيمانُ بالله وبالبعث، ثم العملُ الصالح — يدخل فيه بعد بعثة الرسول الخاتم الإيمانُ به.",
+        plain: "Islam in this verse is the submission every prophet called to — Ibrahim was neither Jew nor Christian but upright and submitting (3:67). The verse does not cancel the earlier messages; it names what they all were, and refuses a religion chosen against it.",
+        plainAr: "الإسلامُ في هذه الآية هو الاستسلامُ لله الذي دعا إليه كلُّ نبيّ، فإبراهيمُ سبق اليهوديّةَ والنصرانيّة، وكان مائلًا عن الباطل مستسلمًا لله. والآيةُ لا تُلغي الرسالاتِ السابقة، بل تسمّي ما كانت عليه كلُّها، وتردّ دينًا يُختار في مقابله.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:62)",
+            ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَٱلَّذِينَ هَادُواْ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنۡ ءَامَنَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ وَعَمِلَ صَٰلِحٗا فَلَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡ وَلَا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Indeed, those who believed and those who were Jews or Christians or Sabeans [before Prophet Muhammad] - those [among them] who believed in Allah and the Last Day and did righteousness - will have their reward with their Lord, and no fear will there be concerning them, nor will they grieve.",
+            how: "Al-Baqarah names the groups and the condition on all of them — faith in Allah and the Last Day and righteous deeds; the scholars read the two verses together.",
+            howAr: "البقرةُ تذكر الفِرقَ والشرطَ عليها جميعًا، وقرأ العلماءُ الآيتين معًا: ﴿مَنۡ ءَامَنَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ وَعَمِلَ صَٰلِحٗا﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:67)",
+            ar: "مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيّٗا وَلَا نَصۡرَانِيّٗا وَلَٰكِن كَانَ حَنِيفٗا مُّسۡلِمٗا وَمَا كَانَ مِنَ ٱلۡمُشۡرِكِينَ",
+            en: "Abraham was neither a Jew nor a Christian, but he was one inclining toward truth, a Muslim [submitting to Allah]. And he was not of the polytheists.",
+            how: "A few verses earlier the surah says what islam meant for Ibrahim: he was neither a Jew nor a Christian, but upright, submitting to Allah.",
+            howAr: "وقبل آياتٍ تقول السورةُ ما كان الإسلامُ عند إبراهيم: ﴿مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيّٗا وَلَا نَصۡرَانِيّٗا وَلَٰكِن كَانَ حَنِيفٗا مُّسۡلِمٗا﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:85), read with 3:67, 3:84 and Al-Baqarah (2:62)",
+        refAr: "سورة آل عمران، الآية ٨٥، مع الآيتين ٦٧ و٨٤ وسورة البقرة ٦٢",
+        strength: "tafsir"
       }
     ]
   },
@@ -5530,6 +5598,193 @@ const TADABBUR = {
         ref: "Surah An-Nisa (4:48), read with 4:116, Luqman (31:13) and Az-Zumar (39:53)",
         refAr: "سورة النساء، الآية ٤٨، مع الآية ١١٦ وسورة لقمان ١٣ وسورة الزمر ٥٣",
         strength: "quran"
+      },
+      {
+        n: 17,
+        ar: "إِنَّمَا ٱلتَّوۡبَةُ عَلَى ٱللَّهِ لِلَّذِينَ يَعۡمَلُونَ ٱلسُّوٓءَ بِجَهَٰلَةٖ ثُمَّ يَتُوبُونَ مِن قَرِيبٖ فَأُوْلَٰٓئِكَ يَتُوبُ ٱللَّهُ عَلَيۡهِمۡۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا",
+        why: "Repentance that Allah takes upon Himself to accept is for those who do evil out of ignorance, then repent soon after. Bi-jahalah: the commentators said every act of disobedience is done in ignorance, even by one who knows the ruling, because at that moment he acted against what he knew. Min qarib — soon: before death arrives, which the scholars said covers the whole of life up to its last moments.\n\nThe next verse names the repentance that is not accepted: of the one who keeps doing evil until death comes and then says, now I repent; and of those who die as disbelievers (4:18). Pharaoh's 'I believe', said as the sea closed over him, was that repentance (10:90-91).\n\nAl-An'am opens the same door with the same word: whoever of you does evil out of ignorance, then repents after it and makes amends — He is Forgiving, Merciful (6:54).",
+        whyAr: "﴿إِنَّمَا ٱلتَّوۡبَةُ عَلَى ٱللَّهِ لِلَّذِينَ يَعۡمَلُونَ ٱلسُّوٓءَ بِجَهَٰلَةٖ ثُمَّ يَتُوبُونَ مِن قَرِيبٖ فَأُوْلَٰٓئِكَ يَتُوبُ ٱللَّهُ عَلَيۡهِمۡۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا﴾. والجهالةُ — كما قال المفسّرون — تشمل كلَّ معصية، ولو من عالمٍ بالحكم، لأنه في تلك اللحظة عمل بخلاف ما يعلم. ومن قريب: قبل حضور الموت، وقال العلماءُ إنّ ذلك يشمل العمرَ كلَّه إلى لحظاته الأخيرة.\n\nوالآيةُ التي تليها تذكر التوبةَ التي لا تُقبل: ﴿وَلَيۡسَتِ ٱلتَّوۡبَةُ لِلَّذِينَ يَعۡمَلُونَ ٱلسَّيِّـَٔاتِ حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ إِنِّي تُبۡتُ ٱلۡـَٰٔنَ﴾. وقولُ فرعون إنه آمن والبحرُ يُطبق عليه كان من هذه التوبة.\n\nوالأنعامُ تفتح البابَ نفسه باللفظ نفسه: ﴿أَنَّهُۥ مَنۡ عَمِلَ مِنكُمۡ سُوٓءَۢا بِجَهَٰلَةٖ ثُمَّ تَابَ مِنۢ بَعۡدِهِۦ وَأَصۡلَحَ فَأَنَّهُۥ غَفُورٞ رَّحِيمٞ﴾.",
+        plain: "The repentance Allah takes on Himself to accept is for those who sin in folly and turn back soon — and 'soon' means before death arrives. The next verse names the repentance that comes too late: 'now I repent', said when death is already present (4:18).",
+        plainAr: "التوبةُ التي التزم الله بقبولها لمن عصى في سفهٍ ثم رجع قريبًا، والقريبُ ما كان قبل حضور الموت. والآيةُ التالية تذكر التوبةَ المتأخّرة: من يقولها حين يحضره الموت.",
+        links: [
+          {
+            ref: "Surah Al-An'am (6:54)",
+            ar: "وَإِذَا جَآءَكَ ٱلَّذِينَ يُؤۡمِنُونَ بِـَٔايَٰتِنَا فَقُلۡ سَلَٰمٌ عَلَيۡكُمۡۖ كَتَبَ رَبُّكُمۡ عَلَىٰ نَفۡسِهِ ٱلرَّحۡمَةَ أَنَّهُۥ مَنۡ عَمِلَ مِنكُمۡ سُوٓءَۢا بِجَهَٰلَةٖ ثُمَّ تَابَ مِنۢ بَعۡدِهِۦ وَأَصۡلَحَ فَأَنَّهُۥ غَفُورٞ رَّحِيمٞ",
+            en: "And when those come to you who believe in Our verses, say, \"Peace be upon you. Your Lord has decreed upon Himself mercy: that any of you who does wrong out of ignorance and then repents after that and corrects himself - indeed, He is Forgiving and Merciful.\"",
+            how: "Al-An'am opens the same door with the same word: whoever does evil out of ignorance, then repents and makes amends — He is Forgiving, Merciful.",
+            howAr: "الأنعامُ تفتح البابَ نفسه باللفظ نفسه: ﴿أَنَّهُۥ مَنۡ عَمِلَ مِنكُمۡ سُوٓءَۢا بِجَهَٰلَةٖ ثُمَّ تَابَ مِنۢ بَعۡدِهِۦ وَأَصۡلَحَ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:18)",
+            ar: "وَلَيۡسَتِ ٱلتَّوۡبَةُ لِلَّذِينَ يَعۡمَلُونَ ٱلسَّيِّـَٔاتِ حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ إِنِّي تُبۡتُ ٱلۡـَٰٔنَ وَلَا ٱلَّذِينَ يَمُوتُونَ وَهُمۡ كُفَّارٌۚ أُوْلَٰٓئِكَ أَعۡتَدۡنَا لَهُمۡ عَذَابًا أَلِيمٗا",
+            en: "But repentance is not [accepted] of those who [continue to] do evil deeds up until, when death comes to one of them, he says, \"Indeed, I have repented now,\" or of those who die while they are disbelievers. For them We have prepared a painful punishment.",
+            how: "The next verse names the repentance that comes too late: 'now I repent', said when death is already present.",
+            howAr: "والآيةُ التي تليها تذكر التوبةَ المتأخّرة: ﴿حَتَّىٰٓ إِذَا حَضَرَ أَحَدَهُمُ ٱلۡمَوۡتُ قَالَ إِنِّي تُبۡتُ ٱلۡـَٰٔنَ﴾."
+          },
+          {
+            ref: "Surah Yunus (10:90-91)",
+            ar: "۞ وَجَٰوَزۡنَا بِبَنِيٓ إِسۡرَٰٓءِيلَ ٱلۡبَحۡرَ فَأَتۡبَعَهُمۡ فِرۡعَوۡنُ وَجُنُودُهُۥ بَغۡيٗا وَعَدۡوًاۖ حَتَّىٰٓ إِذَآ أَدۡرَكَهُ ٱلۡغَرَقُ قَالَ ءَامَنتُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱلَّذِيٓ ءَامَنَتۡ بِهِۦ بَنُوٓاْ إِسۡرَٰٓءِيلَ وَأَنَا۠ مِنَ ٱلۡمُسۡلِمِينَ ۝ ءَآلۡـَٰٔنَ وَقَدۡ عَصَيۡتَ قَبۡلُ وَكُنتَ مِنَ ٱلۡمُفۡسِدِينَ",
+            en: "And We took the Children of Israel across the sea, and Pharaoh and his soldiers pursued them in tyranny and enmity until, when drowning overtook him, he said, \"I believe that there is no deity except that in whom the Children of Israel believe, and I am of the Muslims.\" Now? And you had disobeyed [Him] before and were of the corrupters?",
+            how: "Yunus shows that late repentance in the moment it happened: Pharaoh, as the sea closed over him — and the answer: now? when you disobeyed before?",
+            howAr: "سورةُ يونس تُريك التوبةَ المتأخّرة في لحظتها: فرعونُ والبحرُ يُطبق عليه، ثم الجواب: ﴿ءَآلۡـَٰٔنَ وَقَدۡ عَصَيۡتَ قَبۡلُ﴾؟"
+          }
+        ],
+        ref: "Surah An-Nisa (4:17), read with 4:18, Yunus (10:90-91) and Al-An'am (6:54)",
+        refAr: "سورة النساء، الآية ١٧، مع الآية ١٨ وسورة يونس ٩٠–٩١ وسورة الأنعام ٥٤",
+        strength: "tafsir"
+      },
+      {
+        n: 19,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا يَحِلُّ لَكُمۡ أَن تَرِثُواْ ٱلنِّسَآءَ كَرۡهٗاۖ وَلَا تَعۡضُلُوهُنَّ لِتَذۡهَبُواْ بِبَعۡضِ مَآ ءَاتَيۡتُمُوهُنَّ إِلَّآ أَن يَأۡتِينَ بِفَٰحِشَةٖ مُّبَيِّنَةٖۚ وَعَاشِرُوهُنَّ بِٱلۡمَعۡرُوفِۚ فَإِن كَرِهۡتُمُوهُنَّ فَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَيَجۡعَلَ ٱللَّهُ فِيهِ خَيۡرٗا كَثِيرٗا",
+        why: "Two injustices of the time are forbidden first: inheriting women against their will as if they were property, and holding a wife back in order to take back what you gave her. Then a command — live with them in kindness, bil-ma'ruf: in the way that is known and accepted as good. Then the sentence quoted far beyond marriage: if you dislike them, perhaps you dislike a thing in which Allah has placed much good.\n\nThe Prophet ﷺ said: a believing man should not hate a believing woman; if he dislikes one quality in her, he will be pleased with another (Sahih Muslim, Book of Suckling). The verse and the hadith ask the same thing: do not judge a whole person by the trait you dislike.\n\nAr-Rum names what a marriage was given to begin with: love and mercy placed between you (30:21). And Al-Baqarah states the principle for everything: you may dislike a thing that is good for you (2:216).",
+        whyAr: "تنهى الآيةُ أوّلًا عن ظلمين كانا سائدين: أن تُورَث النساءُ كرهًا كأنهنّ متاع، وأن تُمسَك الزوجةُ ليُستردّ منها ما أُعطيت. ثم الأمر: ﴿وَعَاشِرُوهُنَّ بِٱلۡمَعۡرُوفِۚ﴾، أي بما يُعرف ويُستحسن. ثم الجملةُ التي تُقتبس في غير الزواج أيضًا: ﴿فَإِن كَرِهۡتُمُوهُنَّ فَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَيَجۡعَلَ ٱللَّهُ فِيهِ خَيۡرٗا كَثِيرٗا﴾.\n\nوقال النبيّ ﷺ: «لاَ يَفْرَكْ مُؤْمِنٌ مُؤْمِنَةً إِنْ كَرِهَ مِنْهَا خُلُقًا رَضِيَ مِنْهَا آخَرَ» (صحيح مسلم، كتاب الرضاع). فالآيةُ والحديث يطلبان الشيءَ نفسه: لا تحكم على الإنسان كلّه بالخصلة التي تكرهها.\n\nوالرومُ تسمّي ما وُهب للزواج من بدايته: ﴿وَجَعَلَ بَيۡنَكُم مَّوَدَّةٗ وَرَحۡمَةًۚ﴾. والبقرةُ تذكر القاعدةَ في كلّ شيء: ﴿وَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَهُوَ خَيۡرٞ لَّكُمۡۖ﴾.",
+        plain: "Live with your wife in kindness — and if you dislike something in her, perhaps Allah has put much good in it. The Prophet ﷺ said a believer should not hate a believing woman: if he dislikes one quality, he will be pleased with another (Sahih Muslim, Book of Suckling).",
+        plainAr: "أن تعاشر زوجتك بالمعروف، وإن كرهت فيها شيئًا فلعلّ الخيرَ الكثير في الذي كرهته. وقال النبيّ ﷺ إنّ المؤمن لا يبغض مؤمنة، فإن كره منها خلقًا رضي منها آخر (صحيح مسلم، كتاب الرضاع).",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:216)",
+            ar: "كُتِبَ عَلَيۡكُمُ ٱلۡقِتَالُ وَهُوَ كُرۡهٞ لَّكُمۡۖ وَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَهُوَ خَيۡرٞ لَّكُمۡۖ وَعَسَىٰٓ أَن تُحِبُّواْ شَيۡـٔٗا وَهُوَ شَرّٞ لَّكُمۡۚ وَٱللَّهُ يَعۡلَمُ وَأَنتُمۡ لَا تَعۡلَمُونَ",
+            en: "Fighting has been enjoined upon you while it is hateful to you. But perhaps you hate a thing and it is good for you; and perhaps you love a thing and it is bad for you. And Allah Knows, while you know not.",
+            how: "Al-Baqarah gives the principle this verse applies inside a marriage: you may dislike a thing that is good for you.",
+            howAr: "البقرةُ تذكر القاعدةَ التي تطبّقها هذه الآيةُ في الزواج: ﴿وَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَهُوَ خَيۡرٞ لَّكُمۡۖ﴾."
+          },
+          {
+            ref: "Surah Ar-Rum (30:21)",
+            ar: "وَمِنۡ ءَايَٰتِهِۦٓ أَنۡ خَلَقَ لَكُم مِّنۡ أَنفُسِكُمۡ أَزۡوَٰجٗا لِّتَسۡكُنُوٓاْ إِلَيۡهَا وَجَعَلَ بَيۡنَكُم مَّوَدَّةٗ وَرَحۡمَةًۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَتَفَكَّرُونَ",
+            en: "And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.",
+            how: "Ar-Rum names what a marriage was given to begin with: love and mercy placed between you — the ground the command to live in kindness stands on.",
+            howAr: "الرومُ تسمّي ما وُهب للزواج من بدايته، وعليه يقوم الأمرُ بالمعاشرة بالمعروف: ﴿وَجَعَلَ بَيۡنَكُم مَّوَدَّةٗ وَرَحۡمَةًۚ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:19), read with Ar-Rum (30:21) and Al-Baqarah (2:216); 'he will be pleased with another': Sahih Muslim, Book of Suckling (Kitab ar-Rada'), from Abu Hurayrah",
+        refAr: "سورة النساء، الآية ١٩، مع سورة الروم ٢١ وسورة البقرة ٢١٦. وإن كره منها خلقًا رضي منها آخر: صحيح مسلم، كتاب الرضاع، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 31,
+        ar: "إِن تَجۡتَنِبُواْ كَبَآئِرَ مَا تُنۡهَوۡنَ عَنۡهُ نُكَفِّرۡ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَنُدۡخِلۡكُم مُّدۡخَلٗا كَرِيمٗا",
+        why: "If you avoid the major sins you are forbidden, We will remove your smaller misdeeds from you and admit you to a noble entrance. The verse divides sins into two kinds and makes the larger the condition for the smaller: keep away from the great ones, and the small ones are wiped away.\n\nThe Prophet ﷺ described how the wiping happens: the five prayers, one Friday to the next, and one Ramadan to the next, are expiations for what is between them — as long as the major sins are avoided (Muslim 233).\n\nAn-Najm gives the same exception in its description of those who do good: they avoid the major sins and indecencies, except the small faults (53:32). And Ash-Shura describes the believers in the same words: those who avoid the major sins and indecencies (42:37).",
+        whyAr: "﴿إِن تَجۡتَنِبُواْ كَبَآئِرَ مَا تُنۡهَوۡنَ عَنۡهُ نُكَفِّرۡ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَنُدۡخِلۡكُم مُّدۡخَلٗا كَرِيمٗا﴾. فالآيةُ تقسم الذنوبَ قسمين، وتجعل اجتنابَ الكبير شرطًا لتكفير الصغير: ابتعد عن الكبائر تُمحَ عنك الصغائر.\n\nووصف النبيّ ﷺ كيف يكون المحو: «الصَّلَوَاتُ الْخَمْسُ وَالْجُمُعَةُ إِلَى الْجُمُعَةِ وَرَمَضَانُ إِلَى رَمَضَانَ مُكَفِّرَاتٌ مَا بَيْنَهُنَّ إِذَا اجْتَنَبَ الْكَبَائِرَ» (مسلم ٢٣٣).\n\nوالنجمُ تذكر الاستثناءَ نفسه في وصف المحسنين: ﴿ٱلَّذِينَ يَجۡتَنِبُونَ كَبَٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ إِلَّا ٱللَّمَمَۚ﴾. والشورى تصف المؤمنين بالألفاظ نفسها: ﴿وَٱلَّذِينَ يَجۡتَنِبُونَ كَبَٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ﴾.",
+        plain: "Keep away from the major sins, and the smaller ones are wiped away. The Prophet ﷺ said the five prayers, Friday to Friday and Ramadan to Ramadan wipe out what is between them — as long as the major sins are avoided (Muslim 233).",
+        plainAr: "ابتعد عن الكبائر تُمحَ عنك الصغائر. وقال النبيّ ﷺ إنّ الصلواتِ الخمس، والجمعةَ إلى الجمعة، ورمضانَ إلى رمضان، تكفّر ما بينها ما اجتُنبت الكبائر (مسلم ٢٣٣).",
+        links: [
+          {
+            ref: "Surah An-Najm (53:32)",
+            ar: "ٱلَّذِينَ يَجۡتَنِبُونَ كَبَٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ إِلَّا ٱللَّمَمَۚ إِنَّ رَبَّكَ وَٰسِعُ ٱلۡمَغۡفِرَةِۚ هُوَ أَعۡلَمُ بِكُمۡ إِذۡ أَنشَأَكُم مِّنَ ٱلۡأَرۡضِ وَإِذۡ أَنتُمۡ أَجِنَّةٞ فِي بُطُونِ أُمَّهَٰتِكُمۡۖ فَلَا تُزَكُّوٓاْ أَنفُسَكُمۡۖ هُوَ أَعۡلَمُ بِمَنِ ٱتَّقَىٰٓ",
+            en: "Those who avoid the major sins and immoralities, only [committing] slight ones. Indeed, your Lord is vast in forgiveness. He was most knowing of you when He produced you from the earth and when you were fetuses in the wombs of your mothers. So do not claim yourselves to be pure; He is most knowing of who fears Him.",
+            how: "An-Najm gives the same exception in its description of those who do good: they avoid the major sins and indecencies, except the small faults.",
+            howAr: "النجمُ تذكر الاستثناءَ نفسه في وصف المحسنين: ﴿ٱلَّذِينَ يَجۡتَنِبُونَ كَبَٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ إِلَّا ٱللَّمَمَۚ﴾."
+          },
+          {
+            ref: "Surah Ash-Shuraa (42:37)",
+            ar: "وَٱلَّذِينَ يَجۡتَنِبُونَ كَبَٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ وَإِذَا مَا غَضِبُواْ هُمۡ يَغۡفِرُونَ",
+            en: "And those who avoid the major sins and immoralities, and when they are angry, they forgive,",
+            how: "Ash-Shura describes the believers in the same words: those who avoid the major sins and indecencies — and forgive when they are angry.",
+            howAr: "الشورى تصف المؤمنين بالألفاظ نفسها: ﴿وَٱلَّذِينَ يَجۡتَنِبُونَ كَبَٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ وَإِذَا مَا غَضِبُواْ هُمۡ يَغۡفِرُونَ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:31), read with An-Najm (53:32) and Ash-Shura (42:37); expiations while the major sins are avoided: Sahih Muslim 233, from Abu Hurayrah",
+        refAr: "سورة النساء، الآية ٣١، مع سورة النجم ٣٢ وسورة الشورى ٣٧؛ والمكفّراتُ ما اجتُنبت الكبائر: صحيح مسلم ٢٣٣، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 49,
+        ar: "أَلَمۡ تَرَ إِلَى ٱلَّذِينَ يُزَكُّونَ أَنفُسَهُمۚ بَلِ ٱللَّهُ يُزَكِّي مَن يَشَآءُ وَلَا يُظۡلَمُونَ فَتِيلًا",
+        why: "Have you not seen those who claim purity for themselves? Rather, Allah purifies whom He wills, and they will not be wronged even by the thread in a date-stone. Fatil is the thin thread in the groove of a date-stone — the smallest thing the Arabs could name.\n\nThe fault is claiming purity, not seeking it. Ash-Shams gives success to the one who purifies himself (91:9), and An-Najm forbids declaring yourselves pure: He knows best who fears Him (53:32). Do the work; leave the verdict to Allah.\n\nAnd the next verse names what the claim really is: see how they invent a lie about Allah — and that is enough as a plain sin (4:50).",
+        whyAr: "﴿أَلَمۡ تَرَ إِلَى ٱلَّذِينَ يُزَكُّونَ أَنفُسَهُمۚ بَلِ ٱللَّهُ يُزَكِّي مَن يَشَآءُ وَلَا يُظۡلَمُونَ فَتِيلًا﴾. والفتيلُ الخيطُ الرقيق في شقّ النواة، وهو أصغرُ ما كان العربُ يسمّونه.\n\nوالعيبُ في ادّعاء الطهارة لا في طلبها: فالشمسُ تجعل الفلاحَ لمن يطهّر نفسه: ﴿قَدۡ أَفۡلَحَ مَن زَكَّىٰهَا﴾، والنجمُ تنهى عن تزكية النفس بالقول: ﴿فَلَا تُزَكُّوٓاْ أَنفُسَكُمۡۖ هُوَ أَعۡلَمُ بِمَنِ ٱتَّقَىٰٓ﴾. فاعمل، واترك الحكمَ لله.\n\nوالآيةُ التي تليها تسمّي حقيقةَ الدعوى: ﴿ٱنظُرۡ كَيۡفَ يَفۡتَرُونَ عَلَى ٱللَّهِ ٱلۡكَذِبَۖ وَكَفَىٰ بِهِۦٓ إِثۡمٗا مُّبِينًا﴾.",
+        plain: "Claiming purity is the fault, not seeking it: Allah purifies whom He wills, and no one is wronged by even the thread in a date-stone. Ash-Shams gives success to the one who purifies himself (91:9) — do the work, and leave the verdict to Allah.",
+        plainAr: "العيبُ في ادّعاء الطهارة لا في طلبها: فالله يطهّر من يشاء، ولا يُظلم أحدٌ ولو بمقدار خيطٍ في نواة. والشمسُ تجعل الفلاحَ لمن طهّر نفسه، فاعمل، واترك الحكمَ لله.",
+        words: [
+          {
+            w: "فَتِيلًا",
+            t: "fatila",
+            meaning: "The thin thread in the groove of a date-stone — the smallest amount the Arabs could name; not even that much injustice is done.",
+            meaningAr: "الخيطُ الرقيق في شقّ النواة، وهو أصغرُ مقدارٍ كان العربُ يسمّونه، فلا يقع من الظلم ولو مثلُه.",
+            source: "Ar-Raghib al-Isfahani, Al-Mufradat, entry ف ت ل",
+            sourceAr: "الراغب الأصفهاني، المفردات، مادّة ف ت ل",
+            strength: "lugha"
+          }
+        ],
+        links: [
+          {
+            ref: "Surah An-Najm (53:32)",
+            ar: "ٱلَّذِينَ يَجۡتَنِبُونَ كَبَٰٓئِرَ ٱلۡإِثۡمِ وَٱلۡفَوَٰحِشَ إِلَّا ٱللَّمَمَۚ إِنَّ رَبَّكَ وَٰسِعُ ٱلۡمَغۡفِرَةِۚ هُوَ أَعۡلَمُ بِكُمۡ إِذۡ أَنشَأَكُم مِّنَ ٱلۡأَرۡضِ وَإِذۡ أَنتُمۡ أَجِنَّةٞ فِي بُطُونِ أُمَّهَٰتِكُمۡۖ فَلَا تُزَكُّوٓاْ أَنفُسَكُمۡۖ هُوَ أَعۡلَمُ بِمَنِ ٱتَّقَىٰٓ",
+            en: "Those who avoid the major sins and immoralities, only [committing] slight ones. Indeed, your Lord is vast in forgiveness. He was most knowing of you when He produced you from the earth and when you were fetuses in the wombs of your mothers. So do not claim yourselves to be pure; He is most knowing of who fears Him.",
+            how: "An-Najm forbids the same claim, and gives the reason: do not declare yourselves pure — He knows best who fears Him.",
+            howAr: "النجمُ تنهى عن الدعوى نفسها، وتذكر السبب: ﴿فَلَا تُزَكُّوٓاْ أَنفُسَكُمۡۖ هُوَ أَعۡلَمُ بِمَنِ ٱتَّقَىٰٓ﴾."
+          },
+          {
+            ref: "Surah Ash-Shams (91:9)",
+            ar: "قَدۡ أَفۡلَحَ مَن زَكَّىٰهَا",
+            en: "He has succeeded who purifies it,",
+            how: "Ash-Shams gives the other side: success belongs to the one who purifies himself — the work is commanded, the claim forbidden.",
+            howAr: "الشمسُ تذكر الوجهَ الآخر، فالعملُ مأمورٌ به والدعوى منهيٌّ عنها: ﴿قَدۡ أَفۡلَحَ مَن زَكَّىٰهَا﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:50)",
+            ar: "ٱنظُرۡ كَيۡفَ يَفۡتَرُونَ عَلَى ٱللَّهِ ٱلۡكَذِبَۖ وَكَفَىٰ بِهِۦٓ إِثۡمٗا مُّبِينًا",
+            en: "Look how they invent about Allah untruth, and sufficient is that as a manifest sin.",
+            how: "The next verse names what the claim really is: see how they invent a lie about Allah — and that is enough as a plain sin.",
+            howAr: "والآيةُ التي تليها تسمّي حقيقةَ الدعوى: ﴿ٱنظُرۡ كَيۡفَ يَفۡتَرُونَ عَلَى ٱللَّهِ ٱلۡكَذِبَۖ وَكَفَىٰ بِهِۦٓ إِثۡمٗا مُّبِينًا﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:49), read with 4:50, Ash-Shams (91:9) and An-Najm (53:32)",
+        refAr: "سورة النساء، الآية ٤٩، مع الآية ٥٠ وسورة الشمس ٩ وسورة النجم ٣٢",
+        strength: "lugha"
+      },
+      {
+        n: 80,
+        ar: "مَّن يُطِعِ ٱلرَّسُولَ فَقَدۡ أَطَاعَ ٱللَّهَۖ وَمَن تَوَلَّىٰ فَمَآ أَرۡسَلۡنَٰكَ عَلَيۡهِمۡ حَفِيظٗا",
+        why: "Whoever obeys the Messenger has obeyed Allah. The verse joins the two obediences into one, so that no one can claim to obey Allah while setting the Messenger aside.\n\nAnd it ends with a limit on the Messenger's own task: and whoever turns away — We did not send you as a guardian over them. He is to convey, not to force. Al-Ghashiyah says the same: remind, for you are only one who reminds; you are not a controller over them (88:21-22).\n\nThe Prophet ﷺ said: all of my nation will enter Paradise except those who refuse. They asked who would refuse, and he said: whoever obeys me enters Paradise, and whoever disobeys me has refused (al-Bukhari 7280). Al 'Imran makes the same obedience the proof of love: if you love Allah, follow me (3:31).",
+        whyAr: "﴿مَّن يُطِعِ ٱلرَّسُولَ فَقَدۡ أَطَاعَ ٱللَّهَۖ﴾. فالآيةُ تجعل الطاعتين طاعةً واحدة، فلا يدّعي أحدٌ طاعةَ الله وهو يُعرض عن رسوله.\n\nوتُختم بحدٍّ لمهمّة الرسول نفسه: ﴿وَمَن تَوَلَّىٰ فَمَآ أَرۡسَلۡنَٰكَ عَلَيۡهِمۡ حَفِيظٗا﴾. فعليه البلاغ لا الإكراه. والغاشيةُ تقول الشيءَ نفسه: ﴿فَذَكِّرۡ إِنَّمَآ أَنتَ مُذَكِّرٞ﴾ ﴿لَّسۡتَ عَلَيۡهِم بِمُصَيۡطِرٍ﴾.\n\nوقال النبيّ ﷺ: «كُلُّ أُمَّتِي يَدْخُلُونَ الْجَنَّةَ، إِلاَّ مَنْ أَبَى». قالوا: يا رسول الله، ومن يأبى؟ قال: «مَنْ أَطَاعَنِي دَخَلَ الْجَنَّةَ، وَمَنْ عَصَانِي فَقَدْ أَبَى» (البخاري ٧٢٨٠). وآلُ عمران تجعل هذه الطاعةَ برهانَ المحبّة: ﴿قُلۡ إِن كُنتُمۡ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِي يُحۡبِبۡكُمُ ٱللَّهُ﴾.",
+        plain: "Obeying the Messenger is obeying Allah — the two cannot be separated. And the Messenger is to convey, not to force: whoever turns away, he was not sent as their guardian. He ﷺ said all his nation enter Paradise except whoever refuses — and refusing is disobeying him (al-Bukhari 7280).",
+        plainAr: "طاعةُ الرسول طاعةٌ لله، ولا تنفصل إحداهما عن الأخرى. وعلى الرسول البلاغُ لا الإكراه، فمن أعرض لم يُرسَل حفيظًا عليه. وقال ﷺ إنّ أمّته كلَّها في الجنّة سوى من أبى، والإباءُ معصيتُه (البخاري ٧٢٨٠).",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:31)",
+            ar: "قُلۡ إِن كُنتُمۡ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِي يُحۡبِبۡكُمُ ٱللَّهُ وَيَغۡفِرۡ لَكُمۡ ذُنُوبَكُمۡۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ",
+            en: "Say, [O Muhammad], \"If you should love Allah, then follow me, [so] Allah will love you and forgive you your sins. And Allah is Forgiving and Merciful.\"",
+            how: "Al 'Imran makes the same obedience the proof of love: if you love Allah, follow me — Allah will love you.",
+            howAr: "آلُ عمران تجعل الطاعةَ نفسها برهانَ المحبّة: ﴿قُلۡ إِن كُنتُمۡ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِي يُحۡبِبۡكُمُ ٱللَّهُ﴾."
+          },
+          {
+            ref: "Surah Al-Ghashiyah (88:21-22)",
+            ar: "فَذَكِّرۡ إِنَّمَآ أَنتَ مُذَكِّرٞ ۝ لَّسۡتَ عَلَيۡهِم بِمُصَيۡطِرٍ",
+            en: "So remind, [O Muhammad]; you are only a reminder. You are not over them a controller.",
+            how: "Al-Ghashiyah gives the same limit on the Messenger's task: remind — you are only one who reminds; you are not a controller over them.",
+            howAr: "الغاشيةُ تذكر الحدَّ نفسه لمهمّة الرسول: ﴿فَذَكِّرۡ إِنَّمَآ أَنتَ مُذَكِّرٞ﴾ ﴿لَّسۡتَ عَلَيۡهِم بِمُصَيۡطِرٍ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:80), read with Al-Ghashiyah (88:21-22) and Al 'Imran (3:31); 'except those who refuse': Sahih al-Bukhari 7280, from Abu Hurayrah",
+        refAr: "سورة النساء، الآية ٨٠، مع سورة الغاشية ٢١–٢٢ وسورة آل عمران ٣١؛ وإلا من أبى: صحيح البخاري ٧٢٨٠، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 136,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ وَٱلۡكِتَٰبِ ٱلَّذِي نَزَّلَ عَلَىٰ رَسُولِهِۦ وَٱلۡكِتَٰبِ ٱلَّذِيٓ أَنزَلَ مِن قَبۡلُۚ وَمَن يَكۡفُرۡ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ فَقَدۡ ضَلَّ ضَلَٰلَۢا بَعِيدًا",
+        why: "O you who believe — believe. The command is addressed to people who already believe, and it tells them to believe. The commentators read it as: hold on to your faith, make it firm, and complete it — in Allah, His Messenger, the Book sent down to His Messenger, and the Book sent down before.\n\nThen the verse names the five whose denial is called going far astray: Allah, His angels, His books, His messengers and the Last Day. Al-Baqarah's closing verses give the believers' own declaration of the same faith: each believes in Allah, His angels, His books and His messengers (2:285).\n\nFaith in this verse is not a door you walk through once. It is something you are told, again and again, to do.",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ ءَامِنُواْ بِٱللَّهِ وَرَسُولِهِۦ﴾: يُخاطَب المؤمنون ويُؤمرون بالإيمان. وفسّره المفسّرون بالثبات عليه وتقويته وإكماله: بالله ورسوله، وبالقرآن، وبالكتب التي أُنزلت قبله.\n\nثم تذكر الآيةُ الخمسةَ الذين يُسمّى الكفرُ بهم ضلالًا بعيدًا: ﴿وَمَن يَكۡفُرۡ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ فَقَدۡ ضَلَّ ضَلَٰلَۢا بَعِيدًا﴾. وخاتمةُ البقرة تذكر إعلانَ المؤمنين لهذا الإيمان نفسه: ﴿كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ﴾.\n\nفالإيمانُ في هذه الآية ليس بابًا تدخله مرّةً واحدة، بل عملٌ تُؤمر به مرّةً بعد مرّة.",
+        plain: "The command to believe is given to people who already believe: hold on to it, strengthen it, complete it. Faith here is not a door you walk through once — it is something you are told, again and again, to do.",
+        plainAr: "الأمرُ بالإيمان موجَّهٌ إلى من آمنوا: اثبتوا عليه، وقوّوه، وأكملوه. فالإيمانُ هنا ليس بابًا تدخله مرّةً واحدة، بل عملٌ تُؤمر به مرّةً بعد مرّة.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:4)",
+            ar: "وَٱلَّذِينَ يُؤۡمِنُونَ بِمَآ أُنزِلَ إِلَيۡكَ وَمَآ أُنزِلَ مِن قَبۡلِكَ وَبِٱلۡأٓخِرَةِ هُمۡ يُوقِنُونَ",
+            en: "And who believe in what has been revealed to you, [O Muhammad], and what was revealed before you, and of the Hereafter they are certain [in faith].",
+            how: "Al-Baqarah describes the God-fearing by the same faith — in the revelation given to him and the revelation before him; An-Nisa turns the description into a command.",
+            howAr: "البقرةُ تصف المتّقين بالإيمان بالقرآن وبالكتب السابقة، والنساءُ تجعل الوصفَ أمرًا: ﴿وَٱلۡكِتَٰبِ ٱلَّذِي نَزَّلَ عَلَىٰ رَسُولِهِۦ وَٱلۡكِتَٰبِ ٱلَّذِيٓ أَنزَلَ مِن قَبۡلُۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:285)",
+            ar: "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ",
+            en: "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.\"",
+            how: "Al-Baqarah's closing verses give the believers' own declaration of the same faith: each believes in Allah, His angels, His books and His messengers.",
+            howAr: "خاتمةُ البقرة تذكر إعلانَ المؤمنين للإيمان نفسه: ﴿كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ﴾."
+          }
+        ],
+        ref: "Surah An-Nisa (4:136), read with Al-Baqarah (2:4, 2:285); 'believe' said to believers: Tafsir Ibn Kathir on 4:136",
+        refAr: "سورة النساء، الآية ١٣٦، مع سورة البقرة ٤ و٢٨٥؛ وأمرُ المؤمنين بالإيمان: تفسير ابن كثير عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -11934,6 +12189,13 @@ const TADABBUR = {
             en: "So whatever thing you have been given - it is but [for] enjoyment of the worldly life. But what is with Allah is better and more lasting for those who have believed and upon their Lord rely",
             how: "The verse before begins the portrait: what is with Allah is better and more lasting, for those who believe and rely on their Lord.",
             howAr: "والآيةُ التي قبلها تبدأ الصورة: ﴿وَمَا عِندَ ٱللَّهِ خَيۡرٞ وَأَبۡقَىٰ لِلَّذِينَ ءَامَنُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:31)",
+            ar: "إِن تَجۡتَنِبُواْ كَبَآئِرَ مَا تُنۡهَوۡنَ عَنۡهُ نُكَفِّرۡ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَنُدۡخِلۡكُم مُّدۡخَلٗا كَرِيمٗا",
+            en: "If you avoid the major sins which you are forbidden, We will remove from you your lesser sins and admit you to a noble entrance [into Paradise].",
+            how: "Ash-Shura describes the believers as avoiding the major sins; An-Nisa gives the promise attached: avoid them, and your smaller misdeeds are wiped away.",
+            howAr: "الشورى تصف المؤمنين باجتناب الكبائر، والنساءُ تذكر الوعدَ المقترن به: ﴿إِن تَجۡتَنِبُواْ كَبَآئِرَ مَا تُنۡهَوۡنَ عَنۡهُ نُكَفِّرۡ عَنكُمۡ سَيِّـَٔاتِكُمۡ﴾."
           }
         ],
         ref: "Surah Ash-Shura (42:37), read with 42:36, 42:38 and Al 'Imran (3:134); 'do not become angry': Sahih al-Bukhari 6116, from Abu Hurayrah",
@@ -14860,6 +15122,15 @@ const TADABBUR = {
         whyAr: "بعد النار والجنّة والإبل والجبال والأرض، التفتت السورةُ إلى النبيّ ﷺ فحدّت عمله بما ليس هو.\n\n﴿فَذَكِّرۡ إِنَّمَآ أَنتَ مُذَكِّرٞ ۝ لَّسۡتَ عَلَيۡهِم بِمُصَيۡطِرٍ﴾.\n\nوالمصيطر المتسلّط على الشيء يقهره على مراده. فالمنفيّ عنه التصرّفُ في العاقبة.\n\nولازمُ ذلك في حقّ كلّ داعٍ إلى الله ظاهر. فإذا كان الرسولُ نفسه لم يُعطَ سلطانًا على قبول الناس، فليس لأحدٍ بعده ذلك — وبه يُنتفى الإكراه من أصله، لا على أنه سياسةٌ تُختار، بل على أنه وصفٌ لما لم يُفوَّض أبدًا.\n\nوالقِران دقيق: ﴿**إِنَّمَآ** أَنتَ مُذَكِّرٞ﴾ — و«إنما» أداةُ الحصر، وهي التي افتُتحت بها آيةُ الأنفال. فحُصر عملُه في التذكير، والتذكيرُ مأمورٌ به تامًّا. فالحصرُ رفع عنه حِملًا ولم يرفع عنه العمل.",
         plain: "Allah tells the Prophet ﷺ: remind — you are ONLY a reminder, not a controller over them. If he was not given power over whether people accept, no one after him has it either. The limit removes the burden of the outcome, not the duty to call.",
         plainAr: "قال الله للنبيّ ﷺ: ذكّر — إنما أنت مذكّر، ولستَ عليهم بمصيطر (أي بمتسلّطٍ يقهرهم). فإذا لم يُعطَ هو سلطانًا على قبول الناس فليس لأحدٍ بعده ذلك. فالحدُّ رفع عنه تبعة العاقبة لا واجب الدعوة.",
+        links: [
+          {
+            ref: "Surah An-Nisa (4:80)",
+            ar: "مَّن يُطِعِ ٱلرَّسُولَ فَقَدۡ أَطَاعَ ٱللَّهَۖ وَمَن تَوَلَّىٰ فَمَآ أَرۡسَلۡنَٰكَ عَلَيۡهِمۡ حَفِيظٗا",
+            en: "He who obeys the Messenger has obeyed Allah; but those who turn away - We have not sent you over them as a guardian.",
+            how: "Al-Ghashiyah says the Prophet ﷺ is a reminder, not a controller; An-Nisa says the same — whoever turns away, We did not send you as a guardian over them — and joins obeying him to obeying Allah.",
+            howAr: "الغاشيةُ تقول إنّ النبيّ ﷺ مذكّرٌ لا مسيطر، والنساءُ تقول الشيءَ نفسه، وتجعل طاعتَه طاعةً لله: ﴿مَّن يُطِعِ ٱلرَّسُولَ فَقَدۡ أَطَاعَ ٱللَّهَۖ﴾."
+          }
+        ],
         ref: "Surah Al-Ghashiyah (88:21-22)",
         strength: "quran"
       }
@@ -15067,6 +15338,13 @@ const TADABBUR = {
             en: "Those who avoid the major sins and immoralities, only [committing] slight ones. Indeed, your Lord is vast in forgiveness. He was most knowing of you when He produced you from the earth and when you were fetuses in the wombs of your mothers. So do not claim yourselves to be pure; He is most knowing of who fears Him.",
             how: "Ash-Shams says success is for the one who purifies himself; An-Najm adds the warning that goes with it: so do not claim yourselves pure — He knows best who is God-fearing.",
             howAr: "الشمسُ تجعل الفلاحَ لمن زكّى نفسه، والنجمُ تضيف التحذيرَ الذي يصاحب ذلك: ﴿فَلَا تُزَكُّوٓاْ أَنفُسَكُمۡۖ هُوَ أَعۡلَمُ بِمَنِ ٱتَّقَىٰٓ﴾."
+          },
+          {
+            ref: "Surah An-Nisa (4:49)",
+            ar: "أَلَمۡ تَرَ إِلَى ٱلَّذِينَ يُزَكُّونَ أَنفُسَهُمۚ بَلِ ٱللَّهُ يُزَكِّي مَن يَشَآءُ وَلَا يُظۡلَمُونَ فَتِيلًا",
+            en: "Have you not seen those who claim themselves to be pure? Rather, Allah purifies whom He wills, and injustice is not done to them, [even] as much as a thread [inside a date seed].",
+            how: "Ash-Shams says success is for the one who purifies himself; An-Nisa warns against the claim that would spoil it: have you not seen those who declare themselves pure?",
+            howAr: "الشمسُ تجعل الفلاحَ لمن طهّر نفسه، والنساءُ تحذّر من الدعوى التي تُفسده: ﴿أَلَمۡ تَرَ إِلَى ٱلَّذِينَ يُزَكُّونَ أَنفُسَهُمۚ بَلِ ٱللَّهُ يُزَكِّي مَن يَشَآءُ﴾."
           }
         ],
         ref: "Surah Ash-Shams (91:9-10), read with 91:8",

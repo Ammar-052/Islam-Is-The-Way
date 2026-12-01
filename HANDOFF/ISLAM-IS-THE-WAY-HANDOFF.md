@@ -8200,6 +8200,10 @@ the home count 578 → 666, runs counted in full):**
 9. 2:124, 6:54, 6:125, 7:201, 8:63, 13:4, 20:46, 22:73 (all already pointed at)
 10. 2:37, 3:133, 6:1, 16:17, 33:43, 42:37, 48:18, 51:20 (the most pointed-at)
 11. 2:10, 2:45, 2:154, 2:157, 2:171, 3:2, 3:174, 5:28 (all already pointed at)
+12. 3:59, 3:85, 4:17, 4:19, 4:31, 4:49, 4:80, 4:136 (all already pointed at;
+    hadith quoted in «» through hexact: al-Bukhari 4380, 7280; Muslim 233,
+    and "la yafrak" from the Book of Suckling — the edition's number is
+    1468.02, so it is cited by book, not number)
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

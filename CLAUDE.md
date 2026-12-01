@@ -417,8 +417,12 @@ Prophet ﷺ and his companions. So:
 3. **Religious accuracy over volume.** Never invent a hadith number — cite the
    collection and book if unsure. Never attribute a hadith to the Quran.
    Grading must name the authenticating scholar, e.g.
-   `Sahih — Agreed upon (al-Bukhari and Muslim)`. **Do not use the term "Hasan"**
-   on its own — the owner asked for `Sahih` / `Strong`.
+   `Sahih — Agreed upon (al-Bukhari and Muslim)`. **Do not use "hasan" as a
+   grading word in English — not on its own and not inside a compound.** The
+   owner asked for `Sahih` / `Strong`: "hasan" or "hasan (good)" → `graded
+   Strong by …`; "hasan sahih" → `graded Sahih (sound) by …`; "hasan gharib" →
+   `graded Strong but singly narrated (gharib) by …`. The Arabic keeps its own
+   term (حسّنه، حسنٌ صحيح، حسنٌ غريب) — change only the English.
 
 4. **Everything needs Arabic.** Every prophet, companion, hadith, sunnah entry,
    story, angel, dhikr and ruling has an Arabic field. Keep the tashkeel.

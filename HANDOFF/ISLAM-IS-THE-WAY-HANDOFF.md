@@ -794,6 +794,12 @@ avoids repeating mistakes that have already been made once.
    - `Sahih — Agreed upon (al-Bukhari and Muslim)`
    - `Sahih — Narrated by at-Tirmidhi; authenticated by al-Albani`
    - `Strong — Narrated by …; graded Strong by …`
+   - at-Tirmidhi's compound terms, in English: "hasan sahih" → `graded Sahih
+     (sound) by at-Tirmidhi`; "hasan gharib" → `graded Strong but singly
+     narrated (gharib) by at-Tirmidhi`; "hasan (good)" → `graded Strong by …`.
+     The Arabic keeps حسّنه / حسنٌ صحيح / حسنٌ غريب. Every English "hasan"
+     grading on the site was reworded this way on 1 December 2026 (shipped in
+     commit 6a3c67a3); one that is an `AR` key in js/i18n.js changes with it.
 
    **Always name the scholar who authenticated it.** The owner asked for this
    specifically: "when it is authentic by who, mention the names". Prioritise

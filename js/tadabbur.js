@@ -2776,6 +2776,26 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:184), read with 2:183 and 2:185; the ransom: Sahih al-Bukhari 4507 (Salamah ibn al-Akwa') and 4505 (Ibn Abbas)",
         refAr: "سورة البقرة، الآية ١٨٤، مع الآيتين ١٨٣ و١٨٥؛ والفدية: صحيح البخاري ٤٥٠٧ عن سلمة بن الأكوع، و٤٥٠٥ عن ابن عبّاس رضي الله عنهم",
         strength: "ikhtilaf"
+      },
+      {
+        n: 200,
+        ar: "فَإِذَا قَضَيۡتُم مَّنَٰسِكَكُمۡ فَٱذۡكُرُواْ ٱللَّهَ كَذِكۡرِكُمۡ ءَابَآءَكُمۡ أَوۡ أَشَدَّ ذِكۡرٗاۗ فَمِنَ ٱلنَّاسِ مَن يَقُولُ رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا وَمَا لَهُۥ فِي ٱلۡأٓخِرَةِ مِنۡ خَلَٰقٖ",
+        why: "When you have completed your rites, remember Allah as you used to remember your fathers — or with even stronger remembrance. And there are people who say: our Lord, give us in this world — and they have no share in the Hereafter. Ibn Abbas said, as Ibn Kathir reports: the people of the Jahiliyyah used to stand at the season after Hajj, and each would speak of his father — that he fed people, carried others' burdens, and paid blood-money for them — and Allah told them to remember Him instead.\n\nThe boasting of ancestors is replaced not with silence but with a greater remembrance. Then the verse divides those who pray: some ask only for this world and leave with nothing of the next. The next verse gives the other prayer: our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire (2:201).\n\nNotice that the first prayer is not forbidden; it is simply too small.",
+        whyAr: "﴿فَإِذَا قَضَيۡتُم مَّنَٰسِكَكُمۡ فَٱذۡكُرُواْ ٱللَّهَ كَذِكۡرِكُمۡ ءَابَآءَكُمۡ أَوۡ أَشَدَّ ذِكۡرٗاۗ فَمِنَ ٱلنَّاسِ مَن يَقُولُ رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا وَمَا لَهُۥ فِي ٱلۡأٓخِرَةِ مِنۡ خَلَٰقٖ﴾. قال ابنُ عبّاس، كما نقل ابنُ كثير: كان أهلُ الجاهليّة يقفون في الموسم بعد الحجّ، فيذكر الرجلُ أباه: كان يُطعم الطعام، ويحمل عن الناس أثقالهم، ويدفع عنهم الديات. فأمرهم الله أن يذكروه بدلَ ذلك.\n\nفالمفاخرةُ بالآباء لا تُستبدل بالسكوت، بل بذكرٍ أكبر. ثم تقسم الآيةُ الداعين: فمنهم من لا يسأل إلا الدنيا، فيخرج من الآخرة بلا حظّ. والآيةُ التالية تذكر الدعاءَ الآخر: ﴿رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ﴾.\n\nولاحظ أنّ دعاءَ الفريق الأوّل ليس محرّمًا، بل هو أصغرُ من أن يكفي.",
+        plain: "After Hajj the Arabs used to boast of their fathers' deeds; Allah told them to remember Him instead — and more. And He divided those who pray: some ask only for this world and leave with nothing of the next; the better prayer asks for good in both (2:201).",
+        plainAr: "كان العربُ بعد الحجّ يتفاخرون بأفعال آبائهم، فأمرهم الله أن يذكروه بدلَ ذلك، وأكثر. وقسم الداعين: فمنهم من لا يسأل إلا الدنيا فلا ينال من الآخرة شيئًا، والدعاءُ الأفضل يسأل الخيرَ في الدارين.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:201)",
+            ar: "وَمِنۡهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ",
+            en: "But among them is he who says, \"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.\"",
+            how: "The next verse gives the prayer that asks for both: our Lord, give us good in this world and good in the Hereafter, and protect us from the Fire.",
+            howAr: "والآيةُ التالية تذكر الدعاءَ الذي يسأل الدارين: ﴿رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:200), read with 2:201; the boasting of fathers: Ibn Abbas, in Tafsir Ibn Kathir on 2:200",
+        refAr: "سورة البقرة، الآية ٢٠٠، مع الآية ٢٠١؛ والمفاخرةُ بالآباء: ابن عبّاس، في تفسير ابن كثير عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -3260,6 +3280,40 @@ const TADABBUR = {
         ref: "Surah Ta-Ha (20:46), read with 20:45, At-Tawbah (9:40), Al-Mujadila (58:1) and Al-'Alaq (96:14)",
         refAr: "سورة طه، الآية ٤٦، مع الآية ٤٥ وسورة التوبة ٤٠ وسورة المجادلة ١ وسورة العلق ١٤",
         strength: "quran"
+      },
+      {
+        n: 39,
+        ar: "أَنِ ٱقۡذِفِيهِ فِي ٱلتَّابُوتِ فَٱقۡذِفِيهِ فِي ٱلۡيَمِّ فَلۡيُلۡقِهِ ٱلۡيَمُّ بِٱلسَّاحِلِ يَأۡخُذۡهُ عَدُوّٞ لِّي وَعَدُوّٞ لَّهُۥۚ وَأَلۡقَيۡتُ عَلَيۡكَ مَحَبَّةٗ مِّنِّي وَلِتُصۡنَعَ عَلَىٰ عَيۡنِيٓ",
+        why: "Put him into the chest and put it into the river; the river will cast it onto the bank, and an enemy of Mine and his will take him. And I cast upon you love from Me, so that you would be brought up under My eye. The plan sends the baby straight into Pharaoh's house — the one place a mother would never choose. What protected him there was not a wall but a gift: love from Allah placed on him.\n\nThe commentators said Allah made him beloved to everyone who saw him — until Pharaoh's wife said: a comfort of the eye for me and for you; do not kill him (28:9). And wa li-tusna'a 'ala 'ayni, 'that you be brought up under My eye': raised in the enemy's palace, but under Allah's watch.\n\nMaryam's surah promises the same gift to all who believe and do good: the Most Merciful will appoint love for them (19:96). And the Prophet ﷺ described how it travels: when Allah loves a servant, He calls Jibril: Allah loves so-and-so, so love him; Jibril loves him and calls out to the people of heaven, and they love him; then acceptance is placed for him on earth (al-Bukhari 3209).",
+        whyAr: "﴿أَنِ ٱقۡذِفِيهِ فِي ٱلتَّابُوتِ فَٱقۡذِفِيهِ فِي ٱلۡيَمِّ فَلۡيُلۡقِهِ ٱلۡيَمُّ بِٱلسَّاحِلِ يَأۡخُذۡهُ عَدُوّٞ لِّي وَعَدُوّٞ لَّهُۥۚ وَأَلۡقَيۡتُ عَلَيۡكَ مَحَبَّةٗ مِّنِّي وَلِتُصۡنَعَ عَلَىٰ عَيۡنِيٓ﴾. فالخطّةُ ترسل الرضيعَ إلى بيت فرعون نفسه: المكانُ الذي لا تختاره أمٌّ أبدًا. والذي حماه هناك لم يكن جدارًا، بل عطيّة: ﴿وَأَلۡقَيۡتُ عَلَيۡكَ مَحَبَّةٗ مِّنِّي﴾.\n\nوقال المفسّرون إنّ الله حبّبه إلى كلّ من رآه، حتى قالت امرأةُ فرعون: ﴿قُرَّتُ عَيۡنٖ لِّي وَلَكَۖ لَا تَقۡتُلُوهُ﴾. و﴿وَلِتُصۡنَعَ عَلَىٰ عَيۡنِيٓ﴾: رُبّي في قصر العدوّ، لكن تحت عين الله.\n\nوسورةُ مريم تعد بالعطيّة نفسها كلَّ مؤمنٍ صالحِ العمل: ﴿سَيَجۡعَلُ لَهُمُ ٱلرَّحۡمَٰنُ وُدّٗا﴾. ووصف النبيّ ﷺ طريقها: «إِذَا أَحَبَّ اللَّهُ الْعَبْدَ نَادَى جِبْرِيلَ إِنَّ اللَّهَ يُحِبُّ فُلاَنًا فَأَحْبِبْهُ‏.‏ فَيُحِبُّهُ جِبْرِيلُ، فَيُنَادِي جِبْرِيلُ فِي أَهْلِ السَّمَاءِ إِنَّ اللَّهَ يُحِبُّ فُلاَنًا فَأَحِبُّوهُ‏.‏ فَيُحِبُّهُ أَهْلُ السَّمَاءِ، ثُمَّ يُوضَعُ لَهُ الْقَبُولُ فِي الأَرْضِ» (البخاري ٣٢٠٩).",
+        plain: "Allah's plan sent the baby into Pharaoh's own house — and what protected him there was not a wall but a gift: love from Allah placed on him, so that whoever saw him loved him. He was raised in the enemy's palace, under Allah's eye.",
+        plainAr: "أرسلت خطّةُ الله الرضيعَ إلى بيت فرعون نفسه، والذي حماه هناك لم يكن جدارًا، بل عطيّة: محبّةٌ من الله وُضعت عليه، فكلُّ من رآه أحبّه. فرُبّي في قصر العدوّ، تحت عين الله.",
+        links: [
+          {
+            ref: "Surah Maryam (19:96)",
+            ar: "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ سَيَجۡعَلُ لَهُمُ ٱلرَّحۡمَٰنُ وُدّٗا",
+            en: "Indeed, those who have believed and done righteous deeds - the Most Merciful will appoint for them affection.",
+            how: "Maryam promises the same gift to all who believe and do good: the Most Merciful will appoint love for them.",
+            howAr: "مريمُ تعد بالعطيّة نفسها كلَّ مؤمنٍ صالحِ العمل: ﴿إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ سَيَجۡعَلُ لَهُمُ ٱلرَّحۡمَٰنُ وُدّٗا﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:9)",
+            ar: "وَقَالَتِ ٱمۡرَأَتُ فِرۡعَوۡنَ قُرَّتُ عَيۡنٖ لِّي وَلَكَۖ لَا تَقۡتُلُوهُ عَسَىٰٓ أَن يَنفَعَنَآ أَوۡ نَتَّخِذَهُۥ وَلَدٗا وَهُمۡ لَا يَشۡعُرُونَ",
+            en: "And the wife of Pharaoh said, \"[He will be] a comfort of the eye for me and for you. Do not kill him; perhaps he may benefit us, or we may adopt him as a son.\" And they perceived not.",
+            how: "Al-Qasas shows the love at work in Pharaoh's house: a comfort of the eye for me and for you — do not kill him.",
+            howAr: "القصصُ تُريك المحبّةَ تعمل في بيت فرعون: ﴿قُرَّتُ عَيۡنٖ لِّي وَلَكَۖ لَا تَقۡتُلُوهُ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:7)",
+            ar: "وَأَوۡحَيۡنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنۡ أَرۡضِعِيهِۖ فَإِذَا خِفۡتِ عَلَيۡهِ فَأَلۡقِيهِ فِي ٱلۡيَمِّ وَلَا تَخَافِي وَلَا تَحۡزَنِيٓۖ إِنَّا رَآدُّوهُ إِلَيۡكِ وَجَاعِلُوهُ مِنَ ٱلۡمُرۡسَلِينَ",
+            en: "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\"",
+            how: "Al-Qasas gives the same command to his mother, with the promise: do not fear and do not grieve — We will bring him back to you.",
+            howAr: "والقصصُ تذكر الأمرَ نفسه لأمّه، مع الوعد: ﴿وَلَا تَخَافِي وَلَا تَحۡزَنِيٓۖ إِنَّا رَآدُّوهُ إِلَيۡكِ﴾."
+          }
+        ],
+        ref: "Surah Ta-Ha (20:39), read with Al-Qasas (28:7, 28:9) and Maryam (19:96); 'when Allah loves a servant': Sahih al-Bukhari 3209, from Abu Hurayrah",
+        refAr: "سورة طه، الآية ٣٩، مع سورة القصص ٧ و٩ وسورة مريم ٩٦؛ وإذا أحبّ الله العبد: صحيح البخاري ٣٢٠٩، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -3466,6 +3520,67 @@ const TADABBUR = {
         ref: "Surah Al-Anbiya' (21:69), read with Al 'Imran (3:173) and As-Saffat (37:97-98); 'and safety': Tafsir Ibn Kathir on 21:69; Ibrahim's words in the fire: Sahih al-Bukhari 4563, from Ibn Abbas",
         refAr: "سورة الأنبياء، الآية ٦٩، مع سورة آل عمران ١٧٣ وسورة الصافّات ٩٧–٩٨. وتفسيرُ «السلام» هنا: تفسير ابن كثير عند الآية. وقولُ إبراهيم في النار: صحيح البخاري ٤٥٦٣، عن ابن عبّاس رضي الله عنهما",
         strength: "hadith"
+      },
+      {
+        n: 84,
+        ar: "فَٱسۡتَجَبۡنَا لَهُۥ فَكَشَفۡنَا مَا بِهِۦ مِن ضُرّٖۖ وَءَاتَيۡنَٰهُ أَهۡلَهُۥ وَمِثۡلَهُم مَّعَهُمۡ رَحۡمَةٗ مِّنۡ عِندِنَا وَذِكۡرَىٰ لِلۡعَٰبِدِينَ",
+        why: "So We answered him, removed the harm that was on him, and gave him back his family, and as many again with them — a mercy from Us, and a reminder for those who worship. The verse before is Ayyub's prayer: harm has touched me, and You are the Most Merciful of the merciful (21:83). He did not demand or complain; he described his state and named Allah's mercy — and the answer comes in the very next verse.\n\nSad tells the rest: strike the ground with your foot — here is cool water to wash with and to drink (38:42); and Allah says of him: how excellent a servant — he was always turning back (38:44).\n\nAnd after the cure, Ayyub stayed in need of Allah. The Prophet ﷺ said: while Ayyub was bathing, a swarm of golden locusts fell on him, and he began scooping them into his garment. His Lord called him: Ayyub, did I not make you rich enough to do without what you see? He said: yes, my Lord — but I can never do without Your blessing (al-Bukhari 3391).",
+        whyAr: "﴿فَٱسۡتَجَبۡنَا لَهُۥ فَكَشَفۡنَا مَا بِهِۦ مِن ضُرّٖۖ وَءَاتَيۡنَٰهُ أَهۡلَهُۥ وَمِثۡلَهُم مَّعَهُمۡ رَحۡمَةٗ مِّنۡ عِندِنَا وَذِكۡرَىٰ لِلۡعَٰبِدِينَ﴾. والآيةُ التي قبلها دعاءُ أيّوب: ﴿أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ﴾. لم يطالب ولم يشكُ، بل وصف حاله وذكر رحمةَ الله، فجاء الجوابُ في الآية التالية مباشرة.\n\nوسورةُ ص تحكي الباقي: ﴿ٱرۡكُضۡ بِرِجۡلِكَۖ هَٰذَا مُغۡتَسَلُۢ بَارِدٞ وَشَرَابٞ﴾، ثم يقول الله عنه: ﴿نِّعۡمَ ٱلۡعَبۡدُ إِنَّهُۥٓ أَوَّابٞ﴾.\n\nوبعد الشفاء بقي أيّوبُ محتاجًا إلى ربّه: فقد قال النبيّ ﷺ: «بَيْنَمَا أَيُّوبُ يَغْتَسِلُ عُرْيَانًا خَرَّ عَلَيْهِ رِجْلُ جَرَادٍ مِنْ ذَهَبٍ، فَجَعَلَ يَحْثِي فِي ثَوْبِهِ، فَنَادَى رَبُّهُ يَا أَيُّوبُ، أَلَمْ أَكُنْ أَغْنَيْتُكَ عَمَّا تَرَى قَالَ بَلَى يَا رَبِّ، وَلَكِنْ لاَ غِنَى لِي عَنْ بَرَكَتِكَ» (البخاري ٣٣٩١).",
+        plain: "Ayyub only described his state and named Allah's mercy — and the answer came at once: the harm removed, his family returned and doubled. And cured and rich, he still said: I can never do without Your blessing (al-Bukhari 3391).",
+        plainAr: "لم يزد أيّوبُ على أن وصف حاله وذكر رحمةَ الله، فجاء الجوابُ في الحال: رُفع الضرّ، وعاد إليه أهلُه وضعفُهم. وبعد الشفاء والغنى قال: «لاَ غِنَى لِي عَنْ بَرَكَتِكَ» (البخاري ٣٣٩١).",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:83)",
+            ar: "۞ وَأَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ",
+            en: "And [mention] Job, when he called to his Lord, \"Indeed, adversity has touched me, and you are the Most Merciful of the merciful.\"",
+            how: "The verse before is the prayer this answers: harm has touched me, and You are the Most Merciful of the merciful.",
+            howAr: "والآيةُ التي قبلها هي الدعاءُ الذي تجيبه: ﴿أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ﴾."
+          },
+          {
+            ref: "Surah Sad (38:41-44)",
+            ar: "وَٱذۡكُرۡ عَبۡدَنَآ أَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلشَّيۡطَٰنُ بِنُصۡبٖ وَعَذَابٍ ۝ ٱرۡكُضۡ بِرِجۡلِكَۖ هَٰذَا مُغۡتَسَلُۢ بَارِدٞ وَشَرَابٞ ۝ وَوَهَبۡنَا لَهُۥٓ أَهۡلَهُۥ وَمِثۡلَهُم مَّعَهُمۡ رَحۡمَةٗ مِّنَّا وَذِكۡرَىٰ لِأُوْلِي ٱلۡأَلۡبَٰبِ ۝ وَخُذۡ بِيَدِكَ ضِغۡثٗا فَٱضۡرِب بِّهِۦ وَلَا تَحۡنَثۡۗ إِنَّا وَجَدۡنَٰهُ صَابِرٗاۚ نِّعۡمَ ٱلۡعَبۡدُ إِنَّهُۥٓ أَوَّابٞ",
+            en: "And remember Our servant Job, when he called to his Lord, \"Indeed, Satan has touched me with hardship and torment.\" [So he was told], \"Strike [the ground] with your foot; this is a [spring for] a cool bath and drink.\" And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. [We said], \"And take in your hand a bunch [of grass] and strike with it and do not break your oath.\" Indeed, We found him patient, an excellent servant. Indeed, he was one repeatedly turning back [to Allah].",
+            how: "Sad tells the cure in detail — strike the ground with your foot: here is cool water to wash with and to drink — and ends: how excellent a servant.",
+            howAr: "وسورةُ ص تحكي الشفاءَ بتفصيله: ﴿ٱرۡكُضۡ بِرِجۡلِكَۖ هَٰذَا مُغۡتَسَلُۢ بَارِدٞ وَشَرَابٞ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya' (21:84), read with 21:83 and Sad (38:41-44); the golden locusts: Sahih al-Bukhari 3391, from Abu Hurayrah",
+        refAr: "سورة الأنبياء، الآية ٨٤، مع الآية ٨٣ وسورة ص ٤١–٤٤؛ وجرادُ الذهب: صحيح البخاري ٣٣٩١، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 90,
+        ar: "فَٱسۡتَجَبۡنَا لَهُۥ وَوَهَبۡنَا لَهُۥ يَحۡيَىٰ وَأَصۡلَحۡنَا لَهُۥ زَوۡجَهُۥٓۚ إِنَّهُمۡ كَانُواْ يُسَٰرِعُونَ فِي ٱلۡخَيۡرَٰتِ وَيَدۡعُونَنَا رَغَبٗا وَرَهَبٗاۖ وَكَانُواْ لَنَا خَٰشِعِينَ",
+        why: "So We answered him, gave him Yahya, and set his wife right for him. They used to hasten to good deeds, and to call on Us in longing and in fear, and they were humble before Us. 'We set his wife right for him': the commentators said she had been barren and was made able to bear a child, and some added that her character was made gentle too.\n\nThen the verse gives the reason — not for Zakariyya alone but for the whole household: they used to hasten to good deeds. The answer to his prayer (3:38) came to a family already running towards good.\n\nAnd longing and fear stand side by side in their prayer, as Al-A'raf commands: call on Him in fear and in hope (7:56).",
+        whyAr: "﴿فَٱسۡتَجَبۡنَا لَهُۥ وَوَهَبۡنَا لَهُۥ يَحۡيَىٰ وَأَصۡلَحۡنَا لَهُۥ زَوۡجَهُۥٓۚ إِنَّهُمۡ كَانُواْ يُسَٰرِعُونَ فِي ٱلۡخَيۡرَٰتِ وَيَدۡعُونَنَا رَغَبٗا وَرَهَبٗاۖ وَكَانُواْ لَنَا خَٰشِعِينَ﴾. و﴿وَأَصۡلَحۡنَا لَهُۥ زَوۡجَهُۥٓۚ﴾: قال المفسّرون إنّها كانت عاقرًا فصارت تلد، وزاد بعضُهم أنّ خُلُقها أُصلح أيضًا.\n\nثم تذكر الآيةُ السبب، لا لزكريّا وحده، بل للبيت كلّه: ﴿إِنَّهُمۡ كَانُواْ يُسَٰرِعُونَ فِي ٱلۡخَيۡرَٰتِ﴾. فجاء جوابُ دعائه إلى أسرةٍ كانت تسابق إلى الخير من قبل.\n\nو﴿رَغَبٗا وَرَهَبٗاۖ﴾ جنبًا إلى جنب في دعائهم، كما تأمر الأعراف: ﴿وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ﴾.",
+        plain: "Zakariyya's prayer was answered — Yahya given, his barren wife made able to bear — and the verse gives the reason for the whole household: they used to hasten to good deeds, calling on Allah in longing and in fear, humble before Him.",
+        plainAr: "استُجيب دعاءُ زكريّا: وُهب يحيى، وصارت امرأتُه العاقر تلد. والآيةُ تذكر السببَ للبيت كلّه: كانوا يسابقون إلى الخير، ويدعون الله رغبةً ورهبة، خاشعين له.",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:89)",
+            ar: "وَزَكَرِيَّآ إِذۡ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ",
+            en: "And [mention] Zechariah, when he called to his Lord, \"My Lord, do not leave me alone [with no heir], while you are the best of inheritors.\"",
+            how: "The verse before is his prayer: my Lord, do not leave me alone — and You are the best of inheritors.",
+            howAr: "والآيةُ التي قبلها دعاؤه: ﴿رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:38)",
+            ar: "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+            en: "At that, Zechariah called upon his Lord, saying, \"My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.\"",
+            how: "Al 'Imran gives the moment he first asked: my Lord, grant me from Yourself good offspring — You hear every prayer.",
+            howAr: "آلُ عمران تذكر لحظةَ سؤاله الأوّل: ﴿رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ﴾."
+          },
+          {
+            ref: "Surah Al-A'raf (7:56)",
+            ar: "وَلَا تُفۡسِدُواْ فِي ٱلۡأَرۡضِ بَعۡدَ إِصۡلَٰحِهَا وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ إِنَّ رَحۡمَتَ ٱللَّهِ قَرِيبٞ مِّنَ ٱلۡمُحۡسِنِينَ",
+            en: "And cause not corruption upon the earth after its reformation. And invoke Him in fear and aspiration. Indeed, the mercy of Allah is near to the doers of good.",
+            how: "Al-A'raf commands the same pair in prayer: call on Him in fear and in hope.",
+            howAr: "الأعرافُ تأمر بالاثنين معًا في الدعاء: ﴿وَٱدۡعُوهُ خَوۡفٗا وَطَمَعًاۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya' (21:90), read with 21:89, Al 'Imran (3:38) and Al-A'raf (7:56); 'set his wife right': Tafsir Ibn Kathir on 21:90",
+        refAr: "سورة الأنبياء، الآية ٩٠، مع الآية ٨٩ وسورة آل عمران ٣٨ وسورة الأعراف ٥٦؛ وإصلاحُ الزوجة: تفسير ابن كثير عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -5458,6 +5573,13 @@ const TADABBUR = {
             en: "So her Lord accepted her with good acceptance and caused her to grow in a good manner and put her in the care of Zechariah. Every time Zechariah entered upon her in the prayer chamber, he found with her provision. He said, \"O Mary, from where is this [coming] to you?\" She said, \"It is from Allah. Indeed, Allah provides for whom He wills without account.\"",
             how: "The verse before shows what moved him to pray: Maryam's provision — it is from Allah; Allah provides for whom He wills without measure.",
             howAr: "والآيةُ التي قبلها تُريك ما حرّكه إلى الدعاء: ﴿هُوَ مِنۡ عِندِ ٱللَّهِۖ إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:90)",
+            ar: "فَٱسۡتَجَبۡنَا لَهُۥ وَوَهَبۡنَا لَهُۥ يَحۡيَىٰ وَأَصۡلَحۡنَا لَهُۥ زَوۡجَهُۥٓۚ إِنَّهُمۡ كَانُواْ يُسَٰرِعُونَ فِي ٱلۡخَيۡرَٰتِ وَيَدۡعُونَنَا رَغَبٗا وَرَهَبٗاۖ وَكَانُواْ لَنَا خَٰشِعِينَ",
+            en: "So We responded to him, and We gave to him John, and amended for him his wife. Indeed, they used to hasten to good deeds and supplicate Us in hope and fear, and they were to Us humbly submissive.",
+            how: "Al-Anbiya' gives the answer and its reason: We gave him Yahya and set his wife right — they used to hasten to good deeds.",
+            howAr: "والأنبياءُ تذكر الجوابَ وسببه: ﴿فَٱسۡتَجَبۡنَا لَهُۥ وَوَهَبۡنَا لَهُۥ يَحۡيَىٰ وَأَصۡلَحۡنَا لَهُۥ زَوۡجَهُۥٓۚ﴾."
           }
         ],
         ref: "Surah Al 'Imran (3:38), read with 3:37, Maryam (19:4) and Al-Anbiya' (21:89); fruit out of season: Tafsir Ibn Kathir on 3:37",
@@ -5490,6 +5612,33 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:170), read with 3:169, 3:171 and Al-Baqarah (2:154); the martyr's wish: Sahih al-Bukhari 2817, from Anas ibn Malik",
         refAr: "سورة آل عمران، الآية ١٧٠، مع الآيتين ١٦٩ و١٧١ وسورة البقرة ١٥٤؛ وأمنيةُ الشهيد: صحيح البخاري ٢٨١٧، عن أنس بن مالك رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 27,
+        ar: "تُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۖ وَتُخۡرِجُ ٱلۡحَيَّ مِنَ ٱلۡمَيِّتِ وَتُخۡرِجُ ٱلۡمَيِّتَ مِنَ ٱلۡحَيِّۖ وَتَرۡزُقُ مَن تَشَآءُ بِغَيۡرِ حِسَابٖ",
+        why: "You make the night pass into the day and the day pass into the night; You bring the living out of the dead and the dead out of the living; and You provide for whom You will without measure. The verse before says: You give the kingdom to whom You will and take it away from whom You will (3:26). This verse shows the same hand in nature: the night does not end all at once — it is threaded into the day, minute by minute, through the year.\n\nThe living from the dead: the plant from the seed, the chick from the egg; and the commentators added: the believer from a disbelieving father, and the disbeliever from a believing one.\n\nKingdoms change as the seasons change, and neither is beyond Him. And the verse ends with provision without measure — the words Maryam would say of her own provision a few verses later (3:37).",
+        whyAr: "﴿تُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۖ وَتُخۡرِجُ ٱلۡحَيَّ مِنَ ٱلۡمَيِّتِ وَتُخۡرِجُ ٱلۡمَيِّتَ مِنَ ٱلۡحَيِّۖ وَتَرۡزُقُ مَن تَشَآءُ بِغَيۡرِ حِسَابٖ﴾. والآيةُ التي قبلها تقول إنّ الله يعطي السلطانَ من يريد، وينزعه ممّن يريد. ثم تُريك هذه الآيةُ اليدَ نفسها في الطبيعة: فالليلُ لا ينتهي دفعةً واحدة، بل يدخل في النهار دقيقةً بعد دقيقة على مدار السنة.\n\nو﴿وَتُخۡرِجُ ٱلۡحَيَّ مِنَ ٱلۡمَيِّتِ﴾: النبتةُ من البذرة، والفرخُ من البيضة، وزاد المفسّرون: المؤمنُ من أبٍ كافر، والكافرُ من أبٍ مؤمن.\n\nفالممالكُ تتبدّل كما تتبدّل الفصول، وليس شيءٌ منهما خارجًا عن قدرته. وتُختم الآيةُ بالرزق بغير حساب، وهي الكلماتُ التي قالتها مريمُ بعد آياتٍ عن رزقها: ﴿إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ﴾.",
+        plain: "The hand that gives and takes kingdoms (3:26) threads night into day minute by minute, and brings life out of what has none — the plant from the seed, the believer from a disbelieving father. Kingdoms change as the seasons change; neither is beyond Him.",
+        plainAr: "اليدُ التي تعطي الملكَ وتنزعه هي التي تُدخل الليلَ في النهار دقيقةً بعد دقيقة، وتُنشئ الحياةَ ممّا لا حياة فيه: النبتةَ من البذرة، والمؤمنَ من أبٍ كافر. فالممالكُ تتبدّل كما تتبدّل الفصول، وليس شيءٌ منهما خارجًا عن قدرته.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:26)",
+            ar: "قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلۡمُلۡكِ تُؤۡتِي ٱلۡمُلۡكَ مَن تَشَآءُ وَتَنزِعُ ٱلۡمُلۡكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُۖ بِيَدِكَ ٱلۡخَيۡرُۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ",
+            en: "Say, \"O Allah, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will. You honor whom You will and You humble whom You will. In Your hand is [all] good. Indeed, You are over all things competent.",
+            how: "The verse before shows the same hand in history: You give the kingdom to whom You will and take it away from whom You will.",
+            howAr: "والآيةُ التي قبلها تُريك اليدَ نفسها في التاريخ: ﴿تُؤۡتِي ٱلۡمُلۡكَ مَن تَشَآءُ وَتَنزِعُ ٱلۡمُلۡكَ مِمَّن تَشَآءُ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:37)",
+            ar: "فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَنٖ وَأَنۢبَتَهَا نَبَاتًا حَسَنٗا وَكَفَّلَهَا زَكَرِيَّاۖ كُلَّمَا دَخَلَ عَلَيۡهَا زَكَرِيَّا ٱلۡمِحۡرَابَ وَجَدَ عِندَهَا رِزۡقٗاۖ قَالَ يَٰمَرۡيَمُ أَنَّىٰ لَكِ هَٰذَاۖ قَالَتۡ هُوَ مِنۡ عِندِ ٱللَّهِۖ إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ",
+            en: "So her Lord accepted her with good acceptance and caused her to grow in a good manner and put her in the care of Zechariah. Every time Zechariah entered upon her in the prayer chamber, he found with her provision. He said, \"O Mary, from where is this [coming] to you?\" She said, \"It is from Allah. Indeed, Allah provides for whom He wills without account.\"",
+            how: "A few verses later Maryam says the same of her provision: Allah provides for whom He wills without measure.",
+            howAr: "وبعد آياتٍ تقول مريمُ الشيءَ نفسه عن رزقها: ﴿إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:27), read with 3:26 and 3:37; life out of death: Tafsir Ibn Kathir on 3:27",
+        refAr: "سورة آل عمران، الآية ٢٧، مع الآيتين ٢٦ و٣٧؛ ومعنى إخراج الحياة من الموت: تفسير ابن كثير عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -7712,6 +7861,13 @@ const TADABBUR = {
             en: "Call upon your Lord in humility and privately; indeed, He does not like transgressors.",
             how: "The verse before gives the other half of how to call Him: humbly and privately — He does not love those who transgress.",
             howAr: "والآيةُ التي قبلها تذكر النصفَ الآخر من الدعاء: ﴿ٱدۡعُواْ رَبَّكُمۡ تَضَرُّعٗا وَخُفۡيَةًۚ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:90)",
+            ar: "فَٱسۡتَجَبۡنَا لَهُۥ وَوَهَبۡنَا لَهُۥ يَحۡيَىٰ وَأَصۡلَحۡنَا لَهُۥ زَوۡجَهُۥٓۚ إِنَّهُمۡ كَانُواْ يُسَٰرِعُونَ فِي ٱلۡخَيۡرَٰتِ وَيَدۡعُونَنَا رَغَبٗا وَرَهَبٗاۖ وَكَانُواْ لَنَا خَٰشِعِينَ",
+            en: "So We responded to him, and We gave to him John, and amended for him his wife. Indeed, they used to hasten to good deeds and supplicate Us in hope and fear, and they were to Us humbly submissive.",
+            how: "Al-Anbiya' describes a household that prayed this way: they called on Us in longing and in fear, and were humble before Us.",
+            howAr: "والأنبياءُ تصف بيتًا دعا بهذه الطريقة: ﴿وَيَدۡعُونَنَا رَغَبٗا وَرَهَبٗاۖ وَكَانُواْ لَنَا خَٰشِعِينَ﴾."
           }
         ],
         ref: "Surah Al-A'raf (7:56), read with 7:55, Ar-Rum (30:41) and As-Sajdah (32:16); 'near' in the masculine: Tafsir al-Qurtubi on 7:56",
@@ -9574,6 +9730,33 @@ const TADABBUR = {
           }
         ],
         ref: "Surah As-Saff (61:8)",
+        strength: "quran"
+      },
+      {
+        n: 10,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ هَلۡ أَدُلُّكُمۡ عَلَىٰ تِجَٰرَةٖ تُنجِيكُم مِّنۡ عَذَابٍ أَلِيمٖ",
+        why: "O you who believe, shall I guide you to a trade that will save you from a painful punishment? The question comes before the answer, to make the listener lean in. And the answer, in the next verse: believe in Allah and His Messenger, and strive in Allah's way with your wealth and your lives — that is better for you, if you only knew (61:11).\n\nThe Quran speaks to traders in their own language. At-Tawbah gives the same deal from the other side: Allah has bought from the believers their lives and their wealth, in exchange for Paradise (9:111). And the price is generous: the verses after add forgiveness and gardens, and then 'another thing you love: help from Allah and a victory near at hand' (61:13).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ هَلۡ أَدُلُّكُمۡ عَلَىٰ تِجَٰرَةٖ تُنجِيكُم مِّنۡ عَذَابٍ أَلِيمٖ﴾. فالسؤالُ يأتي قبل الجواب ليُقبل السامعُ بكلّه. والجوابُ في الآية التالية: ﴿تُؤۡمِنُونَ بِٱللَّهِ وَرَسُولِهِۦ وَتُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ بِأَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ﴾.\n\nفالقرآنُ يخاطب التجّار بلغتهم. والتوبةُ تذكر الصفقةَ نفسها من الجهة الأخرى: ﴿إِنَّ ٱللَّهَ ٱشۡتَرَىٰ مِنَ ٱلۡمُؤۡمِنِينَ أَنفُسَهُمۡ وَأَمۡوَٰلَهُم بِأَنَّ لَهُمُ ٱلۡجَنَّةَۚ﴾. والثمنُ كريم: فالآياتُ بعدها تزيد المغفرةَ والجنّات، ثم: ﴿وَأُخۡرَىٰ تُحِبُّونَهَاۖ نَصۡرٞ مِّنَ ٱللَّهِ وَفَتۡحٞ قَرِيبٞۗ﴾.",
+        plain: "The Quran asks traders in their own language: do you want a trade that saves you? Faith in Allah and His Messenger, and striving with your wealth and your lives. At-Tawbah gives the same deal from the other side: Allah has bought them, in exchange for Paradise (9:111).",
+        plainAr: "يسأل القرآنُ التجّارَ بلغتهم: أتريدون تجارةً تنقذكم؟ الإيمانُ بالله ورسوله، والجهادُ بالمال والنفس. والتوبةُ تذكر الصفقةَ نفسها من الجهة الأخرى: اشترى الله منهم أنفسهم بالجنّة.",
+        links: [
+          {
+            ref: "Surah At-Tawbah (9:111)",
+            ar: "۞ إِنَّ ٱللَّهَ ٱشۡتَرَىٰ مِنَ ٱلۡمُؤۡمِنِينَ أَنفُسَهُمۡ وَأَمۡوَٰلَهُم بِأَنَّ لَهُمُ ٱلۡجَنَّةَۚ يُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِ فَيَقۡتُلُونَ وَيُقۡتَلُونَۖ وَعۡدًا عَلَيۡهِ حَقّٗا فِي ٱلتَّوۡرَىٰةِ وَٱلۡإِنجِيلِ وَٱلۡقُرۡءَانِۚ وَمَنۡ أَوۡفَىٰ بِعَهۡدِهِۦ مِنَ ٱللَّهِۚ فَٱسۡتَبۡشِرُواْ بِبَيۡعِكُمُ ٱلَّذِي بَايَعۡتُم بِهِۦۚ وَذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+            en: "Indeed, Allah has purchased from the believers their lives and their properties [in exchange] for that they will have Paradise. They fight in the cause of Allah, so they kill and are killed. [It is] a true promise [binding] upon Him in the Torah and the Gospel and the Qur'an. And who is truer to his covenant than Allah? So rejoice in your transaction which you have contracted. And it is that which is the great attainment.",
+            how: "At-Tawbah gives the same deal from the other side: Allah has bought from the believers their lives and their wealth, in exchange for Paradise.",
+            howAr: "التوبةُ تذكر الصفقةَ نفسها من الجهة الأخرى: ﴿إِنَّ ٱللَّهَ ٱشۡتَرَىٰ مِنَ ٱلۡمُؤۡمِنِينَ أَنفُسَهُمۡ وَأَمۡوَٰلَهُم بِأَنَّ لَهُمُ ٱلۡجَنَّةَۚ﴾."
+          },
+          {
+            ref: "Surah As-Saff (61:11)",
+            ar: "تُؤۡمِنُونَ بِٱللَّهِ وَرَسُولِهِۦ وَتُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ بِأَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+            en: "[It is that] you believe in Allah and His Messenger and strive in the cause of Allah with your wealth and your lives. That is best for you, if you should know.",
+            how: "The next verse names the trade: believe in Allah and His Messenger, and strive in His way with your wealth and your lives.",
+            howAr: "والآيةُ التالية تسمّي التجارة: ﴿تُؤۡمِنُونَ بِٱللَّهِ وَرَسُولِهِۦ وَتُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ بِأَمۡوَٰلِكُمۡ وَأَنفُسِكُمۡۚ ذَٰلِكُمۡ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ﴾."
+          }
+        ],
+        ref: "Surah As-Saff (61:10), read with 61:11-13 and At-Tawbah (9:111)",
+        refAr: "سورة الصفّ، الآية ١٠، مع الآيات ١١–١٣ وسورة التوبة ١١١",
         strength: "quran"
       }
     ]
@@ -11793,6 +11976,26 @@ const TADABBUR = {
         ref: "Surah Al-Ahzab (33:41), read with 33:42-43, Al-Baqarah (2:152) and Ar-Ra'd (13:28); 'no limit to remembrance': Ibn Abbas, in Tafsir Ibn Kathir on 33:41; the mufarridun: Sahih Muslim 2676, from Abu Hurayrah",
         refAr: "سورة الأحزاب، الآية ٤١، مع الآيتين ٤٢–٤٣ وسورة البقرة ١٥٢ وسورة الرعد ٢٨. ولا حدَّ للذكر: ابن عبّاس، في تفسير ابن كثير عند الآية. والمفرّدون: صحيح مسلم ٢٦٧٦، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 71,
+        ar: "يُصۡلِحۡ لَكُمۡ أَعۡمَٰلَكُمۡ وَيَغۡفِرۡ لَكُمۡ ذُنُوبَكُمۡۗ وَمَن يُطِعِ ٱللَّهَ وَرَسُولَهُۥ فَقَدۡ فَازَ فَوۡزًا عَظِيمًا",
+        why: "He will set your deeds right for you and forgive you your sins; and whoever obeys Allah and His Messenger has won a great victory. This is the answer to the verse before: O you who believe, fear Allah and speak a word that is straight (33:70). The promise for straight speech is not only about speech: your deeds will be set right.\n\nThe tongue steers the rest. The Prophet ﷺ said: a servant may speak a word that pleases Allah without giving it a thought, and Allah raises him by it many degrees; and a servant may speak a word that angers Allah without giving it a thought, and he falls by it into Hell (al-Bukhari 6478).\n\nSo the passage ends with the great victory — and its key, in these two verses, is a word.",
+        whyAr: "﴿يُصۡلِحۡ لَكُمۡ أَعۡمَٰلَكُمۡ وَيَغۡفِرۡ لَكُمۡ ذُنُوبَكُمۡۗ وَمَن يُطِعِ ٱللَّهَ وَرَسُولَهُۥ فَقَدۡ فَازَ فَوۡزًا عَظِيمًا﴾. وهي جوابُ الآية التي قبلها: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَقُولُواْ قَوۡلٗا سَدِيدٗا﴾. فالوعدُ على القول السديد ليس عن الكلام وحده: ﴿يُصۡلِحۡ لَكُمۡ أَعۡمَٰلَكُمۡ﴾.\n\nفاللسانُ يقود الباقي. وقال النبيّ ﷺ: «إِنَّ الْعَبْدَ لَيَتَكَلَّمُ بِالْكَلِمَةِ مِنْ رِضْوَانِ اللَّهِ لاَ يُلْقِي لَهَا بَالاً، يَرْفَعُ اللَّهُ بِهَا دَرَجَاتٍ، وَإِنَّ الْعَبْدَ لَيَتَكَلَّمُ بِالْكَلِمَةِ مِنْ سَخَطِ اللَّهِ لاَ يُلْقِي لَهَا بَالاً يَهْوِي بِهَا فِي جَهَنَّمَ» (البخاري ٦٤٧٨).\n\nفيُختم المقطعُ بالفوز العظيم، ومفتاحُه في هاتين الآيتين كلمة.",
+        plain: "Speak a straight word, and Allah sets right your deeds — not only your speech. The Prophet ﷺ said one careless word can raise a servant many degrees, or drop him into Hell (al-Bukhari 6478).",
+        plainAr: "قل الكلمةَ السديدة، يُصلح الله أعمالك، لا كلامك وحده. وقال النبيّ ﷺ إنّ كلمةً واحدة لا يلقي لها العبدُ بالًا قد ترفعه درجات، أو تُسقطه في جهنّم (البخاري ٦٤٧٨).",
+        links: [
+          {
+            ref: "Surah Al-Ahzab (33:70)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَقُولُواْ قَوۡلٗا سَدِيدٗا",
+            en: "O you who have believed, fear Allah and speak words of appropriate justice.",
+            how: "The verse before is the condition: fear Allah, and speak a word that is straight.",
+            howAr: "والآيةُ التي قبلها هي الشرط: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَقُولُواْ قَوۡلٗا سَدِيدٗا﴾."
+          }
+        ],
+        ref: "Surah Al-Ahzab (33:71), read with 33:70; the careless word: Sahih al-Bukhari 6478, from Abu Hurayrah",
+        refAr: "سورة الأحزاب، الآية ٧١، مع الآية ٧٠؛ والكلمةُ التي لا يُلقى لها بال: صحيح البخاري ٦٤٧٨، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -12314,6 +12517,13 @@ const TADABBUR = {
             en: "And we do not know [therefore] whether evil is intended for those on earth or whether their Lord intends for them a right course.",
             how: "The jinn speak the same way: harm 'is intended' — no doer named — while good is something their Lord intends for them.",
             howAr: "والجنُّ تتكلّم بالطريقة نفسها: ﴿وَأَنَّا لَا نَدۡرِيٓ أَشَرٌّ أُرِيدَ بِمَن فِي ٱلۡأَرۡضِ أَمۡ أَرَادَ بِهِمۡ رَبُّهُمۡ رَشَدٗا﴾ — الشرُّ بلا فاعلٍ مذكور، والرشدُ منسوبٌ إلى الربّ."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:84)",
+            ar: "فَٱسۡتَجَبۡنَا لَهُۥ فَكَشَفۡنَا مَا بِهِۦ مِن ضُرّٖۖ وَءَاتَيۡنَٰهُ أَهۡلَهُۥ وَمِثۡلَهُم مَّعَهُمۡ رَحۡمَةٗ مِّنۡ عِندِنَا وَذِكۡرَىٰ لِلۡعَٰبِدِينَ",
+            en: "So We responded to him and removed what afflicted him of adversity. And We gave him [back] his family and the like thereof with them as mercy from Us and a reminder for the worshippers [of Allah].",
+            how: "Al-Anbiya' gives the answer to Ayyub's prayer in one verse: the harm removed, and his family given back with as many again.",
+            howAr: "والأنبياءُ تذكر جوابَ دعاء أيّوب في آيةٍ واحدة: ﴿فَٱسۡتَجَبۡنَا لَهُۥ فَكَشَفۡنَا مَا بِهِۦ مِن ضُرّٖۖ وَءَاتَيۡنَٰهُ أَهۡلَهُۥ وَمِثۡلَهُم مَّعَهُمۡ﴾."
           }
         ],
         ref: "Surah Sad (38:41-44)",
@@ -15100,6 +15310,33 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Qiyamah (75:36)",
         strength: "quran"
+      },
+      {
+        n: 16,
+        ar: "لَا تُحَرِّكۡ بِهِۦ لِسَانَكَ لِتَعۡجَلَ بِهِۦٓ",
+        why: "Do not move your tongue with it to hurry it. The verses after give the reason: it is on Us to gather it and to recite it; so when We recite it, follow its recitation; then it is on Us to make it clear (75:17-19).\n\nIbn Abbas said the Prophet ﷺ found the revelation heavy, and used to move his lips with it as it came — and Ibn Abbas moved his own lips to show how; and Sa'id ibn Jubayr, who heard it from him, moved his lips the same way. After these verses, when Jibril came, the Prophet ﷺ listened; and when Jibril left, he recited it as Jibril had recited it (al-Bukhari 5).\n\nThe lesson for every learner: listen first. Nothing of the Quran is lost by waiting; it is guarded by the One who sent it. Ta-Ha says the same: do not hasten with the Quran before its revelation to you is complete, and say: my Lord, increase me in knowledge (20:114).",
+        whyAr: "﴿لَا تُحَرِّكۡ بِهِۦ لِسَانَكَ لِتَعۡجَلَ بِهِۦٓ﴾. والآياتُ بعدها تذكر السبب: ﴿إِنَّ عَلَيۡنَا جَمۡعَهُۥ وَقُرۡءَانَهُۥ﴾ ﴿فَإِذَا قَرَأۡنَٰهُ فَٱتَّبِعۡ قُرۡءَانَهُۥ﴾ ﴿ثُمَّ إِنَّ عَلَيۡنَا بَيَانَهُۥ﴾.\n\nوقال ابنُ عبّاس إنّ النبيّ ﷺ كان يجد من الوحي شدّة، فكان يحرّك شفتيه به، وحرّك ابنُ عبّاس شفتيه ليُريهم كيف، وحرّك سعيدُ بن جبير، الذي سمعه منه، شفتيه كذلك. ثم صار النبيّ ﷺ بعد هذه الآيات «إِذَا أَتَاهُ جِبْرِيلُ اسْتَمَعَ، فَإِذَا انْطَلَقَ جِبْرِيلُ قَرَأَهُ النَّبِيُّ صلى الله عليه وسلم كَمَا قَرَأَهُ» (البخاري ٥).\n\nوالدرسُ لكلّ متعلّم: استمع أوّلًا. فلا يضيع شيءٌ من القرآن بالانتظار، فقد حفظه الذي أنزله. وسورةُ طه تقول الشيءَ نفسه: ﴿وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا﴾.",
+        plain: "The Prophet ﷺ used to move his lips with the revelation as it came, afraid to lose it; after these verses he listened while Jibril recited, then recited it exactly (al-Bukhari 5). Listen first: the Quran is guarded by the One who sent it.",
+        plainAr: "كان النبيّ ﷺ يحرّك شفتيه بالوحي وهو ينزل، خوفًا أن يفوته، وبعد هذه الآيات صار يستمع وجبريلُ يقرأ، ثم يقرؤه كما قرأه (البخاري ٥). فاستمع أوّلًا: فالقرآنُ محفوظٌ بحفظ الذي أنزله.",
+        links: [
+          {
+            ref: "Surah Ta-Ha (20:114)",
+            ar: "فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا",
+            en: "So high [above all] is Allah, the Sovereign, the Truth. And, [O Muhammad], do not hasten with [recitation of] the Qur'an before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\"",
+            how: "Ta-Ha gives the same instruction with a prayer: do not hasten with the Quran before its revelation is complete, and say: my Lord, increase me in knowledge.",
+            howAr: "طه تذكر التوجيهَ نفسه مع دعاء: ﴿وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا﴾."
+          },
+          {
+            ref: "Surah Al-Qiyamah (75:17)",
+            ar: "إِنَّ عَلَيۡنَا جَمۡعَهُۥ وَقُرۡءَانَهُۥ",
+            en: "Indeed, upon Us is its collection [in your heart] and [to make possible] its recitation.",
+            how: "The next verse gives the reason he can stop hurrying: it is on Us to gather it and to recite it.",
+            howAr: "والآيةُ التالية تذكر لماذا يستطيع أن يكفّ عن العجلة: ﴿إِنَّ عَلَيۡنَا جَمۡعَهُۥ وَقُرۡءَانَهُۥ﴾."
+          }
+        ],
+        ref: "Surah Al-Qiyamah (75:16), read with 75:17-19 and Ta-Ha (20:114); listening first: Sahih al-Bukhari 5, from Ibn Abbas",
+        refAr: "سورة القيامة، الآية ١٦، مع الآيات ١٧–١٩ وسورة طه ١١٤؛ والاستماعُ أوّلًا: صحيح البخاري ٥، عن ابن عبّاس رضي الله عنهما",
+        strength: "hadith"
       }
     ]
   },

@@ -8223,6 +8223,10 @@ the home count 578 → 666, runs counted in full):**
 15. 2:184, 3:170, 14:35, 24:36, 28:16, 35:10, 51:17, 57:23 (all already
     pointed at; al-Bukhari 4505/4507 — Ibn Abbas and Salamah differ on the
     ransom, so 2:184 is ikhtilaf — 2817, 834, 1145; Muslim 671, 2664)
+16. 20:39, 21:84, 21:90, 33:71, 61:10, 75:16, 2:200, 3:27 (all already
+    pointed at; al-Bukhari 3209, 3391, 6478, 5). Hurt section in Life
+    went 14→19 (45:14, 42:41-42, 33:69 with al-Bukhari 3405, 13:22,
+    23:96-98) — home 706 explained / 947 Life verses.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

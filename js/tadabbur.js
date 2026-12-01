@@ -1471,6 +1471,13 @@ const TADABBUR = {
             en: "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous -",
             how: "This verse names the month; two verses earlier the surah had given the purpose of the fast before any rule: so that you may attain taqwa.",
             howAr: "هذه الآيةُ تسمّي الشهر، وقبلها بآيتين ذكرت السورةُ غايةَ الصيام قبل أيّ حكم: ﴿كُتِبَ عَلَيۡكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:184)",
+            ar: "أَيَّامٗا مَّعۡدُودَٰتٖۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوۡ عَلَىٰ سَفَرٖ فَعِدَّةٞ مِّنۡ أَيَّامٍ أُخَرَۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدۡيَةٞ طَعَامُ مِسۡكِينٖۖ فَمَن تَطَوَّعَ خَيۡرٗا فَهُوَ خَيۡرٞ لَّهُۥۚ وَأَن تَصُومُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+            en: "[Fasting for] a limited number of days. So whoever among you is ill or on a journey [during them] - then an equal number of days [are to be made up]. And upon those who are able [to fast, but with hardship] - a ransom [as substitute] of feeding a poor person [each day]. And whoever volunteers excess - it is better for him. But to fast is best for you, if you only knew.",
+            how: "The verse before gives the counted days, the make-up for the ill and the traveller, and the ransom the Companions differed over.",
+            howAr: "والآيةُ التي قبلها تذكر الأيّامَ المعدودة، والقضاءَ للمريض والمسافر، والفديةَ التي اختلف فيها الصحابة: ﴿وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدۡيَةٞ طَعَامُ مِسۡكِينٖۖ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:185)",
@@ -2635,6 +2642,13 @@ const TADABBUR = {
             en: "And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient,",
             how: "The next verse opens the passage on loss: We will test you with something of fear and hunger, and loss of wealth, lives and crops.",
             howAr: "والآيةُ التي تليها تفتح مقطعَ الفقد: ﴿وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:170)",
+            ar: "فَرِحِينَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضۡلِهِۦ وَيَسۡتَبۡشِرُونَ بِٱلَّذِينَ لَمۡ يَلۡحَقُواْ بِهِم مِّنۡ خَلۡفِهِمۡ أَلَّا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+            en: "Rejoicing in what Allah has bestowed upon them of His bounty, and they receive good tidings about those [to be martyred] after them who have not yet joined them - that there will be no fear concerning them, nor will they grieve.",
+            how: "Al 'Imran shows the life Al-Baqarah speaks of: rejoicing in what Allah gave them, and glad for those still to come.",
+            howAr: "وآلُ عمران تُريك الحياةَ التي تتكلّم عنها البقرة: ﴿فَرِحِينَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضۡلِهِۦ﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:154), read with 2:155-156 and Al 'Imran (3:169-170); the souls in green birds: Sahih Muslim 1887",
@@ -2735,6 +2749,33 @@ const TADABBUR = {
         ref: "Surah Al-Baqarah (2:155), read with 2:154, 2:156 and Al-'Ankabut (29:2); the small 'something': az-Zamakhshari, al-Kashshaf; 'how wonderful is the believer's affair': Sahih Muslim 2999, from Suhayb",
         refAr: "سورة البقرة، الآية ١٥٥، مع الآيتين ١٥٤ و١٥٦ وسورة العنكبوت ٢؛ وتقليلُ البلاء: الزمخشريّ في الكشّاف؛ وعجبًا لأمر المؤمن: صحيح مسلم ٢٩٩٩، عن صهيب رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 184,
+        ar: "أَيَّامٗا مَّعۡدُودَٰتٖۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوۡ عَلَىٰ سَفَرٖ فَعِدَّةٞ مِّنۡ أَيَّامٍ أُخَرَۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدۡيَةٞ طَعَامُ مِسۡكِينٖۖ فَمَن تَطَوَّعَ خَيۡرٗا فَهُوَ خَيۡرٞ لَّهُۥۚ وَأَن تَصُومُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+        why: "A counted number of days. Whoever of you is ill or on a journey makes up the same number of other days. And on those who are able to fast (yutiqunahu) there is a ransom: feeding a poor person. Whoever does more good of his own accord, it is better for him — and to fast is better for you, if you only knew. 'A counted number of days' makes the month small before it begins: days you can count, not a lifetime.\n\nThe Companions differed over the ransom. Salamah ibn al-Akwa' said that when it came down, whoever wished could break the fast and pay the ransom, until the verse after it came down and abrogated it (al-Bukhari 4507). Ibn Abbas recited it yutawwaqunahu — 'those for whom it is a heavy burden' — and said: it is not abrogated; it is for the old man and the old woman who cannot fast: they feed a poor person in place of each day (al-Bukhari 4505). Most scholars took from both: the healthy who can fast must fast, and the very old and the incurably ill feed a poor person for each day.\n\nAnd the verse ends by turning the command into an invitation: to fast is better for you, if you only knew.",
+        whyAr: "﴿أَيَّامٗا مَّعۡدُودَٰتٖۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوۡ عَلَىٰ سَفَرٖ فَعِدَّةٞ مِّنۡ أَيَّامٍ أُخَرَۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدۡيَةٞ طَعَامُ مِسۡكِينٖۖ فَمَن تَطَوَّعَ خَيۡرٗا فَهُوَ خَيۡرٞ لَّهُۥۚ وَأَن تَصُومُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ﴾. و﴿أَيَّامٗا مَّعۡدُودَٰتٖۚ﴾ تصغّر الشهرَ قبل أن يبدأ: أيّامٌ تُعدّ، لا عمرٌ كامل.\n\nواختلف الصحابةُ في ﴿وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدۡيَةٞ طَعَامُ مِسۡكِينٖۖ﴾: فقال سلمةُ بن الأكوع إنّه حين نزلت كان من أراد أن يُفطر ويفتدي فعل، حتى نزلت الآيةُ التي بعدها فنسختها (البخاري ٤٥٠٧). وقرأها ابنُ عبّاس: يُطوَّقونه، أي يتكلّفونه بمشقّة، وقال: «لَيْسَتْ بِمَنْسُوخَةٍ، هُوَ الشَّيْخُ الْكَبِيرُ وَالْمَرْأَةُ الْكَبِيرَةُ لاَ يَسْتَطِيعَانِ أَنْ يَصُومَا، فَلْيُطْعِمَانِ مَكَانَ كُلِّ يَوْمٍ مِسْكِينًا» (البخاري ٤٥٠٥). وأخذ أكثرُ العلماء من القولين: أنّ الصحيح القادر يصوم، وأنّ الشيخ الكبير والمريض الذي لا يُرجى برؤه يُطعمان عن كلّ يومٍ مسكينًا.\n\nوتُختم الآيةُ بتحويل الأمر إلى دعوة: ﴿وَأَن تَصُومُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ﴾.",
+        plain: "A counted number of days — the month made small before it begins. The Companions differed over the ransom: Salamah said it was abrogated (al-Bukhari 4507); Ibn Abbas said it remains for the very old who cannot fast (al-Bukhari 4505). And to fast is better for you, if you only knew.",
+        plainAr: "أيّامٌ معدودة: الشهرُ مصغَّرٌ قبل أن يبدأ. واختلف الصحابةُ في الفدية: فقال سلمةُ إنّها نُسخت (البخاري ٤٥٠٧)، وقال ابنُ عبّاس إنّها باقيةٌ للشيخ الكبير العاجز عن الصوم (البخاري ٤٥٠٥). والصومُ خيرٌ لكم لو تعلمون.",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:183)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُتِبَ عَلَيۡكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ",
+            en: "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous -",
+            how: "The verse before gives the command and its purpose: fasting is prescribed for you as it was for those before you, that you may become mindful of Allah.",
+            howAr: "والآيةُ التي قبلها تذكر الأمرَ وغايته: ﴿كُتِبَ عَلَيۡكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:185)",
+            ar: "شَهۡرُ رَمَضَانَ ٱلَّذِيٓ أُنزِلَ فِيهِ ٱلۡقُرۡءَانُ هُدٗى لِّلنَّاسِ وَبَيِّنَٰتٖ مِّنَ ٱلۡهُدَىٰ وَٱلۡفُرۡقَانِۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهۡرَ فَلۡيَصُمۡهُۖ وَمَن كَانَ مَرِيضًا أَوۡ عَلَىٰ سَفَرٖ فَعِدَّةٞ مِّنۡ أَيَّامٍ أُخَرَۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلۡيُسۡرَ وَلَا يُرِيدُ بِكُمُ ٱلۡعُسۡرَ وَلِتُكۡمِلُواْ ٱلۡعِدَّةَ وَلِتُكَبِّرُواْ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمۡ وَلَعَلَّكُمۡ تَشۡكُرُونَ",
+            en: "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion. So whoever sights [the new moon of] the month, let him fast it; and whoever is ill or on a journey - then an equal number of other days. Allah intends for you ease and does not intend for you hardship and [wants] for you to complete the period and to glorify Allah for that [to] which He has guided you; and perhaps you will be grateful.",
+            how: "The next verse names the month and, in Salamah's account, closes the choice: whoever of you witnesses the month, let him fast it.",
+            howAr: "والآيةُ التالية تسمّي الشهر، وبها نُسخ التخيير كما قال سلمة: ﴿فَمَن شَهِدَ مِنكُمُ ٱلشَّهۡرَ فَلۡيَصُمۡهُۖ﴾."
+          }
+        ],
+        ref: "Surah Al-Baqarah (2:184), read with 2:183 and 2:185; the ransom: Sahih al-Bukhari 4507 (Salamah ibn al-Akwa') and 4505 (Ibn Abbas)",
+        refAr: "سورة البقرة، الآية ١٨٤، مع الآيتين ١٨٣ و١٨٥؛ والفدية: صحيح البخاري ٤٥٠٧ عن سلمة بن الأكوع، و٤٥٠٥ عن ابن عبّاس رضي الله عنهم",
+        strength: "ikhtilaf"
       }
     ]
   },
@@ -3287,6 +3328,13 @@ const TADABBUR = {
             en: "They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\"",
             how: "Yunus says I have been of the wrongdoers; Adam and his wife had said the first form of it: our Lord, we have wronged ourselves.",
             howAr: "يونسُ يعترف بظلمه لنفسه، وقد قال آدمُ وزوجُه أوّلَ صيغةٍ لهذا الاعتراف: ﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:16)",
+            ar: "قَالَ رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي فَغَفَرَ لَهُۥٓۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
+            en: "He said, \"My Lord, indeed I have wronged myself, so forgive me,\" and He forgave him. Indeed, He is the Forgiving, the Merciful.",
+            how: "Musa made the same admission after the man died: my Lord, I have wronged myself, so forgive me — and He forgave him.",
+            howAr: "واعترف موسى الاعترافَ نفسه بعد أن مات الرجل: ﴿رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي فَغَفَرَ لَهُۥٓۚ﴾."
           }
         ]
       },
@@ -3813,6 +3861,33 @@ const TADABBUR = {
         ref: "Surah An-Nur (24:37), read with 24:36 and 24:38",
         refAr: "سورة النور، الآية ٣٧، مع الآيتين ٣٦ و٣٨",
         strength: "quran"
+      },
+      {
+        n: 36,
+        ar: "فِي بُيُوتٍ أَذِنَ ٱللَّهُ أَن تُرۡفَعَ وَيُذۡكَرَ فِيهَا ٱسۡمُهُۥ يُسَبِّحُ لَهُۥ فِيهَا بِٱلۡغُدُوِّ وَٱلۡأٓصَالِ",
+        why: "In houses Allah has allowed to be raised, and His name to be remembered in them; He is glorified in them morning and evening. The commentators said the houses are the mosques, and that 'raised' means built, and also honoured: kept clean, kept from idle talk, kept for His remembrance.\n\nThe verse runs straight on into the next: men whom neither trade nor selling distracts from the remembrance of Allah (24:37). The mosque is described by the people in it. And Al-Jinn says whose they are: the mosques belong to Allah, so do not call on anyone besides Allah (72:18).\n\nThe Prophet ﷺ said: the places most beloved to Allah are the mosques, and the places most hated to Allah are the markets (Muslim 671).",
+        whyAr: "﴿فِي بُيُوتٍ أَذِنَ ٱللَّهُ أَن تُرۡفَعَ وَيُذۡكَرَ فِيهَا ٱسۡمُهُۥ يُسَبِّحُ لَهُۥ فِيهَا بِٱلۡغُدُوِّ وَٱلۡأٓصَالِ﴾. قال المفسّرون إنّ البيوت هي المساجد، و﴿تُرۡفَعَ﴾: تُبنى، وتُعظَّم: تُنظَّف، وتُصان عن اللغو، وتُحفظ لذكره.\n\nوالآيةُ تتّصل بالتي بعدها مباشرة: ﴿رِجَالٞ لَّا تُلۡهِيهِمۡ تِجَٰرَةٞ وَلَا بَيۡعٌ عَن ذِكۡرِ ٱللَّهِ﴾. فالمسجدُ يُوصف بأهله. والجنُّ تقول لمن هي: ﴿وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا﴾.\n\nوقال النبيّ ﷺ: «أَحَبُّ الْبِلاَدِ إِلَى اللَّهِ مَسَاجِدُهَا وَأَبْغَضُ الْبِلاَدِ إِلَى اللَّهِ أَسْوَاقُهَا» (مسلم ٦٧١).",
+        plain: "The houses are the mosques: raised by building, and by honour — kept clean, kept from idle talk, kept for His remembrance. The Prophet ﷺ said the places most beloved to Allah are the mosques, and the most hated the markets (Muslim 671).",
+        plainAr: "البيوتُ هي المساجد: تُرفع بالبناء، وبالتعظيم: تُنظَّف، وتُصان عن اللغو، وتُحفظ لذكره. وقال النبيّ ﷺ إنّ أحبّ البلاد إلى الله مساجدها، وأبغضها أسواقها (مسلم ٦٧١).",
+        links: [
+          {
+            ref: "Surah An-Nur (24:37)",
+            ar: "رِجَالٞ لَّا تُلۡهِيهِمۡ تِجَٰرَةٞ وَلَا بَيۡعٌ عَن ذِكۡرِ ٱللَّهِ وَإِقَامِ ٱلصَّلَوٰةِ وَإِيتَآءِ ٱلزَّكَوٰةِ يَخَافُونَ يَوۡمٗا تَتَقَلَّبُ فِيهِ ٱلۡقُلُوبُ وَٱلۡأَبۡصَٰرُ",
+            en: "[Are] men whom neither commerce nor sale distracts from the remembrance of Allah and performance of prayer and giving of zakah. They fear a Day in which the hearts and eyes will [fearfully] turn about -",
+            how: "The verse runs straight on into the people of those houses: men whom neither trade nor selling distracts from the remembrance of Allah.",
+            howAr: "والآيةُ تتّصل مباشرةً بأهل تلك البيوت: ﴿رِجَالٞ لَّا تُلۡهِيهِمۡ تِجَٰرَةٞ وَلَا بَيۡعٌ عَن ذِكۡرِ ٱللَّهِ﴾."
+          },
+          {
+            ref: "Surah Al-Jinn (72:18)",
+            ar: "وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا",
+            en: "And [He revealed] that the masjids are for Allah, so do not invoke with Allah anyone.",
+            how: "Al-Jinn says whose the mosques are: they belong to Allah, so do not call on anyone besides Him.",
+            howAr: "الجنُّ تقول لمن المساجد: ﴿وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا﴾."
+          }
+        ],
+        ref: "Surah An-Nur (24:36), read with 24:37 and Al-Jinn (72:18); 'raised': Tafsir Ibn Kathir on 24:36; the beloved places: Sahih Muslim 671, from Abu Hurayrah",
+        refAr: "سورة النور، الآية ٣٦، مع الآية ٣٧ وسورة الجنّ ١٨. ومعنى الرفع: تفسير ابن كثير عند الآية. وأحبُّ البلاد إلى الله: صحيح مسلم ٦٧١، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -4245,6 +4320,40 @@ const TADABBUR = {
         ref: "Surah Al-Qasas (28:24), read with 28:20-27 and Fatir (35:15)",
         refAr: "سورة القصص، الآية ٢٤، مع الآيات ٢٠–٢٧ وسورة فاطر ١٥",
         strength: "quran"
+      },
+      {
+        n: 16,
+        ar: "قَالَ رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي فَغَفَرَ لَهُۥٓۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
+        why: "He said: my Lord, I have wronged myself, so forgive me — and He forgave him; He is the Forgiving, the Merciful. Musa had struck a man to stop a fight, and the man died (28:15). He did not argue that he meant no harm, nor that the other was an enemy; he named it a wrong against himself and asked at once. And the forgiveness came in the same verse.\n\nIt is the same sentence as the first repentance of his parents: our Lord, we have wronged ourselves (7:23) — and as Yunus's in the darkness of the whale: I was one of the wrongdoers (21:87). And the Prophet ﷺ taught it to Abu Bakr for his own prayer: O Allah, I have wronged myself greatly, and none forgives sins but You; so forgive me with forgiveness from You, and have mercy on me — You are the Forgiving, the Merciful (al-Bukhari 834).\n\nThe next verse shows that real repentance makes a promise: my Lord, because of the favour You have given me, I will never be a helper of the criminals (28:17).",
+        whyAr: "﴿قَالَ رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي فَغَفَرَ لَهُۥٓۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ﴾. كان موسى قد ضرب رجلًا ليفضّ شجارًا فمات الرجل، فلم يحتجّ بأنّه لم يقصد، ولا بأنّ الآخر عدوّ، بل سمّاه ظلمًا لنفسه، وطلب المغفرة في الحال. وجاءت المغفرةُ في الآية نفسها.\n\nوهي جملةُ أبويه في أوّل توبة: ﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا﴾، وجملةُ يونس في ظلمات الحوت: ﴿إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ﴾. وعلّمها النبيّ ﷺ أبا بكر ليدعو بها في صلاته: «اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا ��َلاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ» (البخاري ٨٣٤).\n\nوالآيةُ التالية تُريك أنّ التوبة الصادقة تعاهد: ﴿قَالَ رَبِّ بِمَآ أَنۡعَمۡتَ عَلَيَّ فَلَنۡ أَكُونَ ظَهِيرٗا لِّلۡمُجۡرِمِينَ﴾.",
+        plain: "Musa named his deed a wrong against himself and asked forgiveness at once — and the forgiveness came in the same verse. The Prophet ﷺ taught Abu Bakr the same words for his prayer: O Allah, I have wronged myself greatly (al-Bukhari 834).",
+        plainAr: "سمّى موسى فعلَه ظلمًا لنفسه، وطلب المغفرة في الحال، فجاءت المغفرةُ في الآية نفسها. وعلّم النبيّ ﷺ أبا بكر الكلماتِ نفسها لصلاته: «اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا» (البخاري ٨٣٤).",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:23)",
+            ar: "قَالَا رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ",
+            en: "They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\"",
+            how: "Adam and Hawwa' said the first words of repentance in the same form: our Lord, we have wronged ourselves.",
+            howAr: "قال آدمُ وحوّاء أوّلَ كلمات التوبة بالصيغة نفسها: ﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:87)",
+            ar: "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبٗا فَظَنَّ أَن لَّن نَّقۡدِرَ عَلَيۡهِ فَنَادَىٰ فِي ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+            en: "And [mention] the man of the fish, when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\"",
+            how: "Yunus, in the darkness of the whale, made the same admission: I was one of the wrongdoers.",
+            howAr: "ويونسُ في ظلمات الحوت اعترف الاعترافَ نفسه: ﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ﴾."
+          },
+          {
+            ref: "Surah Al-Qasas (28:17)",
+            ar: "قَالَ رَبِّ بِمَآ أَنۡعَمۡتَ عَلَيَّ فَلَنۡ أَكُونَ ظَهِيرٗا لِّلۡمُجۡرِمِينَ",
+            en: "He said, \"My Lord, for the favor You bestowed upon me, I will never be an assistant to the criminals.\"",
+            how: "The next verse shows repentance making a promise: because of Your favour to me, I will never be a helper of the criminals.",
+            howAr: "والآيةُ التالية تُريك التوبةَ تعاهد: ﴿قَالَ رَبِّ بِمَآ أَنۡعَمۡتَ عَلَيَّ فَلَنۡ أَكُونَ ظَهِيرٗا لِّلۡمُجۡرِمِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Qasas (28:16), read with 28:15, 28:17, Al-A'raf (7:23) and Al-Anbiya' (21:87); Abu Bakr's prayer: Sahih al-Bukhari 834, from Abu Bakr as-Siddiq",
+        refAr: "سورة القصص، الآية ١٦، مع الآيتين ١٥ و١٧ وسورة الأعراف ٢٣ وسورة الأنبياء ٨٧. ودعاءُ أبي بكر: صحيح البخاري ٨٣٤، عن أبي بكر الصدّيق رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -5354,6 +5463,33 @@ const TADABBUR = {
         ref: "Surah Al 'Imran (3:38), read with 3:37, Maryam (19:4) and Al-Anbiya' (21:89); fruit out of season: Tafsir Ibn Kathir on 3:37",
         refAr: "سورة آل عمران، الآية ٣٨، مع الآية ٣٧ وسورة مريم ٤ وسورة الأنبياء ٨٩؛ وفاكهةُ غير أوانها: تفسير ابن كثير عند الآية ٣٧",
         strength: "tafsir"
+      },
+      {
+        n: 170,
+        ar: "فَرِحِينَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضۡلِهِۦ وَيَسۡتَبۡشِرُونَ بِٱلَّذِينَ لَمۡ يَلۡحَقُواْ بِهِم مِّنۡ خَلۡفِهِمۡ أَلَّا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ",
+        why: "Rejoicing in what Allah has given them of His bounty, and receiving good news about those who have not yet joined them from behind: that no fear will be on them, nor will they grieve. The martyrs are not only alive (3:169); they are happy — and their happiness turns back towards the people they left. Their first concern in Paradise is for those still on the road.\n\nThe Prophet ﷺ said: no one who enters Paradise would wish to return to this world, even for everything on earth — except the martyr: he wishes to return and be killed ten times, for the honour he sees (al-Bukhari 2817).\n\nThe next verse completes it: they rejoice in favour and bounty from Allah, and in that Allah does not let the reward of the believers be lost (3:171).",
+        whyAr: "﴿فَرِحِينَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضۡلِهِۦ وَيَسۡتَبۡشِرُونَ بِٱلَّذِينَ لَمۡ يَلۡحَقُواْ بِهِم مِّنۡ خَلۡفِهِمۡ أَلَّا خَوۡفٌ عَلَيۡهِمۡ وَلَا هُمۡ يَحۡزَنُونَ﴾. فالشهداءُ ليسوا أحياءً فقط، بل فرحون، وفرحُهم يلتفت إلى الذين تركوهم: فأوّلُ همّهم في الجنّة من بقي على الطريق.\n\nوقال النبيّ ﷺ: «مَا أَحَدٌ يَدْخُلُ الْجَنَّةَ يُحِبُّ أَنْ يَرْجِعَ إِلَى الدُّنْيَا وَلَهُ مَا عَلَى الأَرْضِ مِنْ شَىْءٍ، إِلاَّ الشَّهِيدُ، يَتَمَنَّى أَنْ يَرْجِعَ إِلَى الدُّنْيَا فَيُقْتَلَ عَشْرَ مَرَّاتٍ، لِمَا يَرَى مِنَ الْكَرَامَةِ» (البخاري ٢٨١٧).\n\nوالآيةُ التالية تُتمّها: ﴿يَسۡتَبۡشِرُونَ بِنِعۡمَةٖ مِّنَ ٱللَّهِ وَفَضۡلٖ وَأَنَّ ٱللَّهَ لَا يُضِيعُ أَجۡرَ ٱلۡمُؤۡمِنِينَ﴾.",
+        plain: "The martyrs are not only alive but rejoicing — and their joy turns back to those still on the road. The Prophet ﷺ said the martyr alone, of all in Paradise, wishes to return and be killed ten times for the honour he sees (al-Bukhari 2817).",
+        plainAr: "الشهداءُ ليسوا أحياءً فقط، بل فرحون، وفرحُهم يلتفت إلى من بقي على الطريق. وقال النبيّ ﷺ إنّ الشهيد وحده، من بين أهل الجنّة، يتمنّى أن يرجع فيُقتل عشرَ مرّات، لِما يرى من الكرامة (البخاري ٢٨١٧).",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:169)",
+            ar: "وَلَا تَحۡسَبَنَّ ٱلَّذِينَ قُتِلُواْ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتَۢاۚ بَلۡ أَحۡيَآءٌ عِندَ رَبِّهِمۡ يُرۡزَقُونَ",
+            en: "And never think of those who have been killed in the cause of Allah as dead. Rather, they are alive with their Lord, receiving provision,",
+            how: "The verse before: do not think of those killed in Allah's way as dead — they are alive with their Lord, provided for.",
+            howAr: "والآيةُ التي قبلها: ﴿وَلَا تَحۡسَبَنَّ ٱلَّذِينَ قُتِلُواْ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتَۢاۚ بَلۡ أَحۡيَآءٌ عِندَ رَبِّهِمۡ يُرۡزَقُونَ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:154)",
+            ar: "وَلَا تَقُولُواْ لِمَن يُقۡتَلُ فِي سَبِيلِ ٱللَّهِ أَمۡوَٰتُۢۚ بَلۡ أَحۡيَآءٞ وَلَٰكِن لَّا تَشۡعُرُونَ",
+            en: "And do not say about those who are killed in the way of Allah, \"They are dead.\" Rather, they are alive, but you perceive [it] not.",
+            how: "Al-Baqarah says the same, and gives the reason we miss it: they are alive, but you do not perceive it.",
+            howAr: "والبقرةُ تقول الشيءَ نفسه، وتذكر سببَ غفلتنا عنه: ﴿بَلۡ أَحۡيَآءٞ وَلَٰكِن لَّا تَشۡعُرُونَ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:170), read with 3:169, 3:171 and Al-Baqarah (2:154); the martyr's wish: Sahih al-Bukhari 2817, from Anas ibn Malik",
+        refAr: "سورة آل عمران، الآية ١٧٠، مع الآيتين ١٦٩ و١٧١ وسورة البقرة ١٥٤؛ وأمنيةُ الشهيد: صحيح البخاري ٢٨١٧، عن أنس بن مالك رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -8872,6 +9008,40 @@ const TADABBUR = {
         ref: "Surah Al-Hadid (57:22), read with 57:23 and At-Taghabun (64:11); the measures written fifty thousand years before: Sahih Muslim 2653, from 'Abdullah ibn 'Amr",
         refAr: "سورة الحديد، الآية ٢٢، مع الآية ٢٣ وسورة التغابن ١١؛ والمقاديرُ قبل الخلق بخمسين ألف سنة: صحيح مسلم ٢٦٥٣، عن عبد الله بن عمرو رضي الله عنهما",
         strength: "hadith"
+      },
+      {
+        n: 23,
+        ar: "لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٍ",
+        why: "So that you do not grieve over what passed you by, nor exult over what He has given you; and Allah does not love anyone proud and boastful. The verse before says every disaster is written before it happens (57:22); this one gives the reason you were told: so that loss does not crush you, and gain does not inflate you.\n\nThe commentators said: everyone feels sadness and joy; the verse forbids the grief that despairs and the joy that boasts. Let your sadness be patience, and your joy be gratitude.\n\nThe Prophet ﷺ said: if something befalls you, do not say: if only I had done such-and-such, it would have been so-and-so — but say: Allah decreed, and what He willed He did; for 'if only' opens the way to Shaytan's work (Muslim 2664).",
+        whyAr: "﴿لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٍ﴾. والآيةُ التي قبلها تقول إنّ كلّ مصيبةٍ مكتوبةٌ قبل أن تقع، وهذه تذكر لماذا أُخبرتَ بذلك: حتى لا تسحقك الخسارة، ولا يُطغيك الكسب.\n\nوقال المفسّرون: كلُّ أحدٍ يحزن ويفرح، والآيةُ تنهى عن الحزن الذي ييأس، والفرح الذي يتباهى: فاجعل حزنك صبرًا، وفرحك شكرًا.\n\nوقال النبيّ ﷺ: «وَإِنْ أَصَابَكَ شَىْءٌ فَلاَ تَقُلْ لَوْ أَنِّي فَعَلْتُ كَانَ كَذَا وَكَذَا ‏.‏ وَلَكِنْ قُلْ قَدَرُ اللَّهِ وَمَا شَاءَ فَعَلَ فَإِنَّ لَوْ تَفْتَحُ عَمَلَ الشَّيْطَانِ» (مسلم ٢٦٦٤).",
+        plain: "Every loss is written before it comes — and you were told, so that loss would not crush you nor gain inflate you. The Prophet ﷺ said: do not say 'if only I had…', but say: Allah decreed, and did what He willed (Muslim 2664).",
+        plainAr: "كلُّ خسارةٍ مكتوبةٌ قبل أن تأتي، وأُخبرتَ بذلك حتى لا تسحقك الخسارة ولا يُطغيك الكسب. وقال النبيّ ﷺ: لا تقل: لو أنّي فعلت، ولكن قل: قدّر الله، وما شاء فعل (مسلم ٢٦٦٤).",
+        links: [
+          {
+            ref: "Surah Al-Hadid (57:22)",
+            ar: "مَآ أَصَابَ مِن مُّصِيبَةٖ فِي ٱلۡأَرۡضِ وَلَا فِيٓ أَنفُسِكُمۡ إِلَّا فِي كِتَٰبٖ مِّن قَبۡلِ أَن نَّبۡرَأَهَآۚ إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٞ",
+            en: "No disaster strikes upon the earth or among yourselves except that it is in a register before We bring it into being - indeed that, for Allah, is easy -",
+            how: "The verse before gives the fact this verse draws its lesson from: no disaster strikes on earth or in yourselves but it is in a record before We bring it into being.",
+            howAr: "والآيةُ التي قبلها تذكر الحقيقةَ التي تستخرج منها هذه الآية درسها: ﴿مَآ أَصَابَ مِن مُّصِيبَةٖ فِي ٱلۡأَرۡضِ وَلَا فِيٓ أَنفُسِكُمۡ إِلَّا فِي كِتَٰبٖ مِّن قَبۡلِ أَن نَّبۡرَأَهَآۚ﴾."
+          },
+          {
+            ref: "Surah At-Taghabun (64:11)",
+            ar: "مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذۡنِ ٱللَّهِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ يَهۡدِ قَلۡبَهُۥۚ وَٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+            en: "No disaster strikes except by permission of Allah. And whoever believes in Allah - He will guide his heart. And Allah is Knowing of all things.",
+            how: "At-Taghabun adds what that knowledge does to the heart: no disaster strikes except by Allah's permission, and whoever believes in Allah, He guides his heart.",
+            howAr: "والتغابنُ تذكر ما يفعله هذا العلمُ بالقلب: ﴿مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذۡنِ ٱللَّهِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ يَهۡدِ قَلۡبَهُۥۚ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:153)",
+            ar: "۞ إِذۡ تُصۡعِدُونَ وَلَا تَلۡوُۥنَ عَلَىٰٓ أَحَدٖ وَٱلرَّسُولُ يَدۡعُوكُمۡ فِيٓ أُخۡرَىٰكُمۡ فَأَثَٰبَكُمۡ غَمَّۢا بِغَمّٖ لِّكَيۡلَا تَحۡزَنُواْ عَلَىٰ مَا فَاتَكُمۡ وَلَا مَآ أَصَٰبَكُمۡۗ وَٱللَّهُ خَبِيرُۢ بِمَا تَعۡمَلُونَ",
+            en: "[Remember] when you [fled and] climbed [the mountain] without looking aside at anyone while the Messenger was calling you from behind. So Allah repaid you with distress upon distress so you would not grieve for that which had escaped you [of victory and spoils of war] or [for] that which had befallen you [of injury and death]. And Allah is [fully] Acquainted with what you do.",
+            how: "Al 'Imran gives the same purpose after Uhud: so that you would not grieve over what escaped you, nor over what struck you.",
+            howAr: "وآلُ عمران تذكر الغايةَ نفسها بعد أُحد: ﴿لِّكَيۡلَا تَحۡزَنُواْ عَلَىٰ مَا فَاتَكُمۡ وَلَا مَآ أَصَٰبَكُمۡۗ﴾."
+          }
+        ],
+        ref: "Surah Al-Hadid (57:23), read with 57:22, At-Taghabun (64:11) and Al 'Imran (3:153); 'if only' opens Shaytan's work: Sahih Muslim 2664, from Abu Hurayrah",
+        refAr: "سورة الحديد، الآية ٢٣، مع الآية ٢٢ وسورة التغابن ١١ وسورة آل عمران ١٥٣؛ ولو تفتح عمل الشيطان: صحيح مسلم ٢٦٦٤، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -9646,6 +9816,13 @@ const TADABBUR = {
             en: "Say, \"Never will we be struck except by what Allah has decreed for us; He is our protector.\" And upon Allah let the believers rely.",
             how: "At-Tawbah turns it into words to say: nothing will strike us except what Allah has written for us; He is our Protector.",
             howAr: "التوبةُ تجعله كلماتٍ تُقال: ﴿قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ﴾."
+          },
+          {
+            ref: "Surah Al-Hadid (57:23)",
+            ar: "لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٍ",
+            en: "In order that you not despair over what has eluded you and not exult [in pride] over what He has given you. And Allah does not like everyone self-deluded and boastful -",
+            how: "Al-Hadid gives the purpose of knowing it is written: so that you do not grieve over what passed you, nor exult over what you were given.",
+            howAr: "والحديدُ تذكر الغايةَ من معرفة أنّها مكتوبة: ﴿لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ﴾."
           }
         ],
         ref: "Surah At-Taghabun (64:11)",
@@ -11831,6 +12008,26 @@ const TADABBUR = {
         ref: "Surah Fatir (35:45), read with An-Nahl (16:61), Ash-Shura (42:30) and Ar-Rum (30:41)",
         refAr: "سورة فاطر، الآية ٤٥، مع سورة النحل ٦١ وسورة الشورى ٣٠ وسورة الروم ٤١",
         strength: "quran"
+      },
+      {
+        n: 10,
+        ar: "مَن كَانَ يُرِيدُ ٱلۡعِزَّةَ فَلِلَّهِ ٱلۡعِزَّةُ جَمِيعًاۚ إِلَيۡهِ يَصۡعَدُ ٱلۡكَلِمُ ٱلطَّيِّبُ وَٱلۡعَمَلُ ٱلصَّٰلِحُ يَرۡفَعُهُۥۚ وَٱلَّذِينَ يَمۡكُرُونَ ٱلسَّيِّـَٔاتِ لَهُمۡ عَذَابٞ شَدِيدٞۖ وَمَكۡرُ أُوْلَٰٓئِكَ هُوَ يَبُورُ",
+        why: "Whoever wants honour — all honour belongs to Allah. To Him rises the good word, and righteous deeds raise it up. The verse answers people who looked for honour in idols and in powerful allies: honour is all His, and the way to it goes upward, through two things.\n\nIbn Abbas said, as Ibn Kathir reports: the good word is the remembrance of Allah, carried up to Him, and righteous deeds — doing what He made obligatory — raise it. Words alone do not climb far; actions lift them.\n\nAnd the plotters? Their plotting will perish — yabur, the same word as the trade that will never perish two pages on (35:29). Ibrahim's surah gives the good word its picture: a good tree, its roots firm and its branches in the sky (14:24).",
+        whyAr: "﴿مَن كَانَ يُرِيدُ ٱلۡعِزَّةَ فَلِلَّهِ ٱلۡعِزَّةُ جَمِيعًاۚ إِلَيۡهِ يَصۡعَدُ ٱلۡكَلِمُ ٱلطَّيِّبُ وَٱلۡعَمَلُ ٱلصَّٰلِحُ يَرۡفَعُهُۥۚ﴾. والآيةُ تجيب قومًا طلبوا العزّة من الأصنام ومن الحلفاء الأقوياء: فالعزّةُ كلُّها لله، والطريقُ إليها صاعدٌ بأمرين.\n\nقال ابنُ عبّاس، كما نقل ابنُ كثير: الكلمُ الطيّب ذكرُ الله، يُصعَد به إلى الله، والعملُ الصالح أداءُ فرائضه، يرفعه. فالكلماتُ وحدها لا تصعد بعيدًا، والأعمالُ ترفعها.\n\nوأمّا الماكرون: ﴿وَمَكۡرُ أُوْلَٰٓئِكَ هُوَ يَبُورُ﴾، وهي الكلمةُ نفسها في التجارة التي لا تبور بعد صفحتين (٣٥: ٢٩). وسورةُ إبراهيم ترسم للكلمة الطيّبة صورتها: ﴿كَلِمَةٗ طَيِّبَةٗ كَشَجَرَةٖ طَيِّبَةٍ أَصۡلُهَا ثَابِتٞ وَفَرۡعُهَا فِي ٱلسَّمَآءِ﴾.",
+        plain: "All honour is Allah's, and the way to it rises: the good word — His remembrance — goes up to Him, and righteous deeds lift it. Words alone do not climb far; actions raise them.",
+        plainAr: "العزّةُ كلُّها لله، والطريقُ إليها صاعد: الكلمُ الطيّب، وهو ذكرُه، يصعد إليه، والعملُ الصالح يحمله إلى أعلى. فالكلماتُ وحدها لا تصعد بعيدًا، والأعمالُ ترفعها.",
+        links: [
+          {
+            ref: "Surah Ibrahim (14:24)",
+            ar: "أَلَمۡ تَرَ كَيۡفَ ضَرَبَ ٱللَّهُ مَثَلٗا كَلِمَةٗ طَيِّبَةٗ كَشَجَرَةٖ طَيِّبَةٍ أَصۡلُهَا ثَابِتٞ وَفَرۡعُهَا فِي ٱلسَّمَآءِ",
+            en: "Have you not considered how Allah presents an example, [making] a good word like a good tree, whose root is firmly fixed and its branches [high] in the sky?",
+            how: "Ibrahim's surah gives the good word its picture: a good tree, its roots firm and its branches in the sky.",
+            howAr: "سورةُ إبراهيم ترسم للكلمة الطيّبة صورتها: ﴿كَلِمَةٗ طَيِّبَةٗ كَشَجَرَةٖ طَيِّبَةٍ أَصۡلُهَا ثَابِتٞ وَفَرۡعُهَا فِي ٱلسَّمَآءِ﴾."
+          }
+        ],
+        ref: "Surah Fatir (35:10), read with 35:29 and Ibrahim (14:24); Ibn Abbas on the good word: Tafsir Ibn Kathir on 35:10",
+        refAr: "سورة فاطر، الآية ١٠، مع الآية ٢٩ وسورة إبراهيم ٢٤؛ وقولُ ابن عبّاس في الكلم الطيّب: تفسير ابن كثير عند الآية",
+        strength: "tafsir"
       }
     ]
   },
@@ -13713,6 +13910,26 @@ const TADABBUR = {
         ref: "Surah Adh-Dhariyat (51:20), read with 51:21, Fussilat (41:53) and Ar-Ra'd (13:4)",
         refAr: "سورة الذاريات، الآية ٢٠، مع الآية ٢١ وسورة فصّلت ٥٣ وسورة الرعد ٤",
         strength: "quran"
+      },
+      {
+        n: 17,
+        ar: "كَانُواْ قَلِيلٗا مِّنَ ٱلَّيۡلِ مَا يَهۡجَعُونَ",
+        why: "They used to sleep only a little of the night — and in the hours before dawn they would ask forgiveness (51:18). This describes the God-fearing in the gardens: what they were in this world.\n\nNotice what they do at the end of a night spent in prayer: they ask forgiveness, as if they had done wrong. The commentators said this is the way of the righteous: they do much, and count it little.\n\nAnd the hour they chose is the hour Allah chose. The Prophet ﷺ said: our Lord descends every night to the lowest heaven when the last third of the night remains, and says: who is calling on Me, that I may answer him? who is asking of Me, that I may give him? who is seeking My forgiveness, that I may forgive him? (al-Bukhari 1145). As-Sajdah describes the same people: their sides leave their beds as they call their Lord in fear and in hope (32:16).",
+        whyAr: "﴿كَانُواْ قَلِيلٗا مِّنَ ٱلَّيۡلِ مَا يَهۡجَعُونَ﴾، ﴿وَبِٱلۡأَسۡحَارِ هُمۡ يَسۡتَغۡفِرُونَ﴾. وهذا وصفُ المتّقين في الجنّات: ما كانوا عليه في الدنيا.\n\nوانظر ما يفعلون في آخر ليلٍ قضوه في الصلاة: يستغفرون، كأنّهم أذنبوا. وقال المفسّرون إنّ هذا شأنُ الصالحين: يعملون كثيرًا، ويرون عملهم قليلًا.\n\nوالساعةُ التي اختاروها هي الساعةُ التي اختارها الله: فقد قال النبيّ ﷺ: «يَنْزِلُ رَبُّنَا تَبَارَكَ وَتَعَالَى كُلَّ لَيْلَةٍ إِلَى السَّمَاءِ الدُّنْيَا حِينَ يَبْقَى ثُلُثُ اللَّيْلِ الآخِرُ يَقُولُ مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ مَنْ يَسْأَلُنِي فَأُعْطِيَهُ مَنْ يَسْتَغْفِرُنِي فَأَغْفِرَ لَهُ» (البخاري ١١٤٥). والسجدةُ تصف القومَ أنفسهم: ﴿تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا﴾.",
+        plain: "They slept little of the night, and at its end they asked forgiveness — as if they had done wrong. The righteous do much and count it little. And that is the hour our Lord descends and asks: who is seeking My forgiveness, that I may forgive him? (al-Bukhari 1145).",
+        plainAr: "كانوا لا ينامون من الليل إلا يسيرًا، وفي آخره يستغفرون، كأنّهم أذنبوا. فالصالحون يعملون كثيرًا ويرون عملهم قليلًا. وفي تلك الساعة ينزل ربّنا فيقول: «مَنْ يَسْتَغْفِرُنِي فَأَغْفِرَ لَهُ» (البخاري ١١٤٥).",
+        links: [
+          {
+            ref: "Surah As-Sajdah (32:16)",
+            ar: "تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ",
+            en: "They arise from [their] beds; they supplicate their Lord in fear and aspiration, and from what We have provided them, they spend.",
+            how: "As-Sajdah describes the same people: their sides leave their beds as they call their Lord in fear and in hope.",
+            howAr: "السجدةُ تصف القومَ أنفسهم: ﴿تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا﴾."
+          }
+        ],
+        ref: "Surah Adh-Dhariyat (51:17), read with 51:18 and As-Sajdah (32:16); the descent in the last third of the night: Sahih al-Bukhari 1145, from Abu Hurayrah",
+        refAr: "سورة الذاريات، الآية ١٧، مع الآية ١٨ وسورة السجدة ١٦؛ والنزولُ في الثلث الأخير: صحيح البخاري ١١٤٥، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -13825,6 +14042,40 @@ const TADABBUR = {
         ref: "Surah Ibrahim (14:24), read with 14:25-26 and Fatir (35:10); the tree like a Muslim: Sahih al-Bukhari 4698, from Ibn Umar",
         refAr: "سورة إبراهيم، الآية ٢٤، مع الآيتين ٢٥–٢٦ وسورة فاطر ١٠؛ والشجرةُ التي تشبه المسلم: صحيح البخاري ٤٦٩٨، عن ابن عمر رضي الله عنهما",
         strength: "hadith"
+      },
+      {
+        n: 35,
+        ar: "وَإِذۡ قَالَ إِبۡرَٰهِيمُ رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنٗا وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ",
+        why: "And when Ibrahim said: my Lord, make this city secure, and keep me and my sons away from worshipping idols. In Al-Baqarah he prayed: make this a secure city (2:126); here: make this city secure. The commentators noted the difference: the first prayer was made over an empty valley, asking that it become a city; the second after it had become one, asking that it stay safe.\n\nThen the second request: keep me away from the idols. This is the man who broke the idols with his own hands (21:58), and still he feared them for himself and his children. The scholars took from it that no one should feel safe from shirk: if Ibrahim asked to be kept from it, who can be sure?\n\nThe next verse gives the reason: my Lord, they have led many people astray (14:36). And two verses later comes his prayer for the family he left in the valley: make the hearts of people incline towards them (14:37).",
+        whyAr: "﴿وَإِذۡ قَالَ إِبۡرَٰهِيمُ رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنٗا وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ﴾. وفي البقرة دعا: ﴿رَبِّ ٱجۡعَلۡ هَٰذَا بَلَدًا ءَامِنٗا﴾، وهنا: ﴿رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنٗا﴾. ولاحظ المفسّرون الفرق: فالدعاءُ الأوّل كان على وادٍ خالٍ، يسأل أن يصير بلدًا، والثاني بعد أن صار بلدًا، يسأل أن يبقى آمنًا.\n\nثم الطلبُ الثاني: ﴿وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ﴾. وهذا هو الرجلُ الذي كسّر الأصنام بيده، ومع ذلك خافها على نفسه وعلى بنيه. وأخذ العلماءُ من ذلك أنّ أحدًا لا يصحّ أن يأمن على نفسه الشرك: فإذا سأل إبراهيمُ أن يُجنَّبه، فمن يأمن بعده؟\n\nوالآيةُ التالية تذكر السبب: ﴿رَبِّ إِنَّهُنَّ أَضۡلَلۡنَ كَثِيرٗا مِّنَ ٱلنَّاسِۖ﴾. وبعدها بآيتين دعاؤه لأهله الذين تركهم في الوادي: ﴿فَٱجۡعَلۡ أَفۡـِٔدَةٗ مِّنَ ٱلنَّاسِ تَهۡوِيٓ إِلَيۡهِمۡ﴾.",
+        plain: "In Al-Baqarah Ibrahim asked that the empty valley become a secure city; here, that the city it had become stay secure. And the man who broke the idols with his own hands still prayed to be kept from them — so who can feel safe from shirk?",
+        plainAr: "في البقرة سأل إبراهيمُ أن يصير الوادي الخالي بلدًا آمنًا، وهنا أن يبقى البلدُ الذي صار آمنًا. والرجلُ الذي كسّر الأصنام بيده دعا مع ذلك أن يُجنَّبها، فمن يأمن الشركَ بعده؟",
+        links: [
+          {
+            ref: "Surah Al-Baqarah (2:126)",
+            ar: "وَإِذۡ قَالَ إِبۡرَٰهِـۧمُ رَبِّ ٱجۡعَلۡ هَٰذَا بَلَدًا ءَامِنٗا وَٱرۡزُقۡ أَهۡلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنۡ ءَامَنَ مِنۡهُم بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُۥ قَلِيلٗا ثُمَّ أَضۡطَرُّهُۥٓ إِلَىٰ عَذَابِ ٱلنَّارِۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+            en: "And [mention] when Abraham said, \"My Lord, make this a secure city and provide its people with fruits - whoever of them believes in Allah and the Last Day.\" [Allah] said. \"And whoever disbelieves - I will grant him enjoyment for a little; then I will force him to the punishment of the Fire, and wretched is the destination.\"",
+            how: "Al-Baqarah has the first prayer, made over an empty valley: make this a secure city.",
+            howAr: "البقرةُ فيها الدعاءُ الأوّل، على وادٍ خالٍ: ﴿رَبِّ ٱجۡعَلۡ هَٰذَا بَلَدًا ءَامِنٗا﴾."
+          },
+          {
+            ref: "Surah Ibrahim (14:37)",
+            ar: "رَّبَّنَآ إِنِّيٓ أَسۡكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيۡرِ ذِي زَرۡعٍ عِندَ بَيۡتِكَ ٱلۡمُحَرَّمِ رَبَّنَا لِيُقِيمُواْ ٱلصَّلَوٰةَ فَٱجۡعَلۡ أَفۡـِٔدَةٗ مِّنَ ٱلنَّاسِ تَهۡوِيٓ إِلَيۡهِمۡ وَٱرۡزُقۡهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمۡ يَشۡكُرُونَ",
+            en: "Our Lord, I have settled some of my descendants in an uncultivated valley near Your sacred House, our Lord, that they may establish prayer. So make hearts among the people incline toward them and provide for them from the fruits that they might be grateful.",
+            how: "Two verses later Ibrahim prays for the family he left in the valley: make the hearts of people incline towards them.",
+            howAr: "وبعد آيتين يدعو إبراهيمُ لأهله الذين تركهم في الوادي: ﴿فَٱجۡعَلۡ أَفۡـِٔدَةٗ مِّنَ ٱلنَّاسِ تَهۡوِيٓ إِلَيۡهِمۡ﴾."
+          },
+          {
+            ref: "Surah Al-Anbiya (21:58)",
+            ar: "فَجَعَلَهُمۡ جُذَٰذًا إِلَّا كَبِيرٗا لَّهُمۡ لَعَلَّهُمۡ إِلَيۡهِ يَرۡجِعُونَ",
+            en: "So he made them into fragments, except a large one among them, that they might return to it [and question].",
+            how: "Al-Anbiya' shows the same man breaking the idols into pieces, all but the biggest — and still he feared them.",
+            howAr: "والأنبياءُ تُريك الرجلَ نفسه يكسّر الأصنام: ﴿فَجَعَلَهُمۡ جُذَٰذًا إِلَّا كَبِيرٗا لَّهُمۡ لَعَلَّهُمۡ إِلَيۡهِ يَرۡجِعُونَ﴾."
+          }
+        ],
+        ref: "Surah Ibrahim (14:35), read with 14:36-37, Al-Baqarah (2:126) and Al-Anbiya' (21:58)",
+        refAr: "سورة إبراهيم، الآية ٣٥، مع الآيتين ٣٦–٣٧ وسورة البقرة ١٢٦ وسورة الأنبياء ٥٨",
+        strength: "tafsir"
       }
     ]
   },
@@ -14598,6 +14849,13 @@ const TADABBUR = {
             en: "The mosques of Allah are only to be maintained by those who believe in Allah and the Last Day and establish prayer and give zakah and do not fear except Allah, for it is expected that those will be of the [rightly] guided.",
             how: "At-Tawbah says who truly keeps the mosques of Allah alive: whoever believes in Allah and the Last Day, establishes prayer, gives zakat, and fears none but Allah.",
             howAr: "التوبةُ تقول من يعمر مساجدَ الله حقًّا: ﴿إِنَّمَا يَعۡمُرُ مَسَٰجِدَ ٱللَّهِ مَنۡ ءَامَنَ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَلَمۡ يَخۡشَ إِلَّا ٱللَّهَۖ﴾."
+          },
+          {
+            ref: "Surah An-Nur (24:36)",
+            ar: "فِي بُيُوتٍ أَذِنَ ٱللَّهُ أَن تُرۡفَعَ وَيُذۡكَرَ فِيهَا ٱسۡمُهُۥ يُسَبِّحُ لَهُۥ فِيهَا بِٱلۡغُدُوِّ وَٱلۡأٓصَالِ",
+            en: "[Such niches are] in mosques which Allah has ordered to be raised and that His name be mentioned therein; exalting Him within them in the morning and the evenings",
+            how: "An-Nur describes those mosques: houses Allah has allowed to be raised, and His name to be remembered in them.",
+            howAr: "والنورُ تصف تلك المساجد: ﴿فِي بُيُوتٍ أَذِنَ ٱللَّهُ أَن تُرۡفَعَ وَيُذۡكَرَ فِيهَا ٱسۡمُهُۥ﴾."
           }
         ]
       }

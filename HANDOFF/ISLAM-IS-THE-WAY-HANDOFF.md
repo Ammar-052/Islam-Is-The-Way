@@ -8262,3 +8262,19 @@ functests → bump-version.sh → leakaudit on two new verse pages → commit/pu
   al-Wadud only 11:90 and 85:14; "rabbi zidni" only 20:114; "yastabdil
   qawman ghayrakum" only 9:39 and 47:38; mutual pleasure only 5:119, 9:100,
   58:22, 98:8; darkness never singular.
+
+## The Quran in Your Life — new sections (1 December 2026)
+
+The owner: "add more sections and more verses and more explanations in the
+page of how to live as what the Quran told you". Two areas no section
+covered were added: **hajj** (13 cards — the duty, the House, the three
+things left at home, 'Arafah without privilege, Safa and Marwah with Hajar,
+the ten days for those at home; al-Bukhari 1773, 1521, 1523, 4520, 3364,
+969; Muslim 1162) and **travel** (12 cards — the riding du'a, shortening
+the prayer as Allah's charity, the traveller's fast, travelling to look and
+learn, company on the road, coming home; Muslim 1342, 686; al-Bukhari 1081,
+2996, 2998, 1804). Registered in js/life/_index.js; `build-life-pages.py
+--set-counts` moved the home numbers to 884 verses in 34 areas.
+The builder's own typed-Quran test (four words in the Mushaf's order) caught
+33 Arabic retellings on the first run — the "what it says" field invites
+retelling the verse; write it in different words from the start.

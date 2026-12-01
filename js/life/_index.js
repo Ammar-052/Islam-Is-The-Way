@@ -13,7 +13,7 @@
 
   parts: [
     { title: "You and Allah", titleAr: "أنت والله",
-      sections: ["faith", "prayer", "repentance", "hardship"] },
+      sections: ["faith", "prayer", "hajj", "repentance", "hardship"] },
     { title: "You and yourself", titleAr: "أنت ونفسك",
       sections: ["self", "youth", "envy", "character", "tongue", "mind", "health", "time"] },
     { title: "You and your family", titleAr: "أنت وأهلك",
@@ -21,7 +21,7 @@
     { title: "You and other people", titleAr: "أنت والناس",
       sections: ["giving", "money", "work", "neighbours", "friends", "justice", "hurt", "weak", "differ"] },
     { title: "You and the world", titleAr: "أنت والعالم",
-      sections: ["community", "leadership", "nations", "earth", "hereafter"] }
+      sections: ["community", "leadership", "nations", "earth", "travel", "hereafter"] }
   ],
 
   whyTitle: "Why live by the Quran? In its own words",

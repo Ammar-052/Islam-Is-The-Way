@@ -76,7 +76,7 @@
       ex: ["On holiday in the mountains you take your children to see the layers in a rock face, and talk about how long it took to form and who formed it.",
            "Instead of spending the whole trip in shopping centres, you plan one day in a national park and reflect on what you see."],
       exAr: ["في عطلةٍ في الجبال تأخذ أولادك ليروا طبقاتِ صخرةٍ عالية، وتتحدّثون عن الزمن الذي استغرقه تكوّنها ومن كوّنها.",
-             "بدل أن تقضي الرحلةَ كلَّها في المراكز التجاريّة تخصّص يومًا لمحميّةٍ طبيعيّة، وتتأمّل ما ترى."] },
+             "بدل أن تقضي الرحلةَ كلَّها في المراكز التجاريّة تخصّص يومًا لمحميّةٍ طبيعيّة، وتنظر متفكّرًا فيما ترى."] },
 
     { v: "30:9",
       say: "Have they not travelled through the land and seen how those before them ended? They were stronger than these, they worked the land and built on it more than these have, and their messengers came to them with clear signs. Allah did not wrong them; they wronged themselves.",
@@ -110,7 +110,7 @@
 
     { v: "18:60-62",
       say: "Musa said to his young companion: I will not stop until I reach the meeting of the two seas, even if I travel for ages. When they had gone further, he said: bring us our meal — we have truly met with weariness on this journey of ours.",
-      sayAr: "قال موسى لخادمه الشابّ: لن أتوقّف عن السير حتى أصل إلى الموضع الذي يلتقي فيه البحران، ولو طال الزمن. فلمّا تجاوزا المكانَ قال له: أحضر طعامَنا، فقد أتعبتنا هذه الرحلة.",
+      sayAr: "قال موسى لخادمه الشابّ: لن أتوقّف عن السير حتى أصل إلى الموضع الذي يلتقي فيه البحران، ولو طال الزمن. فحين تجاوزا المكانَ قال له: أحضر طعامَنا، فقد أتعبتنا هذه الرحلة.",
       live: "Even a prophet travelling to learn took a companion, carried food, and admitted he was tired. Travel with good company, prepare for the road, and do not pretend you need no rest.",
       liveAr: "حتى النبيُّ المسافرُ ليتعلّم أخذ رفيقًا، وحمل طعامًا، واعترف بأنه متعب. فسافر مع رفقةٍ صالحة، واستعدّ للطريق، ولا تتظاهر بأنك لا تحتاج إلى راحة.",
       hadith: [{
@@ -126,7 +126,7 @@
 
     { v: "28:21-22",
       say: "Musa left the city afraid, watching around him, and prayed: my Lord, save me from the wrongdoing people. And when he turned his face towards Madyan he said: perhaps my Lord will guide me to the right road.",
-      sayAr: "خرج موسى من المدينة خائفًا يتلفّت، ودعا ربَّه أن يُنقذه من الظالمين. فلمّا اتّجه إلى أرض مدين رجا أن يدلّه ربُّه على الطريق القويم.",
+      sayAr: "خرج موسى من المدينة خائفًا يتلفّت، ودعا ربَّه أن يُنقذه من الظالمين. فحين اتّجه إلى أرض مدين رجا أن يدلّه ربُّه على الطريق القويم.",
       live: "Some journeys are not chosen: you leave because you have to, afraid and not knowing what is ahead. Begin them as Musa did, with two prayers — one for protection from what is behind you, one for guidance on the road ahead.",
       liveAr: "بعضُ الرحلات لا تُختار: تخرج لأنك مضطرّ، خائفًا لا تعرف ما أمامك. فابدأها كما بدأها موسى بدعاءين: واحدٍ للنجاة ممّا وراءك، وآخرَ للهداية في الطريق الذي أمامك.",
       ex: ["Your family has to leave its country because of war. On the first night in a strange city, you make Musa's two prayers together with your children.",

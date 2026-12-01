@@ -89,7 +89,7 @@
       liveAr: "ليس في المناسك مكانٌ خاصّ للوجهاء؛ فالجميعُ يقف حيث يقف الجميع. فاترك منصبَك واسمَ عائلتك ولقبَك عند حدود عرفات.",
       hadith: [{
         en: "'A'ishah said that Quraysh and those who followed their religion used to stay at Muzdalifah and call themselves al-Hums, while the rest of the Arabs stood at 'Arafat. When Islam came, Allah commanded His Prophet ﷺ to go to 'Arafat, stand there, and then depart from it.",
-        ar: "قالت عائشة: كانت قريشٌ ومن دان دينَها يقفون بالمزدلفة، وكانوا يُسمَّون الحُمس، وكان سائرُ العرب يقفون بعرفات. فلمّا جاء الإسلام أمر الله نبيَّه ﷺ أن يأتي عرفاتٍ فيقف بها ثم يفيض منها.",
+        ar: "قالت عائشة: كانت قريشٌ ومن دان دينَها يقفون بالمزدلفة، وكانوا يُسمَّون الحُمس، وكان سائرُ العرب يقفون بعرفات. فحين جاء الإسلام أمر الله نبيَّه ﷺ أن يأتي عرفاتٍ فيقف بها ثم يفيض منها.",
         src: "Sahih al-Bukhari 4520 — from 'A'ishah",
         srcAr: "صحيح البخاري ٤٥٢٠ — عن عائشة رضي الله عنها",
         s: "hadith" }],
@@ -115,7 +115,7 @@
       liveAr: "السعيُ يعيد خطواتِ أمٍّ تبحث عن ماءٍ لرضيعها. فكلُّ شوطٍ تكريمٌ لسعيٍ مع التوكّل على الله: سعت هي، ثم جاء الماء.",
       hadith: [{
         en: "Ibn Abbas related that when the water ran out and her son grew thirsty, Hajar climbed Safa looking for anyone, then ran across the valley to Marwah, and went back and forth seven times. The Prophet ﷺ said: that is why people walk between them. At the end of the seventh run she heard a voice — and the water of Zamzam came.",
-        ar: "روى ابنُ عبّاس أنّ هاجر لمّا نفد الماءُ وعطش ابنُها صعدت الصفا تنظر هل ترى أحدًا، ثم عبرت الوادي ساعيةً إلى المروة، وفعلت ذلك سبعَ مرّات. قال النبيّ ﷺ: فذلك سعيُ الناس بينهما. ثم سمعت صوتًا عند المروة في آخر شوط، فخرج ماءُ زمزم.",
+        ar: "روى ابنُ عبّاس أنّ هاجر حين نفد الماءُ وعطش ابنُها صعدت الصفا تنظر هل ترى أحدًا، ثم عبرت الوادي ساعيةً إلى المروة، وفعلت ذلك سبعَ مرّات. قال النبيّ ﷺ: فذلك سعيُ الناس بينهما. ثم سمعت صوتًا عند المروة في آخر شوط، فخرج ماءُ زمزم.",
         src: "Sahih al-Bukhari 3364 — from Ibn Abbas",
         srcAr: "صحيح البخاري ٣٣٦٤ — عن ابن عبّاس رضي الله عنهما",
         s: "hadith" }],
@@ -141,7 +141,7 @@
       liveAr: "دعاءُ إبراهيم لا يزال يُستجاب: قلوبُ الناس في أنحاء الأرض تشتاق إلى مكّة، وأسواقُها ملأى بثمار كلّ بلد. فإذا شعرت بذلك الشوق فأنت جزءٌ من إجابة دعاءٍ عمرُه آلافُ السنين.",
       hadith: [{
         en: "Ibn Abbas related that when Ibrahim left Hajar and her baby in the empty valley, she followed him asking why, and he did not turn back. Then she asked: has Allah commanded you this? He said yes. She said: then He will not abandon us. When he was out of their sight, Ibrahim faced the House, raised his hands, and made this prayer.",
-        ar: "روى ابنُ عبّاس أنّ إبراهيم لمّا ترك هاجرَ ورضيعَها في الوادي الخالي تبعته تسأله، فلم يلتفت إليها، فقالت: آللهُ أمرك بهذا؟ قال: نعم. قالت: إذن لا يضيّعنا. فلمّا غاب عنهم استقبل البيتَ ورفع يديه ودعا بهذا الدعاء.",
+        ar: "روى ابنُ عبّاس أنّ إبراهيم حين ترك هاجرَ ورضيعَها في الوادي الخالي تبعته تسأله، فلم يلتفت إليها، فقالت: آللهُ أمرك بهذا؟ قال: نعم. قالت: إذن لا يضيّعنا. فحين غاب عنهم استقبل البيتَ ورفع يديه ودعا بهذا الدعاء.",
         src: "Sahih al-Bukhari 3364 — from Ibn Abbas",
         srcAr: "صحيح البخاري ٣٣٦٤ — عن ابن عبّاس رضي الله عنهما",
         s: "hadith" }],

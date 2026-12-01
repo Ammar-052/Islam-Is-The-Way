@@ -8220,6 +8220,9 @@ the home count 578 → 666, runs counted in full):**
     at; al-Bukhari 4750, 1303, 4717, 5749, 4563; Muslim 2676). runcuts flags
     a one-word cut of a particle (﴿مِنَ﴾) as "ends on a joining word" — cut
     the particle with the word after it instead.
+15. 2:184, 3:170, 14:35, 24:36, 28:16, 35:10, 51:17, 57:23 (all already
+    pointed at; al-Bukhari 4505/4507 — Ibn Abbas and Salamah differ on the
+    ransom, so 2:184 is ikhtilaf — 2817, 834, 1145; Muslim 671, 2664)
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith
@@ -8306,3 +8309,15 @@ was checked unused anywhere in js/life first (scratchpad `lifeused.py s:a`
 reads every section's v ranges); `life_add.py` appends cards in the
 hand-written layout. The builder also refuses Quran words inside «» (two
 words were enough: «أهل البيت», «مع سليمان») — «» is for hadith only.
+
+Then, the same day: Friends 10→15 (6:68, 6:70, 52:25-28, 7:43, 70:10-11);
+Envy 11→17 (12:67, 68:51-52, 2:109, 3:120, 2:90, 2:212); Youth 12→18
+(85:4-8, 12:22, 4:6, 24:59, 2:249, 40:67); Work 13→19 (23:51, 56:63-64,
+62:11, 9:24, 35:29-30, 16:14); Weak 12→18 (4:127, 59:8, 36:47, 9:91,
+16:70, 69:33-34) — home 939 verses in 34 areas. The scripts are in
+tools/tadabbur/life_*2.py. Friends' Abu Dawud 4833 line now says "graded
+Strong" (rule 3); other English "graded hasan" lines remain elsewhere on the
+site and were left for a separate task.
+**Trap:** chaining tests with `| tail -1` hides a failure — one functest
+failed once mid-build and the commit went ahead; it passed on every rerun,
+but read the test lines before committing.

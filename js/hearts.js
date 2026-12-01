@@ -256,7 +256,7 @@ const HEARTS = {
           proofAr: "مَنْ أَصْبَحَ مِنْكُمْ آمِنًا فِي سِرْبِهِ، مُعَافًى فِي جَسَدِهِ، عِنْدَهُ قُوتُ يَوْمِهِ، فَكَأَنَّمَا حِيزَتْ لَهُ الدُّنْيَا",
           ref: "Jami' at-Tirmidhi, Chapters on Zuhd, Hadith 2346",
           refAr: "جامع الترمذي، أبواب الزهد، حديث ٢٣٤٦",
-          strength: "Outside the two Sahihs — narrated by at-Tirmidhi, who graded it hasan gharib; graded hasan by later scholars",
+          strength: "Outside the two Sahihs — narrated by at-Tirmidhi, who graded it Strong but singly narrated (gharib); graded Strong by later scholars",
           strengthAr: "خارج الصحيحين — رواه الترمذي وقال: حسن غريب، وحسّنه من بعده",
           extraProof: "Richness is not in the abundance of possessions. Richness is the richness of the soul.",
           extraProofAr: "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ",

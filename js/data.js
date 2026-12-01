@@ -2560,7 +2560,7 @@ const HADITHS = [
     topic: "Oppression",
     title: "Bribery — both hands are named",
     titleAr: "الرشوة — وقد سُمّيت اليدان",
-    strength: "Outside the two Sahihs — narrated by at-Tirmidhi, who graded it hasan sahih", strengthAr: "خارج الصحيحين — رواه الترمذي وقال: حسنٌ صحيح",
+    strength: "Outside the two Sahihs — narrated by at-Tirmidhi, who graded it Sahih (sound)", strengthAr: "خارج الصحيحين — رواه الترمذي وقال: حسنٌ صحيح",
     explain: "Two people are cursed, not one — which answers the excuse everybody in our countries has ready: \"I didn't want to, that is just how things work here.\" The giver is named as well as the taker. The scholars do discuss the man who can obtain a right that is genuinely HIS by no other means, and many hold the sin then falls on the taker alone — but that is a narrow exception for something you already own, not for jumping a queue, winning a contract or getting a grade.",
     explainAr: "لُعن اثنان لا واحد — وفي هذا جوابُ العذر المُعدّ في بلادنا: «لم أُرد ذلك، ولكن هكذا تجري الأمور». فسُمّي الدافعُ كما سُمّي الآخذ. وقد بحث أهلُ العلم حالَ من لا يصل إلى حقٍّ هو حقُّه إلا بذلك، وذهب كثيرون إلى أنّ الإثم عندها على الآخذ وحده — وهو استثناءٌ ضيّقٌ في حقٍّ تملكه، لا في تقدّمٍ على صفٍّ ولا ظفرٍ بعقدٍ ولا درجةٍ في امتحان.",
     keys: ["bribery","bribe","baksheesh","backhander","kickback","under the table","is a bribe haram","corruption","wasta",
@@ -2916,7 +2916,7 @@ const COURSES = [
     includes: [
       "Book-by-book study of Sahih al-Bukhari and Sahih Muslim",
       "Context and story behind each hadith (Asbab al-Wurud)",
-      "Hadith authentication methodology — Sahih, Hasan, Da'if explained",
+      "Hadith authentication methodology — Sahih, Strong, Da'if explained",
       "Chains of narration (Isnad) and narrator criticism ('Ilm ar-Rijal)",
       "Explanation of hadith rulings and how scholars derive Fiqh from them",
       "Simplified vs. advanced explanation modes",

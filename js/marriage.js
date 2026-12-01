@@ -43,7 +43,8 @@
    that al-Layth's mursal version is more likely, and that
    al-Bukhari did not consider that wording preserved. So this
    file cites 1085 instead, the Abu Hatim al-Muzani wording that
-   at-Tirmidhi graded hasan gharib, and says which is which.
+   at-Tirmidhi graded Strong but singly narrated (gharib), and
+   says which is which.
 
    Likewise "the most hated permitted thing to Allah is divorce"
    is outside the two Sahihs, its chain is criticised, and the
@@ -90,7 +91,7 @@ const MARRIAGE = {
           extraProofAr: "إِذَا جَاءَكُمْ مَنْ تَرْضَوْنَ دِينَهُ وَخُلُقَهُ فَأَنْكِحُوهُ، إِلَّا تَفْعَلُوا تَكُنْ فِتْنَةٌ فِي الْأَرْضِ وَفَسَادٌ",
           extraRef: "Jami' at-Tirmidhi, Book of Marriage, Hadith 1085",
           extraRefAr: "جامع الترمذي، كتاب النكاح، حديث ١٠٨٥",
-          note: "A note on that second hadith, because it is nearly always quoted from the wrong place. The familiar wording is at-Tirmidhi 1084 — and at-Tirmidhi himself records that its narrator was contradicted, that al-Layth's mursal version is the more likely one, and that al-Bukhari did not consider that wording preserved. The wording quoted here is 1085, from Abu Hatim al-Muzani, which at-Tirmidhi graded hasan gharib.",
+          note: "A note on that second hadith, because it is nearly always quoted from the wrong place. The familiar wording is at-Tirmidhi 1084 — and at-Tirmidhi himself records that its narrator was contradicted, that al-Layth's mursal version is the more likely one, and that al-Bukhari did not consider that wording preserved. The wording quoted here is 1085, from Abu Hatim al-Muzani, which at-Tirmidhi graded Strong but singly narrated (gharib).",
           noteAr: "تنبيهٌ في الحديث الثاني، فإنه يكاد لا يُنقل إلا من الموضع الخطأ: فاللفظُ المشهور هو عند الترمذي (١٠٨٤)، وقد ذكر الترمذيُّ نفسُه أنّ راويه خُولف، وأنّ رواية الليث المرسلة أشبه، وأنّ البخاريّ لم يعدّ ذلك اللفظ محفوظًا. واللفظُ المذكور هنا هو (١٠٨٥) من حديث أبي حاتم المزنيّ، وقال فيه الترمذي: حسنٌ غريب.",
           keys: ["how to choose a wife", "how to choose a husband", "marriage criteria", "what to look for in a spouse", "should i marry him", "proposal", "khitbah", "family said no", "he is poor",
                  "كيف أختار زوجة", "كيف أختار زوجا", "معايير الزواج", "صفات الزوج", "أتزوجه", "الخطبة", "أهلي رفضوا", "هو فقير"]
@@ -191,7 +192,7 @@ const MARRIAGE = {
           strengthAr: "صحيح — رواه البخاري",
           extraProof: "Reconciliation is permissible between Muslims, except a reconciliation that makes the forbidden lawful or the lawful forbidden. And the Muslims are bound by their conditions, except a condition that makes the forbidden lawful or the lawful forbidden.",
           extraProofAr: "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلَّا صُلْحًا حَرَّمَ حَلَالًا أَوْ أَحَلَّ حَرَامًا، وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلَّا شَرْطًا حَرَّمَ حَلَالًا أَوْ أَحَلَّ حَرَامًا",
-          extraRef: "Jami' at-Tirmidhi, Book of Judgements, Hadith 1352 — graded hasan sahih by at-Tirmidhi",
+          extraRef: "Jami' at-Tirmidhi, Book of Judgements, Hadith 1352 — graded Sahih (sound) by at-Tirmidhi",
           extraRefAr: "جامع الترمذي، كتاب الأحكام، حديث ١٣٥٢ — قال الترمذي: حسنٌ صحيح",
           note: "Two practical notes. Say it before the contract, not after — afterwards it is a request, not a condition. And write it down: 2:282 orders a debt of any size to be written, and a marriage is a heavier undertaking than a debt.",
           noteAr: "وتنبيهان عمليّان: أن يُقال قبل العقد لا بعده، فإنه بعده طلبٌ لا شرط. وأن يُكتب: فقد أمر الله بكتابة الدَّين على قلّته وكثرته [البقرة ٢:٢٨٢]، والنكاحُ أثقل من الدَّين.",

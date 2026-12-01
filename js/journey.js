@@ -309,13 +309,13 @@ const JOURNEY = [
       en: "The Prophet ﷺ said: <em>“How can I be at ease when the one with the Horn has put the Horn to his mouth, inclined his forehead and is listening, waiting to be commanded to blow?”</em> The Companions said: what shall we say? He said: <em>“Say: Allah is sufficient for us, and the best Disposer of affairs. Upon Allah we rely.”</em>",
       ar: "قال النبيُّ ﷺ: «كيف أنعم وصاحب القرن قد التقم القرن وحنى جبهته وأصغى سمعه ينتظر أن يُؤمر فينفخ؟» قالوا: كيف نقول؟ قال: «قولوا: حسبنا الله ونعم الوكيل، على الله توكّلنا».",
       ref: "Jami at-Tirmidhi, Hadith 2431 — from Abu Sa'id al-Khudri",
-      strength: "Strong — graded hasan by at-Tirmidhi and authenticated by al-Albani" },
+      strength: "Strong — graded Strong by at-Tirmidhi and authenticated by al-Albani" },
     { h: "The Horn itself",
       hAr: "الصور نفسه",
       en: "The Prophet ﷺ was asked what the Sur is, and said: <em>“A horn that is blown into.”</em> In another report, describing its size: <em>“By the One in whose hand is my soul, the circumference of its opening is like the breadth of the heavens and the earth.”</em>",
       ar: "سُئل النبيُّ ﷺ عن الصور فقال: «قرنٌ يُنفخ فيه». وفي وصف عِظَمه: «والذي نفسي بيده، إنّ عِظَم دارته لكعَرض السماوات والأرض».",
       ref: "Sunan Abu Dawud 4742 and Jami at-Tirmidhi 2430 (\"a horn that is blown into\"); the description of its size is in the sunan collections",
-      strength: "The first is hasan/sahih — authenticated by al-Albani. The wording about its size is a supporting narration, weaker than the first" }
+      strength: "The first is Sahih (sound) — authenticated by al-Albani. The wording about its size is a supporting narration, weaker than the first" }
   ],
   plain: {
     lead: "Three plain facts, before anything dramatic happens.",
@@ -653,7 +653,7 @@ const JOURNEY = [
       en: "The Prophet ﷺ said: <em>“The first thing the servant will be held to account for on the Day of Resurrection is his prayer. If it is sound, he has succeeded and prospered. And if it is corrupt, he has failed and lost.</em>\n\n<em>“And if anything of his obligatory prayer is deficient, the Lord عز وجل says: look — does My servant have any voluntary prayers? — and the deficiency in the obligatory is completed from them. Then the rest of his deeds are dealt with in that way.”</em>",
       ar: "قال النبيُّ ﷺ: «إنّ أوّل ما يُحاسب به العبد يوم القيامة من عمله صلاتُه؛ فإن صلَحت فقد أفلح وأنجح، وإن فسدت فقد خاب وخسر.\n\nفإن انتقص من فريضته شيء قال الربّ عزّ وجلّ: انظروا هل لعبدي من تطوّع؟ فيُكمَّل بها ما انتقص من الفريضة. ثمّ يكون سائر عمله على ذلك».",
       ref: "Jami at-Tirmidhi, Hadith 413; Sunan Abu Dawud 864; Sunan an-Nasa'i 465 — from Abu Hurayrah",
-      strength: "Sahih — authenticated by al-Albani; at-Tirmidhi graded it hasan" }
+      strength: "Sahih — authenticated by al-Albani; at-Tirmidhi graded it Strong" }
   ],
   plain: {
     lead: "If you take one thing away from this page, take this one — because it is the thing you can act on <strong>tonight</strong>.",

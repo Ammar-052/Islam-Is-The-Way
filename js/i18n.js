@@ -59,8 +59,8 @@ const AR = {
   "Or browse by subject": "أو تصفَّح بحسب الموضوع",
   "The doors above start from you, or from something worth reading. These are arranged by what the material is.": "الأبوابُ فوق تبدأ منك، أو ممّا يستحقّ القراءة؛ وهذه مرتّبةٌ بحسب مادّتها.",
   "The Holy Quran": "القرآن الكريم",
-  "All 114 surahs with Arabic text, English translation, and 16 reciters to choose from. Every verse carries its page in the 604-page Madani Mushaf, and 682 verses — at least two in every surah — open into a full explanation of why they are worded as they are.":
-    "جميع السور الـ114 بالنص العربي والترجمة الإنجليزية، مع ستة عشر قارئًا تختار بينهم. وكل آية مقرونة بصفحتها في المصحف المدني ذي الأربع والستمائة صفحة، وستّمئة واثنتان وثمانون آية — في كلّ سورةٍ منها آيتان فأكثر — تُفتح على شرحٍ كاملٍ لسبب ورودها بهذا اللفظ.",
+  "All 114 surahs with Arabic text, English translation, and 16 reciters to choose from. Every verse carries its page in the 604-page Madani Mushaf, and 690 verses — at least two in every surah — open into a full explanation of why they are worded as they are.":
+    "جميع السور الـ114 بالنص العربي والترجمة الإنجليزية، مع ستة عشر قارئًا تختار بينهم. وكل آية مقرونة بصفحتها في المصحف المدني ذي الأربع والستمائة صفحة، وستّمئة وتسعون آية — في كلّ سورةٍ منها آيتان فأكثر — تُفتح على شرحٍ كاملٍ لسبب ورودها بهذا اللفظ.",
   "Hadith Collection": "مجموعة الأحاديث",
   "Complete Sahih al-Bukhari and Sahih Muslim — 15,000+ hadith in Arabic and English, plus 43 chosen ones. Every grading names the scholar behind it.":
     "صحيح البخاري وصحيح مسلم كاملين — أكثر من 15,000 حديث بالعربية والإنجليزية، ومعها ثلاثة وأربعون حديثًا مختارًا. وكل درجةٍ مذكورٌ معها اسم من صحّحها.",
@@ -612,7 +612,7 @@ const AR = {
     "الحديث نفسه؛ والآيتان: سورة الأعراف ٧:٤٠ وسورة الحج ٢٢:٣١",
   "The hadith of al-Bara ibn Azib — Musnad Ahmad 18534, Sunan Abu Dawud 4753; the questioning is also in Sahih al-Bukhari, Book of Funerals, Hadith 1338":
     "حديث البراء بن عازب — مسند أحمد ١٨٥٣٤، سنن أبي داود ٤٧٥٣؛ والسؤال في صحيح البخاري أيضًا، كتاب الجنائز، حديث ١٣٣٨",
-  "Strong — graded hasan by at-Tirmidhi and authenticated by al-Albani":
+  "Strong — graded Strong by at-Tirmidhi and authenticated by al-Albani":
     "قويّ — حسّنه الترمذيّ وصحّحه الألبانيّ",
   "Sunan Abu Dawud 4742 and Jami at-Tirmidhi 2430 (\"a horn that is blown into\"); the description of its size is in the sunan collections":
     "سنن أبي داود ٤٧٤٢ وجامع الترمذي ٢٤٣٠ («قرنٌ يُنفخ فيه»)؛ ووصف عِظَمه في كتب السنن",
@@ -1034,11 +1034,11 @@ const AR_PARTS = [
   ["The report about it being made light is authenticated by al-Albani", "وحديث التخفيف صححه الألبانيّ"],
   ["The hadith is authenticated by al-Albani", "والحديث صححه الألبانيّ"],
   ["authenticated by al-Albani", "صححه الألبانيّ"],
-  ["graded hasan by at-Tirmidhi", "حسّنه الترمذيّ"],
-  ["at-Tirmidhi graded it hasan", "حسّنه الترمذيّ"],
+  ["graded Strong by at-Tirmidhi", "حسّنه الترمذيّ"],
+  ["at-Tirmidhi graded it Strong", "حسّنه الترمذيّ"],
   ["the Muslim hadith is Sahih", "وحديث مسلمٍ صحيح"],
-  ["The first is hasan/sahih", "الأوّل حسنٌ صحيح"],
-  ["The wording about its size", "واللفظ الذي في عِظَمه"],
+  ["The first is Sahih (sound)", "الأوّل حسنٌ صحيح"],
+  ["The wording about its size is", "واللفظ الذي في عِظَمه"],
   ["The first is Sahih", "الأوّل صحيح"],
   ["the description of his eye is in", "ووصف عينه في"],
   ["the angels guarding Madinah in", "وحراسة الملائكة للمدينة في"],

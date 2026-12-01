@@ -8210,6 +8210,10 @@ the home count 578 → 666, runs counted in full):**
     Finding the next candidates: cover.py's read() gives every link; the
     targets not in `covers` are the unexplained verses already pointed at
     (178 before set 13).
+14. 3:38, 12:18, 12:84, 17:78, 17:82, 21:69, 33:41, 93:4 (all already pointed
+    at; al-Bukhari 4750, 1303, 4717, 5749, 4563; Muslim 2676). runcuts flags
+    a one-word cut of a particle (﴿مِنَ﴾) as "ends on a joining word" — cut
+    the particle with the word after it instead.
 
 Set 1 was chosen from verses that explained entries already pointed at
 (one-way); the rest are well-known verses with no explanation. Every hadith

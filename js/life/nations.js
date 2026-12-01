@@ -372,7 +372,7 @@
       hadith: [{
         en: "The Prophet ﷺ said: “Whoever wakes up safe in his home, healthy in his body, and has his food for the day, it is as if the whole world has been gathered for him.”",
         ar: "قال النبي ﷺ: «من أصبح منكم آمنًا في سربه، معافًى في جسده، عنده قوت يومه، فكأنّما حِيزت له الدنيا».",
-        src: "Jami' at-Tirmidhi 2346 — outside the two Sahihs, graded hasan (good) by al-Albani",
+        src: "Jami' at-Tirmidhi 2346 — outside the two Sahihs, graded Strong by al-Albani",
         srcAr: "جامع الترمذي ٢٣٤٦ — خارج الصحيحين، حسّنه الألباني",
         s: "hadith" }] },
     { v: "89:6-14",

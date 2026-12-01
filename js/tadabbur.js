@@ -607,6 +607,13 @@ const TADABBUR = {
             en: "Unquestionably, by the remembrance of Allah hearts are assured",
             how: "This is what the remembrance DOES once it is answered. Al-Baqarah gives the exchange; Ar-Ra'd gives what the exchange settles inside a person.",
             howAr: "وهذا ما يفعله الذكرُ إذا استُجيب. ففي البقرة المعاوضة، وفي الرعد ما تستقرّ به النفس منها."
+          },
+          {
+            ref: "Surah Al-Ahzab (33:41)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرٗا كَثِيرٗا",
+            en: "O you who have believed, remember Allah with much remembrance",
+            how: "Al-Ahzab gives the amount: O you who believe, remember Allah with much remembrance.",
+            howAr: "والأحزابُ تذكر المقدار: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرٗا كَثِيرٗا﴾."
           }
         ],
         ref: "Surah Al-Baqarah (2:152) · The qudsi narration: Sahih al-Bukhari 7405 and Sahih Muslim — Abu Hurairah",
@@ -2976,6 +2983,13 @@ const TADABBUR = {
             en: "So he watered [their flocks] for them; then he went back to the shade and said, \"My Lord, indeed I am, for whatever good You would send down to me, in need.\"",
             how: "Zakariyya names his weakness before he asks; Musa, alone in the shade at Madyan, names his need the same way: my Lord, I am in need of whatever good You send down to me.",
             howAr: "زكريّا يذكر ضعفَه قبل أن يسأل، وموسى وحيدًا في ظلّ مدين يذكر حاجتَه بالطريقة نفسها: ﴿رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرٖ فَقِيرٞ﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:38)",
+            ar: "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+            en: "At that, Zechariah called upon his Lord, saying, \"My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.\"",
+            how: "Al 'Imran gives the moment of this prayer: Zakariyya saw Maryam's provision and called there and then — my Lord, grant me from Yourself good offspring.",
+            howAr: "آلُ عمران تذكر لحظةَ هذا الدعاء: رأى زكريّا رزقَ مريم فدعا في الحال: ﴿رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ﴾."
           }
         ]
       }
@@ -3377,6 +3391,33 @@ const TADABBUR = {
         ref: "Surah Al-Anbiya (21:89), read with 21:90 and Maryam (19:4-5)",
         refAr: "سورة الأنبياء، الآية ٨٩، مع الآية ٩٠ وسورة مريم ٤–٥",
         strength: "quran"
+      },
+      {
+        n: 69,
+        ar: "قُلۡنَا يَٰنَارُ كُونِي بَرۡدٗا وَسَلَٰمًا عَلَىٰٓ إِبۡرَٰهِيمَ",
+        why: "We said: O fire, be coolness and safety for Ibrahim. The fire was told, by its Creator, to stop being what it is. The commentators, among them Ibn Abbas, said that had He said only 'be cool', without 'and safety', the cold itself would have harmed him.\n\nIbn Abbas said: 'Allah is enough for us, and He is the best to rely on' — Ibrahim said it when he was thrown into the fire, and Muhammad ﷺ said it when the believers were warned that an army had gathered against them (al-Bukhari 4563). The same sentence cooled a fire and turned an army away (3:173-174).\n\nThe causes are His servants: fire burns because He made it burn, and it stopped because He told it to.",
+        whyAr: "﴿قُلۡنَا يَٰنَارُ كُونِي بَرۡدٗا وَسَلَٰمًا عَلَىٰٓ إِبۡرَٰهِيمَ﴾. فالنارُ أُمرت، من خالقها، أن تكفّ عن طبيعتها. وقال المفسّرون، ومنهم ابنُ عبّاس، إنّه لو لم يقل ﴿وَسَلَٰمًا﴾ لآذاه بردُها.\n\nوقال ابنُ عبّاس إنّ ﴿حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾ «قَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلاَمُ حِينَ أُلْقِيَ فِي النَّارِ»، وقالها محمّدٌ ﷺ حين أُنذر المؤمنون بأنّ العدوّ احتشد لهم (البخاري ٤٥٦٣). فالجملةُ نفسها بردت بها نار، وانصرف بها جيش.\n\nوالأسبابُ عبيدٌ لله: النارُ تحرق لأنّه جعلها تحرق، وكفّت لأنّه أمرها أن تكفّ.",
+        plain: "The fire was told by its Creator to stop being what it is — cool, and safe, for had He said only 'cool', the cold would have harmed him. Ibrahim had said 'Allah is enough for us' as he was thrown in (al-Bukhari 4563). Causes work only by His command.",
+        plainAr: "أمر الخالقُ النارَ أن تكفّ عن طبيعتها: بردًا وسلامًا، فلو قال بردًا فقط لآذاه البرد. وكان إبراهيم قد قال، وهم يقذفونه في النار، إنّ الله كافيه، وهو خيرُ من يُعتمد عليه (البخاري ٤٥٦٣). فالأسبابُ لا تعمل إلا بأمره.",
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:173)",
+            ar: "ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ",
+            en: "Those to whom hypocrites said, \"Indeed, the people have gathered against you, so fear them.\" But it [merely] increased them in faith, and they said, \"Sufficient for us is Allah, and [He is] the best Disposer of affairs.\"",
+            how: "Al 'Imran gives the sentence Ibrahim said in the fire, said again by the believers when an army gathered: Allah is enough for us, and He is the best to rely on.",
+            howAr: "آلُ عمران تذكر الجملةَ التي قالها إبراهيمُ في النار، وقالها المؤمنون حين احتشد لهم العدوّ: ﴿حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾."
+          },
+          {
+            ref: "Surah As-Saffat (37:97-98)",
+            ar: "قَالُواْ ٱبۡنُواْ لَهُۥ بُنۡيَٰنٗا فَأَلۡقُوهُ فِي ٱلۡجَحِيمِ ۝ فَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَسۡفَلِينَ",
+            en: "They said, \"Construct for him a furnace and throw him into the burning fire.\" And they intended for him a plan, but We made them the most debased.",
+            how: "As-Saffat tells the plot from the other side: they wanted a scheme against him, and We made them the lowest.",
+            howAr: "والصافّاتُ تحكي المكيدةَ من الجهة الأخرى: ﴿فَأَرَادُواْ بِهِۦ كَيۡدٗا فَجَعَلۡنَٰهُمُ ٱلۡأَسۡفَلِينَ﴾."
+          }
+        ],
+        ref: "Surah Al-Anbiya' (21:69), read with Al 'Imran (3:173) and As-Saffat (37:97-98); 'and safety': Tafsir Ibn Kathir on 21:69; Ibrahim's words in the fire: Sahih al-Bukhari 4563, from Ibn Abbas",
+        refAr: "سورة الأنبياء، الآية ٦٩، مع سورة آل عمران ١٧٣ وسورة الصافّات ٩٧–٩٨. وتفسيرُ «السلام» هنا: تفسير ابن كثير عند الآية. وقولُ إبراهيم في النار: صحيح البخاري ٤٥٦٣، عن ابن عبّاس رضي الله عنهما",
+        strength: "hadith"
       }
     ]
   },
@@ -5278,6 +5319,40 @@ const TADABBUR = {
         ],
         ref: "Surah Al 'Imran (3:175), read with 3:173-174 and An-Nisa (4:76); the two readings of 'frightens of his allies': Tafsir al-Qurtubi on 3:175",
         refAr: "سورة آل عمران، الآية ١٧٥، مع الآيتين ١٧٣–١٧٤ وسورة النساء ٧٦؛ والقولان في تخويف الأولياء: تفسير القرطبيّ عند الآية",
+        strength: "tafsir"
+      },
+      {
+        n: 38,
+        ar: "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+        why: "There and then Zakariyya called on his Lord: my Lord, grant me from Yourself good offspring — You hear every prayer. 'There' (hunalika) points back to what he had just seen: every time he went in to Maryam's place of prayer he found provision with her, and when he asked where it came from she said: it is from Allah; Allah provides for whom He wills without measure (3:37).\n\nThe commentators said he found summer fruit with her in winter and winter fruit in summer. An old man with a barren wife saw gifts arriving out of their season, understood that Allah's giving is not bound by the usual causes, and asked at once, in the same place.\n\nMaryam's surah tells the same prayer from inside: my Lord, my bones have weakened and my head is white with age — and never, my Lord, have I been disappointed in calling on You (19:4). He asked min ladunka, 'from Yourself': from what is with Allah, not from what the means allow.",
+        whyAr: "﴿هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ﴾. و﴿هُنَالِكَ﴾ تشير إلى ما رآه لتوّه: كان كلّما زار مريمَ في مكان عبادتها رأى عندها طعامًا، فسألها من أين هذا، فقالت: ﴿هُوَ مِنۡ عِندِ ٱللَّهِۖ إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ﴾.\n\nقال المفسّرون إنه كان يجد عندها فاكهةَ الصيف في الشتاء، وفاكهةَ الشتاء في الصيف. فشيخٌ كبير وامرأتُه عاقر رأى عطاءً يأتي في غير أوانه، ففهم أنّ عطاء الله لا يتقيّد بالأسباب المعتادة، فدعا في الحال، وفي المكان نفسه.\n\nوسورةُ مريم تحكي الدعاءَ نفسه من داخله: ﴿رَبِّ إِنِّي وَهَنَ ٱلۡعَظۡمُ مِنِّي وَٱشۡتَعَلَ ٱلرَّأۡسُ شَيۡبٗا وَلَمۡ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيّٗا﴾. وسأل ربَّه ﴿مِن لَّدُنكَ﴾: ممّا عند الله، لا ممّا تسمح به الأسباب.",
+        plain: "Zakariyya saw Maryam given fruit out of its season — Allah provides without measure — and prayed there and then, old as he was, for a child 'from Yourself': from what is with Allah, not from what the means allow.",
+        plainAr: "رأى زكريّا مريمَ يأتيها الرزقُ في غير أوانه، فدعا في المكان نفسه، على كبر سنّه، أن يهبه الله ولدًا من عنده: ممّا عند الله، لا ممّا تسمح به الأسباب.",
+        links: [
+          {
+            ref: "Surah Al-Anbiya (21:89)",
+            ar: "وَزَكَرِيَّآ إِذۡ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ",
+            en: "And [mention] Zechariah, when he called to his Lord, \"My Lord, do not leave me alone [with no heir], while you are the best of inheritors.\"",
+            how: "Al-Anbiya' gives the same prayer with its other half: my Lord, do not leave me alone — and You are the best of inheritors.",
+            howAr: "الأنبياءُ تذكر الدعاءَ نفسه بنصفه الآخر: ﴿رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ﴾."
+          },
+          {
+            ref: "Surah Maryam (19:4)",
+            ar: "قَالَ رَبِّ إِنِّي وَهَنَ ٱلۡعَظۡمُ مِنِّي وَٱشۡتَعَلَ ٱلرَّأۡسُ شَيۡبٗا وَلَمۡ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيّٗا",
+            en: "He said, \"My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy.",
+            how: "Maryam tells the prayer from inside: my bones have weakened, my head is white — and never, my Lord, have I been disappointed in calling on You.",
+            howAr: "مريمُ تحكي الدعاءَ من داخله: ﴿وَلَمۡ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيّٗا﴾."
+          },
+          {
+            ref: "Surah Ali 'Imran (3:37)",
+            ar: "فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَنٖ وَأَنۢبَتَهَا نَبَاتًا حَسَنٗا وَكَفَّلَهَا زَكَرِيَّاۖ كُلَّمَا دَخَلَ عَلَيۡهَا زَكَرِيَّا ٱلۡمِحۡرَابَ وَجَدَ عِندَهَا رِزۡقٗاۖ قَالَ يَٰمَرۡيَمُ أَنَّىٰ لَكِ هَٰذَاۖ قَالَتۡ هُوَ مِنۡ عِندِ ٱللَّهِۖ إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ",
+            en: "So her Lord accepted her with good acceptance and caused her to grow in a good manner and put her in the care of Zechariah. Every time Zechariah entered upon her in the prayer chamber, he found with her provision. He said, \"O Mary, from where is this [coming] to you?\" She said, \"It is from Allah. Indeed, Allah provides for whom He wills without account.\"",
+            how: "The verse before shows what moved him to pray: Maryam's provision — it is from Allah; Allah provides for whom He wills without measure.",
+            howAr: "والآيةُ التي قبلها تُريك ما حرّكه إلى الدعاء: ﴿هُوَ مِنۡ عِندِ ٱللَّهِۖ إِنَّ ٱللَّهَ يَرۡزُقُ مَن يَشَآءُ بِغَيۡرِ حِسَابٍ﴾."
+          }
+        ],
+        ref: "Surah Al 'Imran (3:38), read with 3:37, Maryam (19:4) and Al-Anbiya' (21:89); fruit out of season: Tafsir Ibn Kathir on 3:37",
+        refAr: "سورة آل عمران، الآية ٣٨، مع الآية ٣٧ وسورة مريم ٤ وسورة الأنبياء ٨٩؛ وفاكهةُ غير أوانها: تفسير ابن كثير عند الآية ٣٧",
         strength: "tafsir"
       }
     ]
@@ -9635,7 +9710,7 @@ const TADABBUR = {
             howAr: "النورُ تطلب من أبي بكر أن يعفو ويصفح عن قريبٍ أساء إلى أهله، والتغابنُ تطلب الشيءَ نفسَه من رجلٍ منعه أهلُه هو — وتزيد فعلًا ثالثًا: المغفرة."
           }
         ],
-        ref: "Surah At-Taghabun (64:14); Ibn Abbas on its occasion: at-Tirmidhi 3317 — outside the two Sahihs, graded hasan (good) by al-Albani",
+        ref: "Surah At-Taghabun (64:14); Ibn Abbas on its occasion: at-Tirmidhi 3317 — outside the two Sahihs, graded Strong by al-Albani",
         refAr: "سورة التغابن، الآية ١٤؛ وقولُ ابن عبّاس في سبب نزولها: الترمذي ٣٣١٧ — خارج الصحيحين، حسّنه الألباني",
         strength: "hadith"
       }
@@ -10307,7 +10382,14 @@ const TADABBUR = {
           en: "“And when I am ill, it is He who cures me”",
           how: "The other healing, said by Ibrahim about his body — and said with a care worth copying: “and when I FALL ILL, He cures me.” He attributes the sickness to himself and the cure to Allah. Read beside this verse, the two make one claim: the cure of the chest and the cure of the body come from the same place.",
           howAr: "الشفاءُ الآخر، قاله إبراهيمُ في بدنه — وقاله بأدبٍ يستحقّ أن يُقتدى به: ﴿وَإِذَا مَرِضۡتُ فَهُوَ يَشۡفِينِ﴾، فنسب المرض إلى نفسه والشفاء إلى الله. وإذا قُرئ مع هذه الآية اجتمع منهما خبرٌ واحد: أنّ شفاء الصدر وشفاء البدن من موضعٍ واحد."
-        }
+        },
+          {
+            ref: "Surah Al-Isra (17:82)",
+            ar: "وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا",
+            en: "And We send down of the Qur'an that which is healing and mercy for the believers, but it does not increase the wrongdoers except in loss.",
+            how: "Al-Isra' says the same of the Quran, and adds the other side: healing and mercy for the believers — and only loss for the wrongdoers.",
+            howAr: "والإسراءُ تقول الشيءَ نفسه عن القرآن، وتذكر الجهةَ الأخرى: ﴿وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ﴾."
+          }
         ],
         ref: "Surah Yunus (10:57)",
         strength: "quran"
@@ -10445,6 +10527,13 @@ const TADABBUR = {
             en: "Except for those who repent, believe and do righteous work. For them Allah will replace their evil deeds with good. And ever is Allah Forgiving and Merciful.",
             how: "Al-Furqan goes further: for the one who repents, believes and does good, Allah replaces the bad deeds with good ones.",
             howAr: "الفرقانُ تذهب أبعد من ذلك: ﴿فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتٖۗ﴾."
+          },
+          {
+            ref: "Surah Al-Isra (17:78)",
+            ar: "أَقِمِ ٱلصَّلَوٰةَ لِدُلُوكِ ٱلشَّمۡسِ إِلَىٰ غَسَقِ ٱلَّيۡلِ وَقُرۡءَانَ ٱلۡفَجۡرِۖ إِنَّ قُرۡءَانَ ٱلۡفَجۡرِ كَانَ مَشۡهُودٗا",
+            en: "Establish prayer at the decline of the sun [from its meridian] until the darkness of the night and [also] the Qur'an of dawn. Indeed, the recitation of dawn is ever witnessed.",
+            how: "Al-Isra' gives the five prayers in one verse: from the sun's decline until the darkness of the night, and the Quran of dawn — which is witnessed.",
+            howAr: "والإسراءُ تجمع الصلواتِ الخمس في آيةٍ واحدة: ﴿أَقِمِ ٱلصَّلَوٰةَ لِدُلُوكِ ٱلشَّمۡسِ إِلَىٰ غَسَقِ ٱلَّيۡلِ وَقُرۡءَانَ ٱلۡفَجۡرِۖ﴾."
           }
         ]
       },
@@ -10630,11 +10719,90 @@ const TADABBUR = {
             en: "And [mention] Job, when he called to his Lord, \"Indeed, adversity has touched me, and you are the Most Merciful of the merciful.\"",
             how: "Ayyub speaks to Allah the same way: he names his condition and his Lord's mercy, and complains to no one else.",
             howAr: "وأيّوبُ يكلّم ربَّه بالطريقة نفسها: يذكر حالَه ورحمةَ ربّه، ولا يشكو إلى غيره: ﴿أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ﴾."
+          },
+          {
+            ref: "Surah Yusuf (12:84)",
+            ar: "وَتَوَلَّىٰ عَنۡهُمۡ وَقَالَ يَٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبۡيَضَّتۡ عَيۡنَاهُ مِنَ ٱلۡحُزۡنِ فَهُوَ كَظِيمٞ",
+            en: "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor.",
+            how: "Two verses before, the grief this complaint carries: his eyes turned white from sorrow, and he held it in.",
+            howAr: "وقبل آيتين الحزنُ الذي تحمله هذه الشكوى: ﴿وَٱبۡيَضَّتۡ عَيۡنَاهُ مِنَ ٱلۡحُزۡنِ فَهُوَ كَظِيمٞ﴾."
           }
         ],
         ref: "Surah Yusuf (12:86), read with 12:18, 12:83-84 and 12:87; bathth: Lisan al-Arab, b-th-th",
         refAr: "سورة يوسف، الآية ٨٦، مع الآيات ١٨ و٨٣–٨٤ و٨٧؛ ومعنى البثّ: لسان العرب، مادّة ب ث ث",
         strength: "quran"
+      },
+      {
+        n: 18,
+        ar: "وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٖ كَذِبٖۚ قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٞۖ وَٱللَّهُ ٱلۡمُسۡتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+        why: "They brought his shirt stained with false blood. He said: no — your souls have made something look good to you. So: beautiful patience; and Allah is the One whose help is sought against what you describe. The commentators noted that the shirt came back whole: a wolf that ate a boy and left his shirt untorn. Ya'qub saw through the story at once — and still chose patience, not an outburst.\n\nBeautiful patience, the scholars said, is patience without complaint to people. Years later, when his second son was taken too, Ya'qub said the same two words again (12:83) — and then: I complain of my sorrow and grief only to Allah (12:86).\n\n'A'ishah reached for this verse in the worst days of her life. Slandered, before her innocence was revealed, she said: by Allah, I find no example for me and you except the words of Yusuf's father: beautiful patience, and Allah is the One whose help is sought against what you describe (al-Bukhari 4750).",
+        whyAr: "﴿وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٖ كَذِبٖۚ قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٞۖ وَٱللَّهُ ٱلۡمُسۡتَعَانُ عَلَىٰ مَا تَصِفُونَ﴾. وذكر المفسّرون أنّ القميص جاء سليمًا غيرَ ممزّق: ذئبٌ أكل الصبيّ وترك قميصه صحيحًا! ففهم يعقوبُ الحكايةَ في الحال، ومع ذلك اختار الصبر، لا الانفعال.\n\nوالصبرُ الجميل، كما قال العلماء، صبرٌ لا شكوى فيه إلى الناس. وبعد سنواتٍ، حين أُخذ ابنُه الثاني أيضًا، قال يعقوبُ الكلمتين نفسيهما، ثم قال: ﴿إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ﴾.\n\nولجأت عائشةُ إلى هذه الآية في أشدّ أيّام حياتها: فحين اتُّهمت، ولم تكن براءتها قد نزلت بعد، قالت: «وَاللَّهِ مَا أَجِدُ لَكُمْ مَثَلاً إِلاَّ قَوْلَ أَبِي يُوسُفَ»: ﴿فَصَبۡرٞ جَمِيلٞۖ وَٱللَّهُ ٱلۡمُسۡتَعَانُ عَلَىٰ مَا تَصِفُونَ﴾ (البخاري ٤٧٥٠).",
+        plain: "The shirt came back whole — a wolf that ate a boy and left his shirt untorn. Ya'qub saw through the lie and still chose beautiful patience: patience without complaint to people. 'A'ishah said the same words when she was slandered (al-Bukhari 4750).",
+        plainAr: "عاد القميصُ سليمًا: ذئبٌ أكل الصبيّ ولم يمزّق قميصه! فرأى يعقوبُ الكذبة، واختار مع ذلك الصبرَ الجميل: صبرًا لا شكوى فيه إلى الناس. وقالت عائشةُ الكلماتِ نفسها حين اتُّهمت (البخاري ٤٧٥٠).",
+        links: [
+          {
+            ref: "Surah Yusuf (12:86)",
+            ar: "قَالَ إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ وَأَعۡلَمُ مِنَ ٱللَّهِ مَا لَا تَعۡلَمُونَ",
+            en: "He said, \"I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.",
+            how: "Years later Ya'qub shows where beautiful patience takes its complaint: I complain of my sorrow and grief only to Allah.",
+            howAr: "وبعد سنواتٍ يُريك يعقوبُ إلى أين يذهب الصبرُ الجميل بشكواه: ﴿إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ﴾."
+          },
+          {
+            ref: "Surah Yusuf (12:83)",
+            ar: "قَالَ بَلۡ سَوَّلَتۡ لَكُمۡ أَنفُسُكُمۡ أَمۡرٗاۖ فَصَبۡرٞ جَمِيلٌۖ عَسَى ٱللَّهُ أَن يَأۡتِيَنِي بِهِمۡ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ",
+            en: "[Jacob] said, \"Rather, your souls have enticed you to something, so patience is most fitting. Perhaps Allah will bring them to me all together. Indeed it is He who is the Knowing, the Wise.\"",
+            how: "When his second son was taken, he said the same two words again — and added hope: perhaps Allah will bring them all back to me.",
+            howAr: "وحين أُخذ ابنُه الثاني قال الكلمتين نفسيهما، وزاد الرجاء: ﴿فَصَبۡرٞ جَمِيلٌۖ عَسَى ٱللَّهُ أَن يَأۡتِيَنِي بِهِمۡ جَمِيعًاۚ﴾."
+          },
+          {
+            ref: "Surah Al-Ma'arij (70:5)",
+            ar: "فَٱصۡبِرۡ صَبۡرٗا جَمِيلًا",
+            en: "So be patient with gracious patience.",
+            how: "Al-Ma'arij gives the same patience as a command to the Prophet ﷺ: so be patient, with a beautiful patience.",
+            howAr: "والمعارجُ تجعل الصبرَ نفسه أمرًا للنبيّ ﷺ: ﴿فَٱصۡبِرۡ صَبۡرٗا جَمِيلًا﴾."
+          }
+        ],
+        ref: "Surah Yusuf (12:18), read with 12:83, 12:86 and Al-Ma'arij (70:5); the untorn shirt: Tafsir Ibn Kathir on 12:18; 'A'ishah's words: Sahih al-Bukhari 4750",
+        refAr: "سورة يوسف، الآية ١٨، مع الآيتين ٨٣ و٨٦ وسورة المعارج ٥. والقميصُ غيرُ الممزّق: تفسير ابن كثير عند الآية. وقولُ عائشة: صحيح البخاري ٤٧٥٠",
+        strength: "hadith"
+      },
+      {
+        n: 84,
+        ar: "وَتَوَلَّىٰ عَنۡهُمۡ وَقَالَ يَٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبۡيَضَّتۡ عَيۡنَاهُ مِنَ ٱلۡحُزۡنِ فَهُوَ كَظِيمٞ",
+        why: "He turned away from them and said: oh, my sorrow for Yusuf! — and his eyes turned white from grief, and he held it in. Kazim is one who keeps grief and anger inside and does not let them out on others — the same root as those who hold in their anger, al-kazimin al-ghayz (3:134). Ya'qub was full to the throat, and still did not lash out at the sons who had caused it.\n\nGrief itself is not a lack of patience. His eyes wept until they whitened, and the Quran praises him in the same sentence. The Prophet ﷺ wept as his son Ibrahim was dying, and when 'Abd ar-Rahman ibn 'Awf asked about it he said: it is mercy — the eye sheds tears and the heart grieves, but we say only what pleases our Lord; and we are grieved by your parting, O Ibrahim (al-Bukhari 1303).\n\nWhat patience forbids is complaint against Allah, not tears. Two verses later Ya'qub says where his complaint goes: I complain of my sorrow and grief only to Allah (12:86).",
+        whyAr: "﴿وَتَوَلَّىٰ عَنۡهُمۡ وَقَالَ يَٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبۡيَضَّتۡ عَيۡنَاهُ مِنَ ٱلۡحُزۡنِ فَهُوَ كَظِيمٞ﴾. و﴿كَظِيمٞ﴾: الذي يكتم حزنه وغيظه ولا يُخرجه على غيره، وهو من الجذر نفسه في ﴿وَٱلۡكَٰظِمِينَ ٱلۡغَيۡظَ﴾. فقد امتلأ يعقوبُ غمًّا، ولم يبطش بالأبناء الذين كانوا سببه.\n\nوالحزنُ نفسه لا ينافي الصبر: فقد بكت عيناه حتى ابيضّتا، والقرآنُ يمدحه في الجملة نفسها. وبكى النبيّ ﷺ وابنُه إبراهيم يجود بنفسه، وحين سأله عبدُ الرحمن بن عوف قال: «إِنَّهَا رَحْمَةٌ»، ثم قال: «إِنَّ الْعَيْنَ تَدْمَعُ، وَالْقَلْبَ يَحْزَنُ، وَلاَ نَقُولُ إِلاَّ مَا يَرْضَى رَبُّنَا، وَإِنَّا بِفِرَاقِكَ يَا إِبْرَاهِيمُ لَمَحْزُونُونَ» (البخاري ١٣٠٣).\n\nفالذي يمنعه الصبرُ هو الاعتراضُ على الله، لا الدموع. وبعد آيتين يقول يعقوبُ إلى أين تذهب شكواه: ﴿إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ﴾.",
+        plain: "Ya'qub's eyes whitened from grief and he held it in — he did not lash out at the sons who caused it. Grief is not impatience: the Prophet ﷺ wept for his son Ibrahim and said the eye weeps and the heart grieves, but we say only what pleases our Lord (al-Bukhari 1303).",
+        plainAr: "ابيضّت عينا يعقوب من الحزن، وكتمه، ولم يبطش بالأبناء الذين كانوا سببه. والحزنُ لا ينافي الصبر: فقد بكى النبيّ ﷺ ابنَه إبراهيم، وقال إنّ العين تدمع والقلب يحزن، ولا نقول إلا ما يرضي ربّنا (البخاري ١٣٠٣).",
+        words: [
+          {
+            w: "كَظِيمٞ",
+            t: "kazim",
+            meaning: "From kazm, the passage where the breath comes out: one who holds his grief in as if holding his breath, and does not let it out on others.",
+            meaningAr: "من الكَظْم، وهو مخرجُ النَّفَس: الذي يحبس حزنه كأنّه يحبس نفَسه، فلا يُخرجه على غيره.",
+            source: "Ar-Raghib al-Isfahani, Al-Mufradat, entry ك ظ م",
+            sourceAr: "الراغب الأصفهاني، المفردات، مادّة ك ظ م",
+            strength: "lugha"
+          }
+        ],
+        links: [
+          {
+            ref: "Surah Ali 'Imran (3:134)",
+            ar: "ٱلَّذِينَ يُنفِقُونَ فِي ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلۡكَٰظِمِينَ ٱلۡغَيۡظَ وَٱلۡعَافِينَ عَنِ ٱلنَّاسِۗ وَٱللَّهُ يُحِبُّ ٱلۡمُحۡسِنِينَ",
+            en: "Who spend [in the cause of Allah] during ease and hardship and who restrain anger and who pardon the people - and Allah loves the doers of good;",
+            how: "Al 'Imran praises the same holding-in, from the same root: those who restrain their anger and pardon people.",
+            howAr: "آلُ عمران تمدح الكتمانَ نفسه، من الجذر نفسه: ﴿وَٱلۡكَٰظِمِينَ ٱلۡغَيۡظَ وَٱلۡعَافِينَ عَنِ ٱلنَّاسِۗ﴾."
+          },
+          {
+            ref: "Surah Yusuf (12:86)",
+            ar: "قَالَ إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ وَأَعۡلَمُ مِنَ ٱللَّهِ مَا لَا تَعۡلَمُونَ",
+            en: "He said, \"I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.",
+            how: "Two verses later Ya'qub says where his grief goes: I complain of my sorrow and grief only to Allah.",
+            howAr: "وبعد آيتين يقول يعقوبُ إلى أين يذهب حزنه: ﴿إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ﴾."
+          }
+        ],
+        ref: "Surah Yusuf (12:84), read with 12:86 and Al 'Imran (3:134); 'the eye sheds tears': Sahih al-Bukhari 1303, from Anas ibn Malik",
+        refAr: "سورة يوسف، الآية ٨٤، مع الآية ٨٦ وسورة آل عمران ١٣٤؛ وإنّ العين تدمع: صحيح البخاري ١٣٠٣، عن أنس بن مالك رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -10721,6 +10889,13 @@ const TADABBUR = {
             en: "[To the righteous it will be said], \"O reassured soul,",
             how: "Ar-Ra'd says hearts find rest in the remembrance of Allah; Al-Fajr names the soul that found it — the reassured soul — and what is said to it at the end: return to your Lord, pleased and pleasing.",
             howAr: "الرعدُ تقول إنّ القلوب تطمئنّ بذكر الله، والفجرُ تسمّي النفسَ التي بلغت ذلك: ﴿يَٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ﴾، وتذكر ما يُقال لها في آخر الطريق: ﴿ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةٗ مَّرۡضِيَّةٗ﴾."
+          },
+          {
+            ref: "Surah Al-Ahzab (33:41)",
+            ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرٗا كَثِيرٗا",
+            en: "O you who have believed, remember Allah with much remembrance",
+            how: "Al-Ahzab asks for remembrance without limit: O you who believe, remember Allah with much remembrance.",
+            howAr: "والأحزابُ تطلب الذكرَ بلا حدّ: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرٗا كَثِيرٗا﴾."
           }
         ],
         plain: "In plain words: hearts were made to settle by one thing. Anything else quiets them for a while and then wears off.",
@@ -11406,6 +11581,40 @@ const TADABBUR = {
         ],
         ref: "Surah Al-Ahzab (33:43), read with 33:41-42, 33:56 and Al-Baqarah (2:257); blessings upon the teacher of good: Jami' at-Tirmidhi 2685, from Abu Umamah — authenticated by al-Albani",
         refAr: "سورة الأحزاب، الآية ٤٣، مع الآيات ٤١–٤٢ و٥٦ وسورة البقرة ٢٥٧. والصلاةُ على معلّم الخير: جامع الترمذي ٢٦٨٥، عن أبي أمامة رضي الله عنه — وصحّحه الألباني",
+        strength: "hadith"
+      },
+      {
+        n: 41,
+        ar: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرٗا كَثِيرٗا",
+        why: "O you who believe, remember Allah with much remembrance — and glorify Him morning and evening (33:42). Ibn Abbas said: Allah did not set any duty on His servants without giving it a known limit and excusing people from it in some state — except remembrance: He set no limit to it, and excused no one from leaving it except one who has lost his mind.\n\nSo the command is about how much: kathiran, much. The Prophet ﷺ said: the mufarridun have gone ahead. They asked who they are, and he said: the men and the women who remember Allah much (Muslim 2676).\n\nAnd the verses after give the return: He is the One who sends His blessings on you, and His angels, to bring you out of the darkness into the light (33:43). Al-Baqarah says it in two words: remember Me — I will remember you (2:152).",
+        whyAr: "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرٗا كَثِيرٗا﴾، ﴿وَسَبِّحُوهُ بُكۡرَةٗ وَأَصِيلًا﴾. وقال ابنُ عبّاس إنّ الله لم يفرض على عباده فريضةً إلا جعل لها حدًّا معلومًا، وعذر أهلها في حال العذر. إلا الذكر: فلا حدَّ له، ولم يعذر أحدًا في تركه إلا من غُلب على عقله.\n\nفالأمرُ هنا بالكثرة: ﴿ذِكۡرٗا كَثِيرٗا﴾. وقال النبيّ ﷺ: «سَبَقَ الْمُفَرِّدُونَ»، قالوا: وما المفرّدون يا رسول الله؟ قال: «الذَّاكِرُونَ اللَّهَ كَثِيرًا وَالذَّاكِرَاتُ» (مسلم ٢٦٧٦).\n\nوالآياتُ بعدها تذكر الجزاء: ﴿هُوَ ٱلَّذِي يُصَلِّي عَلَيۡكُمۡ وَمَلَٰٓئِكَتُهُۥ لِيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ﴾. والبقرةُ تقوله في كلمتين: ﴿فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ﴾.",
+        plain: "Every duty has a limit except remembrance, Ibn Abbas said: Allah set none to it. The command is to remember Him much, and the Prophet ﷺ said those who have gone ahead are the men and women who remember Allah much (Muslim 2676).",
+        plainAr: "لكلّ فريضةٍ حدٌّ إلا الذكر، كما قال ابنُ عبّاس، فلا حدَّ له عند الله. والأمرُ أن تذكره كثيرًا، وقال النبيّ ﷺ إنّ السابقين هم الرجالُ والنساءُ الذين يُكثرون ذكرَ الله (مسلم ٢٦٧٦).",
+        links: [
+          {
+            ref: "Surah Al-Ahzab (33:43)",
+            ar: "هُوَ ٱلَّذِي يُصَلِّي عَلَيۡكُمۡ وَمَلَٰٓئِكَتُهُۥ لِيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ وَكَانَ بِٱلۡمُؤۡمِنِينَ رَحِيمٗا",
+            en: "It is He who confers blessing upon you, and His angels [ask Him to do so] that He may bring you out from darknesses into the light. And ever is He, to the believers, Merciful.",
+            how: "Two verses on comes what the one who remembers receives: He sends His blessings on you, and His angels, to bring you out of the darkness into the light.",
+            howAr: "وبعد آيتين يأتي ما يناله الذاكر: ﴿هُوَ ٱلَّذِي يُصَلِّي عَلَيۡكُمۡ وَمَلَٰٓئِكَتُهُۥ لِيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ﴾."
+          },
+          {
+            ref: "Surah Al-Baqarah (2:152)",
+            ar: "فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ وَٱشۡكُرُواْ لِي وَلَا تَكۡفُرُونِ",
+            en: "So remember Me; I will remember you. And be grateful to Me and do not deny Me.",
+            how: "Al-Baqarah gives the exchange in two words: remember Me, and I will remember you.",
+            howAr: "البقرةُ تذكر المقابلةَ في كلمتين: ﴿فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ﴾."
+          },
+          {
+            ref: "Surah Ar-Ra'd (13:28)",
+            ar: "ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ",
+            en: "Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.\"",
+            how: "Ar-Ra'd gives what much remembrance does to the heart: in the remembrance of Allah hearts find rest.",
+            howAr: "والرعدُ تذكر ما يفعله الذكرُ بالقلب: ﴿أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ﴾."
+          }
+        ],
+        ref: "Surah Al-Ahzab (33:41), read with 33:42-43, Al-Baqarah (2:152) and Ar-Ra'd (13:28); 'no limit to remembrance': Ibn Abbas, in Tafsir Ibn Kathir on 33:41; the mufarridun: Sahih Muslim 2676, from Abu Hurayrah",
+        refAr: "سورة الأحزاب، الآية ٤١، مع الآيتين ٤٢–٤٣ وسورة البقرة ١٥٢ وسورة الرعد ٢٨. ولا حدَّ للذكر: ابن عبّاس، في تفسير ابن كثير عند الآية. والمفرّدون: صحيح مسلم ٢٦٧٦، عن أبي هريرة رضي الله عنه",
         strength: "hadith"
       }
     ]
@@ -14190,6 +14399,67 @@ const TADABBUR = {
         ref: "Surah Al-Isra (17:85), read with Al-Kahf (18:65-66); the question that occasioned it: Sahih al-Bukhari 4721, from Ibn Mas'ud",
         refAr: "سورة الإسراء، الآية ٨٥، مع سورة الكهف ٦٥–٦٦؛ والسؤالُ الذي نزلت فيه: صحيح البخاري ٤٧٢١، عن ابن مسعود رضي الله عنه",
         strength: "hadith"
+      },
+      {
+        n: 78,
+        ar: "أَقِمِ ٱلصَّلَوٰةَ لِدُلُوكِ ٱلشَّمۡسِ إِلَىٰ غَسَقِ ٱلَّيۡلِ وَقُرۡءَانَ ٱلۡفَجۡرِۖ إِنَّ قُرۡءَانَ ٱلۡفَجۡرِ كَانَ مَشۡهُودٗا",
+        why: "Establish the prayer from the sun's decline until the darkness of the night, and the Quran of dawn — the Quran of dawn is witnessed. Many commentators read the five prayers in this one verse: from the sun's decline (duluk), as it leaves the middle of the sky — Dhuhr and 'Asr; until the darkness of the night — Maghrib and 'Isha'; and the Quran of dawn — Fajr.\n\nThe dawn prayer is called 'the Quran of dawn' because its recitation is long and is its heart. And it is 'witnessed': the Prophet ﷺ said that the angels of the night and the angels of the day gather at the dawn prayer — and Abu Hurayrah said: recite, if you wish: the Quran of dawn is witnessed (al-Bukhari 4717).\n\nThe next verse adds the prayer no one sees: and in part of the night, pray tahajjud with it, as an extra for you (17:79).",
+        whyAr: "﴿أَقِمِ ٱلصَّلَوٰةَ لِدُلُوكِ ٱلشَّمۡسِ إِلَىٰ غَسَقِ ٱلَّيۡلِ وَقُرۡءَانَ ٱلۡفَجۡرِۖ إِنَّ قُرۡءَانَ ٱلۡفَجۡرِ كَانَ مَشۡهُودٗا﴾. وقرأ كثيرٌ من المفسّرين في هذه الآية الصلواتِ الخمس: فمن ﴿لِدُلُوكِ ٱلشَّمۡسِ﴾، أي ميلِها عن وسط السماء، الظهرُ والعصر، وإلى ﴿غَسَقِ ٱلَّيۡلِ﴾ المغربُ والعشاء، ثم ﴿وَقُرۡءَانَ ٱلۡفَجۡرِۖ﴾، وهو الفجر.\n\nوسُمّيت صلاةُ الفجر قرآنًا لأنّ القراءة فيها طويلة، وهي روحُها. وأمّا أنّه مشهود: فقد قال النبيّ ﷺ: «وَتَجْتَمِعُ مَلاَئِكَةُ اللَّيْلِ وَمَلاَئِكَةُ النَّهَارِ فِي صَلاَةِ الصُّبْحِ»، ثم قال أبو هريرة: اقرؤوا إن شئتم: ﴿إِنَّ قُرۡءَانَ ٱلۡفَجۡرِ كَانَ مَشۡهُودٗا﴾ (البخاري ٤٧١٧).\n\nوالآيةُ التالية تضيف الصلاةَ التي لا يراها أحد: ﴿وَمِنَ ٱلَّيۡلِ فَتَهَجَّدۡ بِهِۦ نَافِلَةٗ لَّكَ﴾.",
+        plain: "One verse holds the five prayers: from the sun's decline (Dhuhr, 'Asr) to the night's darkness (Maghrib, 'Isha'), and the 'Quran of dawn' (Fajr) — witnessed, because the angels of the night and of the day gather at it (al-Bukhari 4717).",
+        plainAr: "آيةٌ واحدة تجمع الصلواتِ الخمس: من ميل الشمس الظهرُ والعصر، وإلى ظلمة الليل المغربُ والعشاء، وقرآنُ الفجر، وهو مشهودٌ لأنّ ملائكةَ الليل والنهار تجتمع فيه (البخاري ٤٧١٧).",
+        links: [
+          {
+            ref: "Surah Al-Isra (17:79)",
+            ar: "وَمِنَ ٱلَّيۡلِ فَتَهَجَّدۡ بِهِۦ نَافِلَةٗ لَّكَ عَسَىٰٓ أَن يَبۡعَثَكَ رَبُّكَ مَقَامٗا مَّحۡمُودٗا",
+            en: "And from [part of] the night, pray with it as additional [worship] for you; it is expected that your Lord will resurrect you to a praised station.",
+            how: "The next verse adds the prayer no one sees: in part of the night, pray tahajjud with it, as an extra for you.",
+            howAr: "والآيةُ التالية تضيف الصلاةَ التي لا يراها أحد: ﴿وَمِنَ ٱلَّيۡلِ فَتَهَجَّدۡ بِهِۦ نَافِلَةٗ لَّكَ﴾."
+          },
+          {
+            ref: "Surah Hud (11:114)",
+            ar: "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَيِ ٱلنَّهَارِ وَزُلَفٗا مِّنَ ٱلَّيۡلِۚ إِنَّ ٱلۡحَسَنَٰتِ يُذۡهِبۡنَ ٱلسَّيِّـَٔاتِۚ ذَٰلِكَ ذِكۡرَىٰ لِلذَّٰكِرِينَ",
+            en: "And establish prayer at the two ends of the day and at the approach of the night. Indeed, good deeds do away with misdeeds. That is a reminder for those who remember.",
+            how: "Hud gives the times from the other side: establish the prayer at the two ends of the day and in hours of the night — good deeds remove bad ones.",
+            howAr: "وهودٌ تذكر الأوقاتَ من الجهة الأخرى: ﴿وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَيِ ٱلنَّهَارِ وَزُلَفٗا مِّنَ ٱلَّيۡلِۚ إِنَّ ٱلۡحَسَنَٰتِ يُذۡهِبۡنَ ٱلسَّيِّـَٔاتِۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Isra' (17:78), read with 17:79 and Hud (11:114); the angels at the dawn prayer: Sahih al-Bukhari 4717, from Abu Hurayrah",
+        refAr: "سورة الإسراء، الآية ٧٨، مع الآية ٧٩ وسورة هود ١١٤؛ واجتماعُ الملائكة في صلاة الفجر: صحيح البخاري ٤٧١٧، عن أبي هريرة رضي الله عنه",
+        strength: "hadith"
+      },
+      {
+        n: 82,
+        ar: "وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا",
+        why: "We send down of the Quran what is healing and mercy for the believers, and it only increases the wrongdoers in loss. The scholars said min here does not mean 'some of' the Quran; it names what is sent down — the whole Quran is healing.\n\nHealing of the heart first — of doubt, envy, arrogance and despair — and of the body too, by Allah's permission. Abu Sa'id al-Khudri told of Companions who recited al-Fatihah over a tribal chief who had been stung, and he got up as if untied from a rope; the Prophet ﷺ asked: and how did you know it is a ruqyah? (al-Bukhari 5749).\n\nThe same words that heal one person increase another in loss: the medicine is one; the hearts receiving it differ. Yunus says it too: a healing for what is in the breasts, and guidance and mercy for the believers (10:57).",
+        whyAr: "﴿وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا﴾. وقال العلماءُ إنّ حرفَ الجرّ في ﴿مِنَ ٱلۡقُرۡءَانِ﴾ لبيان الجنس لا للتبعيض: فالقرآنُ كلُّه شفاء.\n\nشفاءٌ للقلب أوّلًا، من الشكّ والحسد والكبر واليأس، وللبدن أيضًا بإذن الله. وروى أبو سعيد الخدريّ أنّ نفرًا من الصحابة قرؤوا الفاتحةَ على سيّد حيٍّ لُدغ، فقام كأنّه فُكّ من قيد، فقال النبيّ ﷺ: «وَمَا يُدْرِيكَ أَنَّهَا رُقْيَةٌ» (البخاري ٥٧٤٩).\n\nوالكلماتُ نفسها التي تشفي إنسانًا تزيد آخرَ خسارًا: فالدواءُ واحد، والقلوبُ التي تتلقّاه مختلفة. ويونسُ تقول ذلك أيضًا: ﴿وَشِفَآءٞ لِّمَا فِي ٱلصُّدُورِ وَهُدٗى وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ﴾.",
+        plain: "The whole Quran is healing — for the heart's doubt, envy and despair, and for the body by Allah's permission: Companions recited al-Fatihah over a stung man and he rose (al-Bukhari 5749). The same words only increase the wrongdoer in loss.",
+        plainAr: "القرآنُ كلُّه شفاء: لشكّ القلب وحسده ويأسه، وللبدن بإذن الله، فقد قرأ صحابةٌ الفاتحةَ على رجلٍ لُدغ فقام (البخاري ٥٧٤٩). والكلماتُ نفسها تزيد الظالمَ خسارة.",
+        links: [
+          {
+            ref: "Surah Al-A'raf (7:204)",
+            ar: "وَإِذَا قُرِئَ ٱلۡقُرۡءَانُ فَٱسۡتَمِعُواْ لَهُۥ وَأَنصِتُواْ لَعَلَّكُمۡ تُرۡحَمُونَ",
+            en: "So when the Qur'an is recited, then listen to it and pay attention that you may receive mercy.",
+            how: "Al-A'raf gives the condition for receiving the mercy: when the Quran is recited, listen to it and be silent, that you may receive mercy.",
+            howAr: "الأعرافُ تذكر شرطَ نيل الرحمة: ﴿وَإِذَا قُرِئَ ٱلۡقُرۡءَانُ فَٱسۡتَمِعُواْ لَهُۥ وَأَنصِتُواْ لَعَلَّكُمۡ تُرۡحَمُونَ﴾."
+          },
+          {
+            ref: "Surah Yunus (10:57)",
+            ar: "يَٰٓأَيُّهَا ٱلنَّاسُ قَدۡ جَآءَتۡكُم مَّوۡعِظَةٞ مِّن رَّبِّكُمۡ وَشِفَآءٞ لِّمَا فِي ٱلصُّدُورِ وَهُدٗى وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ",
+            en: "O mankind, there has to come to you instruction from your Lord and healing for what is in the breasts and guidance and mercy for the believers.",
+            how: "Yunus says the same: a healing for what is in the breasts, and guidance and mercy for the believers.",
+            howAr: "ويونسُ تقول الشيءَ نفسه: ﴿وَشِفَآءٞ لِّمَا فِي ٱلصُّدُورِ وَهُدٗى وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ﴾."
+          },
+          {
+            ref: "Surah Fussilat (41:44)",
+            ar: "وَلَوۡ جَعَلۡنَٰهُ قُرۡءَانًا أَعۡجَمِيّٗا لَّقَالُواْ لَوۡلَا فُصِّلَتۡ ءَايَٰتُهُۥٓۖ ءَا۬عۡجَمِيّٞ وَعَرَبِيّٞۗ قُلۡ هُوَ لِلَّذِينَ ءَامَنُواْ هُدٗى وَشِفَآءٞۚ وَٱلَّذِينَ لَا يُؤۡمِنُونَ فِيٓ ءَاذَانِهِمۡ وَقۡرٞ وَهُوَ عَلَيۡهِمۡ عَمًىۚ أُوْلَٰٓئِكَ يُنَادَوۡنَ مِن مَّكَانِۭ بَعِيدٖ",
+            en: "And if We had made it a non-Arabic Qur'an, they would have said, \"Why are its verses not explained in detail [in our language]? Is it a foreign [recitation] and an Arab [messenger]?\" Say, \"It is, for those who believe, a guidance and cure.\" And those who do not believe - in their ears is deafness, and it is upon them blindness. Those are being called from a distant place.",
+            how: "Fussilat gives both sides in one verse: for those who believe it is guidance and healing.",
+            howAr: "وفصّلت تذكر الجهتين في آيةٍ واحدة: ﴿قُلۡ هُوَ لِلَّذِينَ ءَامَنُواْ هُدٗى وَشِفَآءٞۚ﴾."
+          }
+        ],
+        ref: "Surah Al-Isra' (17:82), read with Yunus (10:57), Fussilat (41:44) and Al-A'raf (7:204); al-Fatihah as ruqyah: Sahih al-Bukhari 5749, from Abu Sa'id al-Khudri",
+        refAr: "سورة الإسراء، الآية ٨٢، مع سورة يونس ٥٧ وسورة فصّلت ٤٤ وسورة الأعراف ٢٠٤؛ والفاتحةُ رقيةً: صحيح البخاري ٥٧٤٩، عن أبي سعيد الخدريّ رضي الله عنه",
+        strength: "hadith"
       }
     ]
   },
@@ -15814,6 +16084,13 @@ const TADABBUR = {
             en: "And your Lord is going to give you, and you will be satisfied.",
             how: "This verse answers the pause in revelation; two verses later the surah gives the promise: your Lord is going to give you, and you will be pleased.",
             howAr: "هذه الآيةُ تجيب عن فترة الوحي، وبعدها بآيتين يأتي الوعد: ﴿وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ﴾."
+          },
+          {
+            ref: "Surah Ad-Duhaa (93:4)",
+            ar: "وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ",
+            en: "And the Hereafter is better for you than the first [life].",
+            how: "The next verse goes further than comfort: the Hereafter is better for you than the first.",
+            howAr: "والآيةُ التالية تذهب أبعدَ من المواساة: ﴿وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ﴾."
           }
         ],
         ref: "Surah Ad-Duha (93:3), read with 93:6-8 · The pause in revelation: Sahih al-Bukhari 4950 and Sahih Muslim — Jundub ibn Sufyan",
@@ -15954,6 +16231,40 @@ const TADABBUR = {
         ref: "Surah Ad-Duha (93:5), read with 93:3-4 and Al-Layl (92:21); 'We will please you concerning your nation': Sahih Muslim 202, from 'Abdullah ibn 'Amr",
         refAr: "سورة الضحى، الآية ٥، مع الآيتين ٣–٤ وسورة الليل ٢١؛ والإرضاءُ في الأمّة: صحيح مسلم ٢٠٢، عن عبد الله بن عمرو رضي الله عنهما",
         strength: "hadith"
+      },
+      {
+        n: 4,
+        ar: "وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ",
+        why: "And the Hereafter is better for you than the first. Ad-Duha came after the revelation had paused and the Prophet ﷺ was grieved by it (93:3), and this verse goes further than comfort: what comes next is better than what has been. 'The first' (al-ula) is this life — and some commentators also read it as each later stage of his life being better than the one before it.\n\nThe next verse completes the promise: your Lord will give you, and you will be pleased (93:5). Al-A'la says the same to everyone: the Hereafter is better and more lasting (87:17).",
+        whyAr: "﴿وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ﴾. نزلت سورةُ الضحى بعد أن فتر الوحيُ وحزن النبيّ ﷺ لذلك، والآيةُ تذهب أبعدَ من المواساة: فما يأتي خيرٌ ممّا مضى. و﴿ٱلۡأُولَىٰ﴾ هي الدنيا، وقرأها بعضُ المفسّرين أيضًا على أنّ كلَّ مرحلةٍ من حياته خيرٌ ممّا قبلها.\n\nوالآيةُ التالية تُتمّ الوعد: ﴿وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ﴾. والأعلى تقول الشيءَ نفسه للناس جميعًا: ﴿وَٱلۡأٓخِرَةُ خَيۡرٞ وَأَبۡقَىٰٓ﴾.",
+        plain: "Revelation had paused and the Prophet ﷺ was grieved; the answer went beyond comfort: what comes next is better than what has been — the Hereafter better than this life, and, some commentators said, each stage of his life better than the one before.",
+        plainAr: "فتر الوحيُ فحزن النبيّ ﷺ، فجاء الجوابُ أبعدَ من المواساة: ما يأتي خيرٌ ممّا مضى. فالحياةُ الباقية خيرٌ من هذه، وكلُّ مرحلةٍ من حياته، كما قال بعضُ المفسّرين، خيرٌ ممّا قبلها.",
+        links: [
+          {
+            ref: "Surah Ad-Duhaa (93:5)",
+            ar: "وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ",
+            en: "And your Lord is going to give you, and you will be satisfied.",
+            how: "The next verse completes the promise: your Lord will give you, and you will be pleased.",
+            howAr: "والآيةُ التالية تُتمّ الوعد: ﴿وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ﴾."
+          },
+          {
+            ref: "Surah Ad-Duhaa (93:3)",
+            ar: "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+            en: "Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].",
+            how: "The verse before is the grief it answers: your Lord has not abandoned you, nor is He displeased.",
+            howAr: "والآيةُ التي قبلها هي الحزنُ الذي تجيبه: ﴿مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ﴾."
+          },
+          {
+            ref: "Surah Al-A'la (87:17)",
+            ar: "وَٱلۡأٓخِرَةُ خَيۡرٞ وَأَبۡقَىٰٓ",
+            en: "While the Hereafter is better and more enduring.",
+            how: "Al-A'la says the same to everyone: the Hereafter is better and more lasting.",
+            howAr: "والأعلى تقول الشيءَ نفسه للناس جميعًا: ﴿وَٱلۡأٓخِرَةُ خَيۡرٞ وَأَبۡقَىٰٓ﴾."
+          }
+        ],
+        ref: "Surah Ad-Duha (93:4), read with 93:3, 93:5 and Al-A'la (87:17)",
+        refAr: "سورة الضحى، الآية ٤، مع الآيتين ٣ و٥ وسورة الأعلى ١٧",
+        strength: "tafsir"
       }
     ]
   },

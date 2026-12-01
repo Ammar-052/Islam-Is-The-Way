@@ -341,7 +341,7 @@ const SINS = {
           proofAr: "لَعَنَ رَسُولُ اللَّهِ ﷺ الرَّاشِيَ وَالْمُرْتَشِيَ",
           ref: "Jami' at-Tirmidhi, Chapters on Judgements, Hadith 1337",
           refAr: "جامع الترمذي، أبواب الأحكام، حديث ١٣٣٧",
-          strength: "Outside the two Sahihs — narrated by at-Tirmidhi, Abu Dawud and Ibn Majah; at-Tirmidhi graded it hasan sahih",
+          strength: "Outside the two Sahihs — narrated by at-Tirmidhi, Abu Dawud and Ibn Majah; at-Tirmidhi graded it Sahih (sound)",
           strengthAr: "خارج الصحيحين — رواه الترمذي وأبو داود وابن ماجه، وقال الترمذي: حسنٌ صحيح",
           extraProof: "And do not consume one another's wealth unjustly or send it in bribery to the rulers in order that they might aid you to consume a portion of the wealth of the people in sin, while you know.",
           extraProofAr: "وَلَا تَأۡكُلُوٓاْ أَمۡوَٰلَكُم بَيۡنَكُم بِٱلۡبَٰطِلِ وَتُدۡلُواْ بِهَآ إِلَى ٱلۡحُكَّامِ لِتَأۡكُلُواْ فَرِيقٗا مِّنۡ أَمۡوَٰلِ ٱلنَّاسِ بِٱلۡإِثۡمِ وَأَنتُمۡ تَعۡلَمُونَ",

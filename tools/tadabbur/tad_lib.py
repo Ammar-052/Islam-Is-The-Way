@@ -3,7 +3,7 @@
 quotation cut from js/quran-text by word position (tools/quran-cut.py)."""
 import importlib.util, io, os, re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-REPO = r"C:\Users\User\islam-is-the-way-site"
+REPO = os.environ.get("IITW_ROOT", r"C:\Users\User\islam-is-the-way-site")
 spec = importlib.util.spec_from_file_location("qc", os.path.join(REPO, "tools", "quran-cut.py"))
 qc = importlib.util.module_from_spec(spec); spec.loader.exec_module(qc)
 spec = importlib.util.spec_from_file_location("bvp", os.path.join(REPO, "tools", "build-verse-pages.py"))

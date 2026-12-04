@@ -3,7 +3,7 @@
 read the same way check-counts.sh reads them."""
 import io, os, re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-TAD = r"C:\Users\User\islam-is-the-way-site\js\tadabbur.js"
+TAD = os.path.join(os.environ.get("IITW_ROOT", r"C:\Users\User\islam-is-the-way-site"), "js", "tadabbur.js")
 
 
 def read():

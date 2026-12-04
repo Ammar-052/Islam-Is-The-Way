@@ -3,7 +3,7 @@
 (any card whose v range covers it), so new cards pick verses not yet used."""
 import glob, io, os, re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-ROOT = r"C:\Users\User\islam-is-the-way-site\js\life"
+ROOT = os.path.join(os.environ.get("IITW_ROOT", r"C:\Users\User\islam-is-the-way-site"), "js", "life")
 used = {}
 for p in glob.glob(os.path.join(ROOT, "*.js")):
     name = os.path.basename(p)[:-3]

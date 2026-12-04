@@ -8325,3 +8325,30 @@ site and were left for a separate task.
 **Trap:** chaining tests with `| tail -1` hides a failure — one functest
 failed once mid-build and the commit went ahead; it passed on every rerun,
 but read the test lines before committing.
+
+## The Monday fill task (scheduled 4 December 2026)
+
+The owner: every Monday, use whatever is left of the week's usage (the
+weekly limit resets on Tuesday about 06:00 local time, UTC+8) on new
+explanations for verses that have none — first — then connections where
+needed, then more Life cards and sections; never stop half-way: deploy and
+verify before the usage runs out.
+
+* Local scheduled task **monday-quran-fill** (Claude desktop app; prompt in
+  C:\Users\User\.claude\scheduled-tasks\monday-quran-fill\SKILL.md):
+  Mondays 00:30, 06:30, 11:30, 17:30 and 22:30 local. Each run reads the
+  plan usage (get_usage) before every batch and stops starting new work
+  in time to deploy; a run that fires after the weekly reset does nothing.
+* It works ONLY in its own worktree **C:\Users\User\iitw-monday** (detached
+  at origin/main, pushes with `git push origin HEAD:main`), never in the
+  main checkout, and serves it with the preview config
+  `islam-site-monday` (port 8794). Do not use that folder for anything else.
+* The helper scripts in tools/tadabbur read the repo location from the
+  **IITW_ROOT** environment variable (default: the main checkout), so the
+  task sets IITW_ROOT=C:\Users\User\iitw-monday.
+* Its set files live outside the worktree, in C:\Users\User\iitw-monday-sets\,
+  so a rejected push is redone by resetting the worktree to origin/main and
+  re-running the set file — never by merging version stamps.
+* Lock file C:\Users\User\.claude\iitw-monday.lock (stale after 4½ hours).
+  Durable hadith cache: C:\Users\User\.claude\iitw-hadith-cache, copied into
+  %TEMP%\iitw-hadith whenever that is missing.

@@ -5,7 +5,7 @@ text also appears when the same check runs on <file> (the HEAD copy of
 js/tadabbur.js) is marked OLD, so only new problems stand out."""
 import io, os, re, subprocess, sys, shutil, tempfile
 sys.stdout.reconfigure(encoding="utf-8")
-REPO = r"C:\Users\User\islam-is-the-way-site"
+REPO = os.environ.get("IITW_ROOT", r"C:\Users\User\islam-is-the-way-site")
 args = sys.argv[1:]
 ref = None
 if args and args[0] == "--ref":

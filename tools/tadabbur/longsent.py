@@ -4,7 +4,7 @@ import importlib, importlib.util, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.stdout.reconfigure(encoding="utf-8")
 sys.argv.append("--dry")
-spec = importlib.util.spec_from_file_location("ae", r"C:\Users\User\islam-is-the-way-site\tools\arabicease.py")
+spec = importlib.util.spec_from_file_location("ae", os.path.join(os.environ.get("IITW_ROOT", r"C:\Users\User\islam-is-the-way-site"), "tools", "arabicease.py"))
 ae = importlib.util.module_from_spec(spec); spec.loader.exec_module(ae)
 mod = importlib.import_module(sys.argv[1].replace(".py", ""))
 def chk(label, val):

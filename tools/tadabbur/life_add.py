@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """life_add.py — append cards to a Quran-in-Your-Life section in the same
 layout as the hand-written ones. add(name, items, tile=(old, new)...)."""
-import io, json, re, sys
+import io, json, os, re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-R = r"C:\Users\User\islam-is-the-way-site\js\life\%s.js"
+R = os.path.join(os.environ.get("IITW_ROOT", r"C:\Users\User\islam-is-the-way-site"), "js", "life", "%s.js")
 
 
 def js(s):
